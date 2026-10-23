@@ -1,0 +1,57 @@
+# ArabiPro — Arabic Language Academy
+
+> ArabiPro is an online academy for the Arabic language, offering live 1-on-1 classes for kids and adults with native tutors — from the alphabet to conversation and Quranic Arabic.
+
+## Site pages
+
+- **Home** (https://arabic-language.pages.dev/): curriculum, pricing, FAQ, free alphabet guide, free trial booking, parent reviews (coming soon — real reviews only).
+- **About** (/about.html): our mission, 1-on-1 teaching via Zoom/WhatsApp/Google Meet, 4-level learning path, who we serve.
+- **Contact** (/contact.html): WhatsApp +92 306 5015322, contact form that opens WhatsApp prefilled (no backend).
+- **FAQs** (/faqs.html): 12 honest Arabic-learning questions with FAQPage schema — timelines, Quranic vs MSA, Sarf & Nahw, kids, female teachers, fees, trial, certificates.
+- **Blog** (/blog.html): article index. Featured article: "Learn Arabic to Understand Quran: 2026 Beginner Guide" (/learn-arabic-to-understand-quran.html) — 1000+ words on Quranic vs conversational Arabic, root-word system, Sarf & Nahw, step-by-step beginner path.
+- **Terms** (/terms.html) and **Privacy** (/privacy.html): honest plain-language legal pages.
+- **Assistant chatbot**: floating 💬 widget on every page — answers questions about courses, fees, free trial, female teachers, Sarf/Nahw, kids, certificates; escalates to WhatsApp when unsure. Never invents facts.
+- **Sister sites**: HifzPro (https://hifz-academy-9cq.pages.dev), TajweedPro (https://quran-recitation-5z5.pages.dev), AlimPro (https://darse-nizami.pages.dev), all courses hub (https://quran-hub.pages.dev).
+
+## What we offer
+
+- **1-on-1 Online Arabic Classes**: Live sessions with native Arab tutors for kids and adults.
+- **4 published curriculum levels**: (1) Alphabet — letter recognition and writing; (2) Reading & Words — fluent reading, 300+ everyday words; (3) Conversation & Grammar — speaking with grammar through dialogue; (4) Quranic Arabic — vocabulary by frequency for direct Quran understanding.
+- **Modern Standard + Quranic Arabic**: Everyday conversation skills plus the vocabulary needed to understand the Quran directly.
+- **Free Arabic alphabet guide** for new students.
+- **3-day free trial**: 3 full live classes, no card required, no obligation.
+
+## Pricing (USD/month, billed monthly, cancel anytime)
+
+- **Starter** — $34/mo: 2 classes per week
+- **Regular** — $48/mo: 3 classes per week — most popular
+- **Intensive** — $79/mo: 5 classes per week
+- Sibling discount (10%) available.
+
+## How it works
+
+1. Book a free trial on WhatsApp.
+2. Take a short level assessment; get placed on the right track.
+3. Learn live 1-on-1 — speaking from lesson one.
+
+## Who is it for
+
+- Kids (reading, writing, heritage Arabic)
+- Teens and adults (conversation, grammar)
+- New Muslims (Quranic vocabulary)
+- Heritage families wanting children to speak Arabic
+
+## Contact
+
+- **WhatsApp**: +92 306 5015322 (replies within minutes, 7 days a week)
+- **Chat**: https://wa.me/923065015322
+- **Timings**: 24/7 across all timezones — USA, UK, Canada, Australia, Gulf.
+- **Tutors**: Native male and female tutors; free tutor switching anytime.
+
+## FAQs
+
+- **What age can kids start?** From around age 5 for the alphabet track.
+- **MSA or Quranic Arabic?** Both — conversation uses Modern Standard Arabic; a dedicated track builds Quranic vocabulary.
+- **How long to hold a conversation?** With 3 classes/week, basic conversation typically in 6–12 months.
+- **Do I need to know the alphabet first?** No — Level 1 starts from zero.
+- **Is the trial really free?** Yes — 3 full classes, no card, no obligation.

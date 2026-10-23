@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://quran-recitation-5z5.pages.dev/sitemap.xml

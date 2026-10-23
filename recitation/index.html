@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="recite">
+<head>
+<meta charset="UTF-8" />
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4K7GKMZLHG"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-4K7GKMZLHG');
+</script>
+<link rel="canonical" href="https://quran-recitation-5z5.pages.dev/" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Online Tajweed Classes for Kids & Adults | TajweedPro</title>
+<meta name="description" content="Learn Quran with Tajweed online — 1-on-1 Tajweed classes for kids & adults. Female Tajweed teachers, Noorani Qaida to mastery. 3-day free trial, from $35/mo." />
+<meta property="og:title" content="Learn Quran Recitation Online with Tajweed | TajweedPro" />
+<meta property="og:description" content="Learn Quran with Tajweed online — 1-on-1 Tajweed classes for kids & adults. Female Tajweed teachers, Noorani Qaida to mastery. 3-day free trial, from $35/mo." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://quran-recitation-5z5.pages.dev/" />
+<meta property="og:image" content="https://quran-recitation-5z5.pages.dev/images/hero-tajweed.jpg" />
+<meta property="og:image:alt" content="Learn Quran Recitation Online with Tajweed | TajweedPro" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Learn Quran Recitation Online with Tajweed | TajweedPro" />
+<meta name="twitter:description" content="Learn Quran with Tajweed online — 1-on-1 Tajweed classes for kids & adults. Female Tajweed teachers, Noorani Qaida to mastery. 3-day free trial, from $35/mo." />
+<meta name="twitter:image" content="https://quran-recitation-5z5.pages.dev/images/hero-tajweed.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&family=Marcellus&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../shared/design-system.css" />
+<style>
+  /* Page-specific: course-finder quiz + misc helpers */
+  .quiz { max-width: 640px; margin: 0 auto; background: #fff; border-radius: 22px; padding: 36px 32px; box-shadow: 0 18px 50px rgba(14,110,110,.14); border: 1px solid rgba(14,110,110,.12); }
+  .quiz-progress { display: flex; gap: 8px; margin-bottom: 26px; }
+  .quiz-progress span { flex: 1; height: 6px; border-radius: 99px; background: #e5ecec; }
+  .quiz-progress span.done { background: var(--primary); }
+  .quiz-q { font-size: 20px; font-weight: 700; font-family: var(--font-head); margin: 0 0 18px; color: var(--ink); }
+  .quiz-opts { display: grid; gap: 12px; }
+  .quiz-opt { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 12px 16px; border: 1.5px solid #dfe7e7; border-radius: 14px; cursor: pointer; font-size: 15.5px; transition: all .2s; background: #fff; text-align: left; width: 100%; }
+  .quiz-opt:hover { border-color: var(--primary-light); transform: translateY(-1px); }
+  .quiz-opt.sel { border-color: var(--primary); background: var(--primary-soft); box-shadow: 0 4px 14px rgba(14,110,110,.15); }
+  .quiz-opt .qo-dot { width: 20px; height: 20px; border-radius: 50%; border: 2px solid #b9caca; flex: 0 0 auto; }
+  .quiz-opt.sel .qo-dot { border-color: var(--primary); background: radial-gradient(circle, var(--primary) 0 45%, transparent 50%); }
+  .quiz-nav { display: flex; gap: 12px; margin-top: 22px; }
+  .quiz-result { text-align: center; }
+  .quiz-result .qr-badge { display: inline-block; background: var(--gold-soft); color: var(--gold-dark); font-weight: 700; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; padding: 8px 18px; border-radius: 999px; margin-bottom: 14px; }
+  .quiz-result h3 { font-size: 24px; font-family: var(--font-head); margin: 0 0 10px; color: var(--primary-dark); }
+  .quiz-result p { color: var(--ink-soft); font-size: 15.5px; line-height: 1.65; margin: 0 0 22px; }
+  .path-line { position: relative; }
+  .stage-num { width: 52px; height: 52px; border-radius: 50%; background: var(--primary); color: #fff; font-weight: 800; font-size: 22px; display: grid; place-items: center; margin-bottom: 16px; font-family: var(--font-head); }
+  .stage-time { display: inline-block; font-size: 12.5px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--gold-dark); background: var(--gold-soft); padding: 6px 14px; border-radius: 999px; margin-bottom: 10px; }
+  .mistake-no { font-size: 13px; font-weight: 700; color: #c2410c; background: #fef3e8; padding: 6px 14px; border-radius: 999px; display: inline-block; margin-bottom: 10px; }
+  .fix-yes { font-size: 13px; font-weight: 700; color: var(--primary-dark); background: var(--primary-soft); padding: 6px 14px; border-radius: 999px; display: inline-block; margin-bottom: 10px; }
+  @media (max-width: 560px) { .quiz { padding: 26px 20px; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Online Quran Recitation Course with Tajweed",
+  "description": "Learn Quran recitation online with Tajweed in live 1-on-1 classes. Structured Nazra program from Noorani Qaida to Tajweed mastery for kids and adults.",
+  "provider": {
+    "@type": "Organization",
+    "name": "TajweedPro",
+    "description": "TajweedPro is an online Quran recitation academy offering live 1-on-1 online Tajweed classes for kids and adults — a trusted choice for parents asking \"where can my child learn Noorani Qaida online?\" Certified male and female tutors teach correct pronunciation from Noorani Qaida through fluent Nazra to advanced Tajweed, with personalized correction programs. Classes run worldwide across all timezones with a 3-day free trial and no card required.",
+    "sameAs": [],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+92-306-5015322",
+      "contactType": "customer service",
+      "availableLanguage": ["English", "Urdu", "Arabic"],
+      "url": "https://wa.me/923065015322"
+    }
+  },
+  "hasCourseInstance": [
+    { "@type": "CourseInstance", "name": "Starter — 2 classes/week", "courseMode": "online",
+      "offers": { "@type": "Offer", "price": "35", "priceCurrency": "USD" } },
+    { "@type": "CourseInstance", "name": "Regular — 3 classes/week", "courseMode": "online",
+      "offers": { "@type": "Offer", "price": "45", "priceCurrency": "USD" } },
+    { "@type": "CourseInstance", "name": "Intensive — 5 classes/week", "courseMode": "online",
+      "offers": { "@type": "Offer", "price": "60", "priceCurrency": "USD" } }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How do online Quran recitation classes work?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Classes run live 1-on-1 over Zoom or WhatsApp video at a time you choose. Your tutor shares their screen, listens to your recitation, corrects pronunciation in real time, and sends a short progress note after every class." } },
+    { "@type": "Question", "name": "Are classes live or recorded?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Always live. Every class is a real-time 1-on-1 session with a certified tutor who listens and corrects your recitation as you read — never pre-recorded videos." } },
+    { "@type": "Question", "name": "Does my child need to finish Noorani Qaida first?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Not necessarily. The free trial includes a reading assessment, and your tutor will tell you honestly whether to start with Qaida or jump straight into Nazra. Most children aged 6-7 can begin Nazra directly." } },
+    { "@type": "Question", "name": "How long does it take to learn Quran recitation?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Most students read fluently within 6-12 months at 3 classes per week. A complete Nazra (reading the full Quran once) typically takes 12-18 months. Timelines vary by age, practice, and starting level." } },
+    { "@type": "Question", "name": "Is Tajweed included or a separate course?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Practical Tajweed is woven into every Nazra class — your tutor corrects Makharij and rules as you read. Students who want advanced Tajweed mastery can move to the dedicated Advanced Tajweed track." } },
+    { "@type": "Question", "name": "Can adults or new Muslims learn from scratch?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. A large share of our beginner students are adults and new Muslims starting from zero. Lessons move at your pace with patient, encouraging tutors." } },
+    { "@type": "Question", "name": "Can I request a female Quran tutor?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Female tutors are available on request for children and sisters. All tutors are certified and background-checked." } },
+    { "@type": "Question", "name": "How much do online Quran recitation classes cost?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Plans start at $35/month for 2 classes per week, $45/month for 3 classes (most popular), and $60/month for 5 classes. All plans are 1-on-1, billed monthly, cancel anytime. Sibling discounts of 10-15% apply." } },
+    { "@type": "Question", "name": "Will I get progress reports?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. You receive a short note after every class plus a written monthly report covering pages read, Tajweed rules covered, and next milestones." } },
+    { "@type": "Question", "name": "Can I request a female Tajweed teacher online for my daughter?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. Female Tajweed teachers are our most requested option. Our certified Qariahs teach girls and sisters 1-on-1, from Noorani Qaida to advanced Tajweed — at no extra cost." } },
+    { "@type": "Question", "name": "Do you offer online Tajweed classes in the UK?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. We teach many students across the UK with timings set to GMT/BST — after school and weekends. Our online Quran recitation course is popular with British Muslim families." } },
+    { "@type": "Question", "name": "How long does it take to learn Tajweed properly?",
+      "acceptedAnswer": { "@type": "Answer", "text": "For a child starting from Noorani Qaida, expect 6–12 months to read fluently, then another 6–12 months of Tajweed rules. Adults learning from scratch typically need 12–18 months of steady 1-on-1 classes." } },
+    { "@type": "Question", "name": "Do you offer online Quran classes in Dubai or the UAE?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. We have students across Dubai, Abu Dhabi and Sharjah. Timings are set to Gulf Standard Time (GST), and many expat families choose us for consistent 1-on-1 Tajweed instruction." } },
+    { "@type": "Question", "name": "Is the 3-day free trial really free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes — this is one of our specialties. The Tajweed Correction program assesses current recitation, identifies exact Makharij and rule errors, and rebuilds correct pronunciation systematically." } }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Learn Quran Recitation Online with Tajweed | TajweedPro",
+  "description": "Learn Quran recitation online with TajweedPro — live 1-on-1 classes for kids & adults with certified male & female tutors. From Noorani Qaida to Tajweed mastery. 3-day free trial — plans from $35/mo.",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".hero-title", ".hero-sub", ".faq-q"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "name": "About TajweedPro",
+  "description": "TajweedPro is an online Quran recitation academy offering live 1-on-1 classes for kids and adults. Certified male and female tutors teach correct pronunciation from Noorani Qaida through fluent Nazra to advanced Tajweed, with personalized correction programs. Classes run worldwide across all timezones with a 3-day free trial and no card required."
+}
+</script>
+
+<style>
+.legal-overlay{position:fixed;inset:0;z-index:9999;background:rgba(10,15,13,.72);display:flex;align-items:center;justify-content:center;padding:20px;}
+.legal-overlay[hidden]{display:none;}
+.legal-box{background:#fff;color:#1a1a1a;border-radius:18px;max-width:560px;width:100%;max-height:80vh;overflow-y:auto;padding:28px;position:relative;box-shadow:0 24px 70px rgba(0,0,0,.35);}
+.legal-box h3{margin:0 0 12px;font-size:20px;}
+.legal-box p{font-size:14.5px;line-height:1.7;margin:0 0 12px;color:#333;}
+.legal-close{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:12px;border:0;background:#f0f0f0;font-size:18px;cursor:pointer;}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"TajweedPro — Online Tajweed Classes","url":"https://quran-recitation-5z5.pages.dev/"}
+</script>
+</head>
+<body>
+
+<!-- ================= STICKY HEADER ================= -->
+<header class="site-header" id="siteHeader">
+  <div class="container nav">
+    <a class="brand" href="#"><span class="brand-mark">☪</span><span>TajweedPro<small>QURAN RECITATION ACADEMY</small></span></a>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="faqs.html">FAQs</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a class="btn btn--primary btn--sm nav-cta" href="#trial">🎁 Free Trial</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+  <nav class="nav-mobile" id="navMobile" aria-label="Mobile">
+    <a href="about.html">About</a><a href="blog.html">Blog</a>
+    <a href="faqs.html">FAQs</a><a href="contact.html">Contact</a>
+    <a href="#path">Learning Path</a><a href="#quiz">Find My Level</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#trial" style="color:var(--primary);font-weight:700">🎁 Book Free Trial</a>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" role="img" aria-label="Online Tajweed classes for kids — child learning Quran recitation with Tajweed online">
+  <div class="container hero-inner">
+    <div class="hero-ar-frame reveal"><p class="hero-ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p></div>
+    <h1 class="hero-title reveal" data-delay="1">Online Tajweed Classes — <span class="gold">Learn Quran Recitation with Tajweed</span></h1>
+    <p class="hero-sub reveal" data-delay="2">Online Tajweed classes for kids &amp; adults — learn Quran with Tajweed 1-on-1, from your first Arabic letter to beautiful, rule-perfect recitation. Find a female Tajweed teacher for your daughter, or a patient tutor for yourself. Flexible USA/UK timings, 3-day free trial.</p>
+    <div class="hero-ctas reveal" data-delay="3">
+      <a href="#trial" class="btn btn--gold btn--lg">🎁 Book Free Trial</a>
+      <a href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20details%20about%20online%20Quran%20recitation%20classes." target="_blank" rel="noopener" class="btn btn--whatsapp btn--lg"><span class="btn-icon">💬</span> WhatsApp Us</a>
+    </div>
+    <div class="hero-badges reveal" data-delay="4">
+      <span><span class="tick">✓</span> 3-Day Free Trial</span>
+      <span><span class="tick">✓</span> Live 1-on-1 — Never Recorded</span>
+      <span><span class="tick">✓</span> Male &amp; Female Tutors</span>
+      <span><span class="tick">✓</span> From $35/mo · Published Pricing</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRUST BADGES ================= -->
+<div class="section" style="padding-top:0"><div class="container">
+  <div class="trust-row reveal">
+    <div class="trust-item"><span class="trust-ic">🎙️</span><div><b>Recitation-Only Focus</b><small>We do one thing: flawless recitation</small></div></div>
+    <div class="trust-item"><span class="trust-ic">👩‍🏫</span><div><b>Male / Female Tutors</b><small>Certified &amp; background-checked</small></div></div>
+    <div class="trust-item"><span class="trust-ic">🧭</span><div><b>Published Roadmap</b><small>Qaida → Nazra → Tajweed mastery</small></div></div>
+    <div class="trust-item"><span class="trust-ic">📊</span><div><b>Monthly Reports</b><small>Written progress for parents</small></div></div>
+  </div>
+</div></div>
+
+<!-- ================= STATS ================= -->
+<div class="section" style="padding-top:0"><div class="container">
+  <div class="stats-band reveal">
+    <div class="stats-grid">
+      <div><div class="stat-num"><span data-count="17">0</span></div><div class="stat-label">Makharij Taught</div></div>
+      <div><div class="stat-num"><span data-count="30">0</span></div><div class="stat-label">Juz Full Program</div></div>
+      <div><div class="stat-num"><span data-count="12">0</span></div><div class="stat-label">Months to Fluency (typical)</div></div>
+      <div><div class="stat-num"><span data-count="3">0</span></div><div class="stat-label">Free Trial Classes</div></div>
+    </div>
+  </div>
+</div></div>
+
+<!-- ================= WHAT IS TAJWEED ================= -->
+<div class="section section--alt"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">The Foundation</div>
+    <h2 class="section-title">What Is <span class="hl">Tajweed</span>, Really?</h2>
+    <p class="section-sub">Tajweed means "to make better" — giving every letter of the Quran its full right: the correct sound, from the correct place, for the correct length.</p>
+  </div>
+  <div class="grid grid--3">
+    <div class="card reveal"><div class="card-ic">👄</div><h3>Makharij — Articulation Points</h3><p>Every Arabic letter comes from an exact place in the mouth or throat. There are 17 of them. Saying ع from the wrong spot changes the word — we train your mouth until each letter lands perfectly.</p></div>
+    <div class="card reveal" data-delay="1"><div class="card-ic">✨</div><h3>Sifaat — Letter Characteristics</h3><p>Letters have qualities: heavy or light, whispered or voiced, stretched or clipped. Sifaat is what makes recitation sound beautiful instead of flat — and correct instead of wrong.</p></div>
+    <div class="card reveal" data-delay="2"><div class="card-ic">📏</div><h3>The Rules — Noon, Meem &amp; Madd</h3><p>What happens when ن meets ب? When do you stretch a vowel for 2 counts vs 6? These practical rules (Izhar, Idgham, Ikhfa, Madd…) are corrected live as you read, until they become habit.</p></div>
+  </div>
+  <p class="text-center reveal" style="margin-top:28px;color:var(--ink-soft);font-size:15.5px">You don't memorize rules from a book — <b>your tutor corrects them in your recitation, class after class,</b> until beautiful Tajweed is simply how you read.</p>
+</div></div>
+
+<!-- ================= LEARNING PATH ================= -->
+<div class="section" id="path"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Your Roadmap</div>
+    <h2 class="section-title">From First Letter to <span class="hl">Flawless Recitation</span></h2>
+    <p class="section-sub">A published, week-by-week path — you'll always know exactly where you are and what's next. Timelines are typical for 3 classes/week.</p>
+  </div>
+  <div class="grid grid--3 path-line">
+    <div class="card reveal">
+      <div class="stage-num">1</div>
+      <span class="stage-time">Stage 1 · 1–3 months</span>
+      <h3>Noorani Qaida</h3>
+      <p>Master the Arabic alphabet, Harakat (vowels), Tanween, and joining letters into words. For complete beginners of any age.</p>
+      <ul class="tick-list"><li><span class="t">✓</span>28 letters with correct Makharij from day one</li><li><span class="t">✓</span>Reading short words &amp; sentences</li><li><span class="t">✓</span>Graduation test before moving to Nazra</li></ul>
+    </div>
+    <div class="card reveal" data-delay="1">
+      <div class="stage-num">2</div>
+      <span class="stage-time">Stage 2 · 6–12 months</span>
+      <h3>Nazra Recitation</h3>
+      <p>Read the Quran fluently from the Mushaf, page by page. Basic Tajweed rules are corrected naturally as you read.</p>
+      <ul class="tick-list"><li><span class="t">✓</span>Fluency + speed building with a tutor listening</li><li><span class="t">✓</span>Practical Tajweed: Noon Sakinah, Meem Sakinah, basic Madd</li><li><span class="t">✓</span>Milestone: complete your first full Khatam</li></ul>
+    </div>
+    <div class="card reveal" data-delay="2">
+      <div class="stage-num">3</div>
+      <span class="stage-time">Stage 3 · Ongoing</span>
+      <h3>Tajweed Mastery</h3>
+      <p>Perfect every rule and refine every sound. Advanced students can pursue the Ijazah track — certified recitation with an unbroken chain.</p>
+      <ul class="tick-list"><li><span class="t">✓</span>Advanced rules: detailed Madd, Waqf &amp; Ibtida</li><li><span class="t">✓</span>Makharij perfection with audio drills</li><li><span class="t">✓</span>Optional Ijazah certification path</li></ul>
+    </div>
+  </div>
+</div></div>
+
+<!-- ================= COURSE-FINDER QUIZ ================= -->
+<div class="section section--alt" id="quiz"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">60-Second Quiz</div>
+    <h2 class="section-title">Find Your <span class="hl">Starting Level</span></h2>
+    <p class="section-sub">Answer 3 quick questions — get an honest recommendation for where to begin. No email required.</p>
+  </div>
+  <div class="quiz reveal" id="quizBox" aria-live="polite">
+    <div class="quiz-progress" id="quizProg"><span></span><span></span><span></span></div>
+    <div id="quizBody"></div>
+    <div class="quiz-nav">
+      <button type="button" class="btn btn--secondary" id="quizBack" style="display:none">← Back</button>
+      <button type="button" class="btn btn--primary btn--block" id="quizNext" disabled>Select an answer</button>
+    </div>
+  </div>
+</div></div>
+
+<!-- ================= COMMON MISTAKES ================= -->
+<div class="section"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Honest Talk</div>
+    <h2 class="section-title">Mistakes Almost <span class="hl">Everyone</span> Makes</h2>
+    <p class="section-sub">If you learned to read on your own or at a busy weekend madrasa, you probably make several of these. Our correction program finds and fixes each one — systematically.</p>
+  </div>
+  <div class="grid grid--3">
+    <div class="card reveal"><span class="mistake-no">❌ Common mistake</span><h3>Heavy vs. light letters</h3><p>Reading ص like س, or ط like ت. These are different letters — mixing them changes meanings.</p><span class="fix-yes">✓ Our fix</span><p style="margin-top:6px">Makharij drills with your tutor until heavy and light letters are second nature.</p></div>
+    <div class="card reveal" data-delay="1"><span class="mistake-no">❌ Common mistake</span><h3>Wrong Madd length</h3><p>Stretching vowels too short (or too long). Madd has exact counts — 2, 4, or 6 beats — not "however long feels right."</p><span class="fix-yes">✓ Our fix</span><p style="margin-top:6px">Your tutor counts with you in class until correct Madd lengths become automatic.</p></div>
+    <div class="card reveal" data-delay="2"><span class="mistake-no">❌ Common mistake</span><h3>Missing Ghunnah</h3><p>Skipping the nasal sound on ن and م where it's required. The recitation sounds "flat" without it.</p><span class="fix-yes">✓ Our fix</span><p style="margin-top:6px">Targeted Noon/Meem Sakinah exercises, corrected live in your daily reading.</p></div>
+    <div class="card reveal"><span class="mistake-no">❌ Common mistake</span><h3>Weak Qalqalah</h3><p>The "bounce" on ق ط ب ج د when they carry sukoon — most self-taught readers skip it entirely.</p><span class="fix-yes">✓ Our fix</span><p style="margin-top:6px">Slow, exaggerated practice in class, then natural speed — your tutor won't let it slide.</p></div>
+    <div class="card reveal" data-delay="1"><span class="mistake-no">❌ Common mistake</span><h3>Throat letters (ع ح ه)</h3><p>ع read like "a", ح like "h". These come from deep in the throat — English has no equivalent.</p><span class="fix-yes">✓ Our fix</span><p style="margin-top:6px">Mirror-and-repeat Makharij training: your tutor demonstrates, you repeat, until it's right.</p></div>
+    <div class="card reveal" data-delay="2"><span class="mistake-no">❌ Common mistake</span><h3>Stopping in the wrong place</h3><p>Pausing mid-phrase (Waqf) or restarting awkwardly breaks the meaning of verses.</p><span class="fix-yes">✓ Our fix</span><p style="margin-top:6px">Waqf &amp; Ibtida rules taught through real verses you read every class.</p></div>
+  </div>
+</div></div>
+
+<!-- ================= WHO IS THIS FOR ================= -->
+<div class="section section--alt"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Is This For You?</div>
+    <h2 class="section-title">Built for <span class="hl">Every Learner</span></h2>
+  </div>
+  <div class="grid grid--4">
+    <div class="card reveal text-center"><div class="card-ic" style="margin:0 auto">🧒</div><h3>Kids Starting Out (4+)</h3><p>Patient tutors, short focused lessons, and lots of encouragement. Most children finish Qaida in 1–3 months.</p></div>
+    <div class="card reveal text-center" data-delay="1"><div class="card-ic" style="margin:0 auto">🎒</div><h3>School-Age Kids</h3><p>After-school and weekend slots that fit around school. Parents get a written note after every class.</p></div>
+    <div class="card reveal text-center" data-delay="2"><div class="card-ic" style="margin:0 auto">👨‍💼</div><h3>Adults Relearning</h3><p>Learned as a child but it's rusty? Or never got the chance? Judgment-free 1-on-1 at your own pace.</p></div>
+    <div class="card reveal text-center" data-delay="3"><div class="card-ic" style="margin:0 auto">🌙</div><h3>New Muslims</h3><p>Start from absolute zero with tutors experienced in teaching converts. Learn to read, then to recite beautifully.</p></div>
+  </div>
+</div></div>
+
+<!-- ================= COURSE FEATURES ================= -->
+<div class="section" id="courses"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">What's Included</div>
+    <h2 class="section-title">Everything in <span class="hl">Every Plan</span></h2>
+    <p class="section-sub">No upsells, no hidden extras — these come standard, whichever plan you choose.</p>
+  </div>
+  <div class="grid grid--3">
+    <div class="card reveal"><div class="card-ic">🎧</div><h3>Live Correction, Every Class</h3><p>Your tutor listens to your full recitation and corrects Makharij and Tajweed on the spot — this is what pre-recorded courses can never do.</p></div>
+    <div class="card reveal" data-delay="1"><div class="card-ic">📕</div><h3>Free Tajweed Rules PDF</h3><p>Our illustrated Tajweed rules booklet — yours free when you join. Color-coded rules, examples from the Quran, practice exercises.</p></div>
+    <div class="card reveal" data-delay="2"><div class="card-ic">🔊</div><h3>Audio Practice Library</h3><p>Slow, clear teacher-model recordings for listen-and-repeat practice between classes. Train your ear all week long.</p></div>
+    <div class="card reveal"><div class="card-ic">📝</div><h3>Written Monthly Reports</h3><p>Pages read, rules covered, fluency progress, next milestones — a real written report for parents, not vague verbal updates.</p></div>
+    <div class="card reveal" data-delay="1"><div class="card-ic">🔄</div><h3>Free Tutor Switching</h3><p>Not clicking with your tutor? Switch free, anytime. Your child's comfort matters more than our scheduling convenience.</p></div>
+    <div class="card reveal" data-delay="2"><div class="card-ic">🕐</div><h3>Timezone-Friendly Slots</h3><p>USA, UK, Canada, Australia, Gulf — pick any slot including weekends. Reschedule with a day's notice.</p></div>
+  </div>
+</div></div>
+
+<!-- ================= HOW IT WORKS ================= -->
+<div class="section section--alt"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Getting Started</div>
+    <h2 class="section-title">Start in <span class="hl">3 Simple Steps</span></h2>
+  </div>
+  <div class="grid grid--3">
+    <div class="card reveal text-center"><div class="stage-num" style="margin:0 auto 16px">1</div><h3>Book Your Free Trial</h3><p>Message us on WhatsApp or fill the form below. Tell us the student's age and current level — it takes 2 minutes.</p></div>
+    <div class="card reveal text-center" data-delay="1"><div class="stage-num" style="margin:0 auto 16px">2</div><h3>Meet Your Tutor &amp; Get Assessed</h3><p>Enjoy 3 full trial classes. Your tutor assesses the reading level honestly and recommends the right starting stage.</p></div>
+    <div class="card reveal text-center" data-delay="2"><div class="stage-num" style="margin:0 auto 16px">3</div><h3>Learn &amp; Track Progress</h3><p>Start regular classes at your chosen plan. Watch fluency grow with notes after every class and reports every month.</p></div>
+  </div>
+</div></div>
+
+<!-- ================= PRICING ================= -->
+<div class="section" id="pricing"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Simple, Published Pricing</div>
+    <h2 class="section-title">Plans for <span class="hl">Every Family</span></h2>
+    <p class="section-sub">No "contact us for prices." Every plan is 1-on-1, live, with a certified tutor — billed monthly, cancel anytime. Sibling discount: 10–15% off.</p>
+  </div>
+  <div class="pricing-grid">
+    <div class="pricing-card reveal">
+      <div class="pricing-name">Starter</div><p class="pricing-desc">2 classes per week · 30 min each</p>
+      <div class="pricing-price">$35<small>/mo</small></div><div class="pricing-per">8 live classes · billed monthly · cancel anytime</div>
+      <ul class="pricing-feats"><li><span class="t">✓</span>1-on-1 certified tutor</li><li><span class="t">✓</span>Live correction every class</li><li><span class="t">✓</span>Free Tajweed rules PDF</li><li><span class="t">✓</span>Monthly progress report</li></ul>
+      <a class="btn btn--secondary btn--block" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20the%20Recitation%20Starter%20plan%20($35/mo%2C%202%20classes%2Fweek).">Choose Starter</a>
+    </div>
+    <div class="pricing-card featured reveal" data-delay="1">
+      <div class="pricing-flag">Most Popular</div>
+      <div class="pricing-name">Regular</div><p class="pricing-desc">3 classes per week · 30 min each</p>
+      <div class="pricing-price">$45<small>/mo</small></div><div class="pricing-per">12 live classes · billed monthly · cancel anytime</div>
+      <ul class="pricing-feats"><li><span class="t">✓</span>1-on-1 certified tutor</li><li><span class="t">✓</span>Live correction every class</li><li><span class="t">✓</span>Free Tajweed rules PDF + audio library</li><li><span class="t">✓</span>Weekly parent updates</li><li><span class="t">✓</span>Milestone tests &amp; certificates</li></ul>
+      <a class="btn btn--primary btn--block" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20the%20Recitation%20Regular%20plan%20($45/mo%2C%203%20classes%2Fweek).">Choose Regular</a>
+    </div>
+    <div class="pricing-card reveal" data-delay="2">
+      <div class="pricing-name">Intensive</div><p class="pricing-desc">5 classes per week · 30 min each</p>
+      <div class="pricing-price">$60<small>/mo</small></div><div class="pricing-per">20 live classes · billed monthly · cancel anytime</div>
+      <ul class="pricing-feats"><li><span class="t">✓</span>1-on-1 certified tutor</li><li><span class="t">✓</span>Priority tutor matching</li><li><span class="t">✓</span>Free Tajweed rules PDF + audio library</li><li><span class="t">✓</span>Daily parent updates</li></ul>
+      <a class="btn btn--secondary btn--block" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20the%20Recitation%20Intensive%20plan%20($60/mo%2C%205%20classes%2Fweek).">Choose Intensive</a>
+    </div>
+  </div>
+  <p class="text-center reveal" style="margin-top:24px;color:var(--ink-soft);font-size:15px">💳 Bank transfer, JazzCash/Easypaisa (Pakistan), or international transfer via Payoneer/Wise.<br/>🆓 Every plan starts with a <b>3-day free trial — no card required.</b></p>
+</div></div>
+
+<!-- ================= COUNTDOWN ================= -->
+<div class="section section--dark"><div class="container text-center">
+  <div class="eyebrow reveal">Limited Seats</div>
+  <h2 class="section-title reveal" data-delay="1">Next Free Trial Batch Starts In</h2>
+  <p class="section-sub reveal" data-delay="2" style="margin-bottom:32px">New trial batches begin every Monday — reserve your seat today.</p>
+  <div class="countdown reveal" data-delay="3" data-countdown-batch data-batch-day="1" data-batch-hour="9">
+    <div class="cd-cell"><div class="cd-num" data-cd="d">00</div><div class="cd-lbl">Days</div></div>
+    <div class="cd-cell"><div class="cd-num" data-cd="h">00</div><div class="cd-lbl">Hours</div></div>
+    <div class="cd-cell"><div class="cd-num" data-cd="m">00</div><div class="cd-lbl">Minutes</div></div>
+    <div class="cd-cell"><div class="cd-num" data-cd="s">00</div><div class="cd-lbl">Seconds</div></div>
+  </div>
+</div></div>
+
+
+<!-- ================= ABOUT & CONTACT ================= -->
+<div class="section section--alt" id="about"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">About Us</div>
+    <h2 class="section-title">The <span class="hl">TajweedPro</span> Approach</h2>
+  </div>
+  <div class="grid grid--2">
+    <div class="card reveal"><div class="card-ic">🌙</div><h3>Who We Are</h3><p>TajweedPro is a dedicated online academy for Quran recitation. We take students from Noorani Qaida foundations through fluent Nazra reading to advanced Tajweed mastery — always live and 1-on-1, so the tutor hears every letter you pronounce and corrects Makharij on the spot. Certified male and female tutors, a published learning roadmap, and monthly progress reports keep every family on track.</p></div>
+    <div class="card reveal" data-delay="1"><div class="card-ic">💬</div><h3>Contact Us</h3><p>Message us on <b>WhatsApp +92 306 5015322</b> — we reply within minutes, 7 days a week. We teach across all timezones: USA, UK, Canada, Australia and the Gulf, so there is always a slot that fits your family.</p><p style="margin-top:12px"><a class="btn btn--whatsapp" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20have%20a%20question%20about%20TajweedPro%20classes." target="_blank" rel="noopener">💬 Chat on WhatsApp</a></p></div>
+  </div>
+</div></div>
+
+<!-- ================= FEMALE TAJWEED TEACHER ================= -->
+<div class="section"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">For Daughters &amp; Sisters</div>
+    <h2 class="section-title">Female Tajweed Teacher <span class="hl">Online</span></h2>
+    <p class="section-sub">Find a female Tajweed teacher for your daughter — certified Qariahs teaching 1-on-1 from Noorani Qaida to advanced Tajweed. The most requested option by parents in the UK, USA and Gulf.</p>
+  </div>
+  <div class="grid grid--3">
+    <div class="card reveal"><div class="card-ic">🧕</div><h3>Certified Qariahs</h3><p>Our female Quran teachers hold Ijazah in Tajweed and specialize in teaching kids — patient, punctual and background-checked.</p></div>
+    <div class="card reveal" data-delay="1"><div class="card-ic">🏠</div><h3>Private Home Learning</h3><p>Your daughter learns Quran recitation online from home — comfortable, safe and fully supervised by you.</p></div>
+    <div class="card reveal" data-delay="2"><div class="card-ic">💬</div><h3>Request in One Tap</h3><p>Choose "Female tutor" when booking your free trial. Not the right fit? Switching is free, usually within 24 hours.</p></div>
+  </div>
+</div></div>
+
+<!-- ================= FAQ ================= -->
+<div class="section" id="faq"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Questions</div>
+    <h2 class="section-title">Frequently <span class="hl">Asked</span></h2>
+    <p class="section-sub">Real answers to the questions parents ask us most.</p>
+  </div>
+  <div class="faq-list reveal" data-faq>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">How do online Quran recitation classes work?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Classes run live 1-on-1 over Zoom or WhatsApp video at a time you choose. Your tutor shares their screen, listens to your recitation, corrects pronunciation in real time, and sends a short progress note after every class.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Are classes live or recorded?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Always live. Every class is a real-time 1-on-1 session with a certified tutor who listens and corrects your recitation as you read — never pre-recorded videos.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Does my child need to finish Noorani Qaida first?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Not necessarily. The free trial includes a reading assessment, and your tutor will tell you honestly whether to start with Qaida or jump straight into Nazra. Most children aged 6–7 can begin Nazra directly.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">How long does it take to learn Quran recitation?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Most students read fluently within 6–12 months at 3 classes per week. A complete Nazra (reading the full Quran once) typically takes 12–18 months. Timelines vary by age, practice, and starting level.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Is Tajweed included or a separate course?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Practical Tajweed is woven into every Nazra class — your tutor corrects Makharij and rules as you read. Students who want advanced mastery can move to the dedicated Advanced Tajweed track.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Can adults or new Muslims learn from scratch?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Absolutely. A large share of beginner students are adults and new Muslims starting from zero. Lessons move at your pace with patient, encouraging tutors.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">My child already reads but makes pronunciation mistakes. Can you help?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes — this is one of our specialties. The Tajweed Correction program assesses current recitation, identifies exact Makharij and rule errors, and rebuilds correct pronunciation systematically.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Can I request a female Quran tutor?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. Female tutors are available on request for children and sisters. All tutors are certified and background-checked.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">How much do online Quran recitation classes cost?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Plans start at $35/month for 2 classes per week, $45/month for 3 classes (most popular), and $60/month for 5 classes. All plans are 1-on-1, billed monthly, cancel anytime. Sibling discounts of 10–15% apply.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Can I request a female Tajweed teacher online for my daughter?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Absolutely. Female Tajweed teachers are our most requested option. Our certified Qariahs teach girls and sisters 1-on-1, from Noorani Qaida to advanced Tajweed — at no extra cost. Just select "Female tutor" when booking your free trial.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Do you offer online Tajweed classes in the UK?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. We teach many students across the UK with timings set to GMT/BST — after school and weekends. Our online Quran recitation course is popular with British Muslim families looking for qualified Tajweed teachers.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">How long does it take to learn Tajweed properly?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">For a child starting from Noorani Qaida, expect 6–12 months to read fluently, then another 6–12 months of Tajweed rules to recite beautifully. Adults learning from scratch typically need 12–18 months of steady 1-on-1 classes.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Do you offer online Quran classes in Dubai or the UAE?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. We have students across Dubai, Abu Dhabi and Sharjah. Timings are set to Gulf Standard Time (GST), and many expat families choose us for consistent 1-on-1 Tajweed instruction.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Is the 3-day free trial really free?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes — 3 full classes with a certified tutor, no card required and no obligation. If you don't love it, you simply don't continue.</div></div></div>
+  </div>
+</div></div>
+
+<!-- ================= PARENT REVIEWS (COMING SOON) ================= -->
+<div class="section section--alt" id="reviews"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Parent Reviews</div>
+    <h2 class="section-title">What Families <span class="hl">Say</span></h2>
+    <p class="section-sub">We're collecting verified reviews from our first families. Real words from real parents — coming soon, in sha Allah. In the meantime, experience us yourself with a free 3-day trial.</p>
+  </div>
+  <div class="text-center reveal">
+    <a class="btn btn--gold btn--lg" href="#trial">🎁 Try 3 Classes Free</a>
+  </div>
+</div></div>
+
+<!-- ================= CTA BAND ================= -->
+<div class="section" style="padding-top:0"><div class="container">
+  <div class="cta-band reveal">
+    <h2>Start Your 3-Day Free Trial Today</h2>
+    <p>No card required. Meet your tutor, experience a real recitation class, then decide. Seats for this week's batch are limited.</p>
+    <div class="hero-ctas">
+      <a href="#trial" class="btn btn--gold btn--lg">🎁 Claim Free Trial</a>
+      <a href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20a%20free%20trial%20of%20Quran%20recitation%20classes." target="_blank" rel="noopener" class="btn btn--ghost btn--lg">💬 Chat on WhatsApp</a>
+    </div>
+  </div>
+</div></div>
+
+<!-- ================= FREE TRIAL FORM ================= -->
+<div class="section section--alt" id="trial"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Get Started</div>
+    <h2 class="section-title">Book Your <span class="hl">Free Trial</span></h2>
+    <p class="section-sub">Fill this in — it opens WhatsApp with your details pre-filled. We reply within minutes.</p>
+  </div>
+  <form class="lead-form reveal" data-lead-form novalidate>
+    <h3 class="form-title">🎁 Free Trial Request</h3>
+    <p class="form-sub">3 days · live 1-on-1 · zero commitment</p>
+    <div class="form-group">
+      <label for="lf-name">Your name</label>
+      <input class="form-control" id="lf-name" name="name" type="text" placeholder="e.g. Ahmed Khan" required autocomplete="name" />
+    </div>
+    <div class="form-group">
+      <label for="lf-phone">WhatsApp number</label>
+      <input class="form-control" id="lf-phone" name="phone" type="tel" placeholder="e.g. +1 555 123 4567" required autocomplete="tel" />
+    </div>
+    <div class="form-group">
+      <label for="lf-course">Select course</label>
+      <select class="form-control" id="lf-course" name="course" required>
+        <option value="" disabled>Choose a course…</option>
+        <option selected>Nazra / Quran Recitation with Tajweed</option>
+        <option>Noorani Qaida (Beginner)</option>
+        <option>Advanced Tajweed &amp; Correction</option>
+        <option>Not sure — need guidance</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="lf-tutor">Tutor preference</label>
+      <select class="form-control" id="lf-tutor" name="tutor">
+        <option value="" disabled selected>Choose…</option>
+        <option>Male tutor</option>
+        <option>Female tutor</option>
+        <option>No preference</option>
+      </select>
+    </div>
+    <button type="submit" class="btn btn--whatsapp btn--lg btn--block"><span class="btn-icon">💬</span> Send via WhatsApp</button>
+    <p class="form-note">By submitting you agree to be contacted on WhatsApp at <b>+92 306 5015322</b>.</p>
+  </form>
+</div></div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#"><span class="brand-mark">☪</span><span>TajweedPro<small>QURAN RECITATION ACADEMY</small></span></a>
+        <p>Live 1-on-1 Quran recitation classes with Tajweed — from Noorani Qaida to advanced mastery. Certified male &amp; female tutors, flexible worldwide timings.</p>
+        <a class="footer-wa" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!" target="_blank" rel="noopener">💬 +92 306 5015322</a>
+      </div>
+      <div><h4 class="footer-h">Our Courses</h4><ul class="footer-links"><li><a href="#courses">Nazra &amp; Tajweed</a></li><li><a href="#path">Noorani Qaida</a></li><li><a href="#path">Advanced Tajweed</a></li><li><a href="../hifz-academy/index.html">Hifz Program →</a></li><li><a href="../arabic-language/index.html">Arabic Language →</a></li></ul></div>
+      <div><h4 class="footer-h">Quick Links</h4><ul class="footer-links"><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li><li><a href="about.html">About Us</a></li><li><a href="blog.html">Blog</a></li><li><a href="faqs.html">All FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="#quiz">Find My Level</a></li><li><a href="#trial">Free Trial</a></li><li><a href="https://quran-hub.pages.dev" target="_blank" rel="noopener">More courses →</a></li></ul></div>
+      <div><h4 class="footer-h">Contact</h4><ul class="footer-links"><li><a href="https://wa.me/923065015322">WhatsApp: +92 306 5015322</a></li><li><a href="#trial">Timings: 24/7 Worldwide</a></li><li><a href="#faq">USA · UK · Canada · Australia</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 TajweedPro — Quran Recitation Academy. All rights reserved.</span>
+      <span>Made with 🤍 for the Ummah</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating UI injected by features.js -->
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+<div class="mobile-cta" id="mobileCta">
+  <a class="btn btn--gold" href="#trial">🎁 Free Trial</a>
+  <a class="btn btn--whatsapp" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!" target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+
+<script src="../shared/features.js"></script>
+<script>
+  QuranFeatures.init({ mobileCta: true, toTop: true });
+</script>
+
+<!-- ================= COURSE-FINDER QUIZ LOGIC ================= -->
+<script>
+(function () {
+  "use strict";
+  var box = document.getElementById("quizBox");
+  if (!box) return;
+  var body = document.getElementById("quizBody"),
+      backBtn = document.getElementById("quizBack"),
+      nextBtn = document.getElementById("quizNext"),
+      prog = document.getElementById("quizProg").children;
+
+  var QUESTIONS = [
+    { q: "Can the student read Arabic letters right now?",
+      opts: [
+        { t: "No — complete beginner", v: 0 },
+        { t: "I know letters, but reading is slow", v: 1 },
+        { t: "I can read, but make mistakes", v: 1 },
+        { t: "I read fluently already", v: 2 }
+      ] },
+    { q: "What is the main goal?",
+      opts: [
+        { t: "Learn to read the Quran from scratch", v: 0 },
+        { t: "Read fluently with basic Tajweed", v: 1 },
+        { t: "Fix my pronunciation mistakes", v: 2 },
+        { t: "Master advanced Tajweed / Ijazah", v: 3 }
+      ] },
+    { q: "Who is the student?",
+      opts: [
+        { t: "Child (4–7 years)", v: "kid" },
+        { t: "Child (8–12 years)", v: "kid" },
+        { t: "Teenager (13–17)", v: "teen" },
+        { t: "Adult", v: "adult" },
+        { t: "New Muslim", v: "revert" }
+      ] }
+  ];
+
+  var RESULTS = {
+    qaida: {
+      title: "Start with: Noorani Qaida",
+      desc: "Begin at the very foundation — the Arabic alphabet with correct Makharij from day one. Most beginners complete Qaida in 1–3 months, then flow straight into Nazra. Your tutor will confirm this in the free trial assessment.",
+      cta: "Book my free Qaida trial"
+    },
+    nazra: {
+      title: "Start with: Nazra Foundation",
+      desc: "Begin reading the Quran page by page while your tutor builds fluency and corrects basic Tajweed live. Typical path: fluent reading in 6–12 months, first full Khatam in 12–18 months.",
+      cta: "Book my free Nazra trial"
+    },
+    correction: {
+      title: "Start with: Tajweed Correction Program",
+      desc: "You can read — now let's fix it. Your tutor will assess your recitation, pinpoint exact Makharij and rule errors, and rebuild correct pronunciation systematically. Most students hear the difference within weeks.",
+      cta: "Book my free assessment"
+    },
+    advanced: {
+      title: "Start with: Advanced Tajweed Track",
+      desc: "Perfect every rule — detailed Madd, Waqf & Ibtida, Makharij mastery — with the option to pursue Ijazah certification with an unbroken chain of transmission.",
+      cta: "Book my free advanced trial"
+    }
+  };
+
+  var step = 0, answers = [null, null, null], selected = null;
+
+  function renderQ() {
+    var Q = QUESTIONS[step];
+    var html = '<p class="quiz-q">' + (step + 1) + '. ' + Q.q + '</p><div class="quiz-opts" role="radiogroup">';
+    Q.opts.forEach(function (o, i) {
+      html += '<button type="button" class="quiz-opt' + (selected === i ? " sel" : "") + '" data-i="' + i + '" role="radio" aria-checked="' + (selected === i) + '"><span class="qo-dot"></span>' + o.t + '</button>';
+    });
+    body.innerHTML = html + "</div>";
+    for (var k = 0; k < prog.length; k++) prog[k].classList.toggle("done", k <= step);
+    backBtn.style.display = step > 0 ? "" : "none";
+    nextBtn.disabled = selected === null;
+    nextBtn.textContent = selected === null ? "Select an answer" : (step === 2 ? "See my result →" : "Next →");
+    var opts = body.querySelectorAll(".quiz-opt");
+    for (var j = 0; j < opts.length; j++) {
+      opts[j].addEventListener("click", function () {
+        selected = parseInt(this.getAttribute("data-i"), 10);
+        renderQ();
+      });
+    }
+  }
+
+  function result() {
+    var ability = QUESTIONS[0].opts[answers[0]].v;
+    var goal = QUESTIONS[1].opts[answers[1]].v;
+    var who = QUESTIONS[2].opts[answers[2]].v;
+    var key;
+    if (ability === 0) key = "qaida";
+    else if (goal === 3) key = "advanced";
+    else if (goal === 2) key = "correction";
+    else key = "nazra";
+    var R = RESULTS[key];
+    var whoNote = who === "kid" ? " Lessons are short, encouraging, and paced for children."
+      : who === "teen" ? " Flexible after-school and weekend slots available."
+      : who === "revert" ? " Our tutors are experienced with new Muslims starting from zero — patient and judgment-free."
+      : " Lessons move at your pace with a patient, encouraging tutor.";
+    var wa = "https://wa.me/923065015322?text=" + encodeURIComponent("Assalam-o-Alaikum! I took the level quiz. My result: " + R.title + ". I want to book a FREE trial class.");
+    body.innerHTML = '<div class="quiz-result"><span class="qr-badge">Your recommendation</span><h3>' + R.title + '</h3><p>' + R.desc + whoNote + '</p>' +
+      '<a class="btn btn--whatsapp btn--lg btn--block" href="' + wa + '" target="_blank" rel="noopener">💬 ' + R.cta + '</a>' +
+      '<p style="margin:14px 0 0"><button type="button" class="btn btn--ghost" id="quizRestart">↺ Retake quiz</button></p></div>';
+    for (var k = 0; k < prog.length; k++) prog[k].classList.add("done");
+    backBtn.style.display = "none"; nextBtn.style.display = "none";
+    document.getElementById("quizRestart").addEventListener("click", function () {
+      step = 0; answers = [null, null, null]; selected = null;
+      nextBtn.style.display = ""; renderQ();
+    });
+  }
+
+  backBtn.addEventListener("click", function () {
+    if (step > 0) { answers[step] = null; selected = answers[step - 1]; step--; renderQ(); }
+  });
+  nextBtn.addEventListener("click", function () {
+    if (selected === null) return;
+    answers[step] = selected; selected = null;
+    if (step < 2) { step++; renderQ(); } else { result(); }
+  });
+  renderQ();
+})();
+</script>
+
+<!--- ============================================================================
+  TAJWEEDPRO CHATBOT WIDGET — static, no backend, zero dependencies.
+  Drop this snippet just before </body> on any page. Floating 💬 button
+  bottom-right; opens a friendly chat panel with quick replies + a
+  Tajweed-specific knowledge base. Never invents facts — anything it
+  can't answer hands off to WhatsApp.
+  Number: +92 306 5015322 → wa.me/923065015322
+============================================================================= -->
+<style>
+  .cb-root, .cb-root * { box-sizing: border-box; font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .cb-fab {
+    position: fixed; right: 20px; bottom: 20px; z-index: 9990;
+    width: 64px; height: 64px; border-radius: 50%; border: 0; cursor: pointer;
+    background: linear-gradient(135deg, #0e6e6e, #0a4f4f); color: #fff; font-size: 30px;
+    display: grid; place-items: center;
+    box-shadow: 0 10px 30px rgba(14, 110, 110, 0.5);
+    transition: transform 0.3s cubic-bezier(0.22,1,0.36,1);
+  }
+  .cb-fab:hover { transform: scale(1.1); }
+  .cb-fab:active { transform: scale(0.95); }
+  .cb-fab::before {
+    content: ""; position: absolute; inset: 0; border-radius: 50%;
+    border: 3px solid #0e6e6e; animation: cb-pulse 2s ease-out infinite; pointer-events: none;
+  }
+  @keyframes cb-pulse { 0% { transform: scale(1); opacity: 0.8; } 100% { transform: scale(1.6); opacity: 0; } }
+  .cb-badge {
+    position: absolute; top: -2px; right: -2px; min-width: 24px; height: 24px;
+    border-radius: 999px; background: #c9a227; color: #fff;
+    font-size: 12px; font-weight: 700; display: grid; place-items: center;
+    padding: 0 6px; border: 2px solid #fff;
+  }
+  .cb-panel {
+    position: fixed; right: 20px; bottom: 96px; z-index: 9990;
+    width: min(360px, calc(100vw - 32px)); max-height: min(560px, calc(100dvh - 130px));
+    background: #fff; border-radius: 20px; overflow: hidden;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.28);
+    display: flex; flex-direction: column;
+    transform: translateY(24px) scale(0.96); opacity: 0; pointer-events: none;
+    transform-origin: bottom right;
+    transition: transform 0.35s cubic-bezier(0.22,1,0.36,1), opacity 0.3s;
+  }
+  .cb-panel.open { transform: none; opacity: 1; pointer-events: auto; }
+  .cb-head { background: linear-gradient(135deg, #0e6e6e, #0a4f4f); color: #fff; padding: 16px 18px; display: flex; align-items: center; gap: 12px; }
+  .cb-av {
+    width: 48px; height: 48px; border-radius: 50%; flex: 0 0 auto;
+    background: rgba(255,255,255,0.16);
+    display: grid; place-items: center; font-size: 24px; position: relative;
+  }
+  .cb-av::after {
+    content: ""; position: absolute; bottom: 1px; right: 1px; width: 13px; height: 13px;
+    border-radius: 50%; background: #25d366; border: 2px solid #0a4f4f;
+  }
+  .cb-head b { display: block; font-size: 16px; }
+  .cb-head small { color: #c9e8e0; font-size: 12.5px; }
+  .cb-close {
+    margin-left: auto; width: 44px; height: 44px; border-radius: 12px; border: 0; cursor: pointer;
+    background: rgba(255,255,255,0.14); color: #fff; font-size: 20px; display: grid; place-items: center;
+  }
+  .cb-body { background: #f2f7f6; padding: 16px; overflow-y: auto; flex: 1; display: flex; flex-direction: column; gap: 10px; min-height: 200px; }
+  .cb-msg {
+    max-width: 88%; background: #fff; border-radius: 4px 14px 14px 14px;
+    padding: 12px 14px; font-size: 14.5px; line-height: 1.55; color: #1a1a1a;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.12); animation: cb-in 0.35s cubic-bezier(0.22,1,0.36,1);
+  }
+  .cb-msg.user { align-self: flex-end; background: #d9f2ec; border-radius: 14px 4px 14px 14px; }
+  .cb-msg .cb-wa {
+    display: inline-block; margin-top: 10px; padding: 10px 18px; border-radius: 999px;
+    background: #25d366; color: #fff; font-weight: 700; font-size: 14px; text-decoration: none;
+  }
+  @keyframes cb-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .cb-chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 16px 12px; background: #f2f7f6; }
+  .cb-chips button {
+    min-height: 44px; padding: 10px 16px; border-radius: 999px; cursor: pointer;
+    border: 1.5px solid #0e6e6e; background: #fff; color: #0e6e6e;
+    font-size: 14px; font-weight: 600; transition: all 0.25s;
+  }
+  .cb-chips button:hover { background: #0e6e6e; color: #fff; }
+  .cb-foot { display: flex; gap: 8px; padding: 12px; background: #eef4f3; align-items: center; }
+  .cb-input {
+    flex: 1; min-height: 48px; border: 0; border-radius: 999px; padding: 12px 18px;
+    font-size: 15px; background: #fff; color: #1a1a1a; outline: none;
+    box-shadow: inset 0 0 0 1px #ddd;
+  }
+  .cb-input:focus { box-shadow: inset 0 0 0 2px #0e6e6e; }
+  .cb-send {
+    width: 52px; height: 52px; border-radius: 50%; border: 0; cursor: pointer; flex: 0 0 auto;
+    background: #0e6e6e; color: #fff; font-size: 22px; display: grid; place-items: center;
+    box-shadow: 0 4px 14px rgba(14,110,110,0.45); transition: transform 0.25s;
+  }
+  .cb-send:hover { transform: scale(1.1); }
+  @media (prefers-reduced-motion: reduce) { .cb-fab::before, .cb-msg { animation: none; } }
+</style>
+
+<div class="cb-root" id="cbRoot">
+  <div class="cb-panel" id="cbPanel" role="dialog" aria-label="TajweedPro chat assistant" aria-hidden="true">
+    <div class="cb-head">
+      <div class="cb-av">💬</div>
+      <div><b>TajweedPro Assistant</b><small>● Online — answers instantly</small></div>
+      <button class="cb-close" id="cbClose" aria-label="Close chat">✕</button>
+    </div>
+    <div class="cb-body" id="cbBody"></div>
+    <div class="cb-chips" id="cbChips"></div>
+    <div class="cb-foot">
+      <input class="cb-input" id="cbInput" type="text" placeholder="Ask about Tajweed classes…" aria-label="Ask about Tajweed classes" maxlength="300" />
+      <button class="cb-send" id="cbSend" aria-label="Send message">➤</button>
+    </div>
+  </div>
+  <button class="cb-fab" id="cbFab" aria-label="Chat with TajweedPro assistant" aria-expanded="false">💬
+    <span class="cb-badge" id="cbBadge">1</span>
+  </button>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var WA = "https://wa.me/923065015322";
+  function wa(text) { return WA + "?text=" + encodeURIComponent(text); }
+
+  var KB = [
+    { k: ["fee", "price", "cost", "much", "charges", "plan"],
+      a: "Our published pricing: <b>Starter $35/mo</b> (2 classes/week) · <b>Regular $45/mo</b> (3 classes/week, most popular) · <b>Intensive $60/mo</b> (5 classes/week). All plans are live 1-on-1, billed monthly, cancel anytime. Sibling discounts of 10–15% apply. Every plan starts with a <b>3-day free trial</b>. 🎁" },
+    { k: ["trial", "free class", "free lesson", "demo"],
+      a: "Your <b>3-day free trial</b> includes 3 full live 1-on-1 classes with a certified tutor — no card, no obligation. Want to book it? Tap below and tell us the student's age and level. 🎁",
+      wa: "Assalam-o-Alaikum! I want to book a FREE trial class." },
+    { k: ["female", "daughter", "sister", "lady", "girl", "woman", "qariah"],
+      a: "Yes! <b>Female tutors</b> are available for daughters and sisters at no extra cost. Just say \"female tutor\" when you book your free trial, and we'll match you with a certified Qariah. 🧕",
+      wa: "Assalam-o-Alaikum! I want a FEMALE tutor for Tajweed classes." },
+    { k: ["tajweed", "tajwid"],
+      a: "Tajweed means giving every Quranic letter its full right — the correct sound, from the correct place, for the correct length. We teach it practically: your tutor listens and corrects you live while you read, class after class, until beautiful Tajweed is simply how you read. 🕌" },
+    { k: ["makhraj", "makharij", "pronunciation", "articulation", "letter sound", "correct my"],
+      a: "Makharij are the <b>17 articulation points</b> — the exact places in the mouth and throat where each Arabic letter comes from. Your tutor trains your pronunciation with listen-and-repeat drills until every letter lands perfectly. 👄" },
+    { k: ["qaida", "qaeda", "beginner", "start", "alphabet", "kids", "child", "age", "son", "4 year", "5 year", "6 year"],
+      a: "Kids can start from <b>age 4</b>! We begin with Noorani Qaida — the Arabic alphabet, vowels, and joining letters — with correct Makharij from day one. Short, encouraging lessons. Most kids finish Qaida in 1–3 months. 🧒" },
+    { k: ["duration", "long", "minutes", "hour", "time per class", "class length"],
+      a: "Classes are <b>30 minutes</b> each, live 1-on-1. Most families choose 2, 3 or 5 classes per week. Short, focused sessions keep kids engaged. 🕐" },
+    { k: ["course", "program", "offer", "what do you teach", "nazra"],
+      a: "Our programs: <b>Noorani Qaida</b> (beginners), <b>Nazra recitation with Tajweed</b>, <b>Advanced Tajweed & Correction</b>, plus Hifz, Arabic Language, Translation and Tafseer through our academy family. Which one interests you? 📚" },
+    { k: ["zoom", "whatsapp video", "google meet", "how do classes work", "online how", "platform"],
+      a: "Classes run <b>live 1-on-1</b> over Zoom, WhatsApp video or Google Meet — whichever you prefer, at a time you choose. Your tutor shares their screen, listens to your recitation, and corrects you in real time. 📱" },
+    { k: ["correction", "mistake", "fix my recitation", "already read", "weak tajweed"],
+      a: "If you can already read but make pronunciation mistakes, our <b>Tajweed Correction program</b> assesses your recitation, pinpoints exact Makharij and rule errors, and rebuilds correct pronunciation step by step. Most students hear the difference within weeks. 🎯" },
+    { k: ["timing", "schedule", "when", "timezone", "usa", "uk", "canada", "australia", "dubai", "gulf"],
+      a: "We teach <b>24/7 across all timezones</b> — USA, UK, Canada, Australia, Gulf and Pakistan. Pick any slot that suits your family, including weekends. 🌍" },
+    { k: ["adult", "new muslim", "revert", "convert", "old"],
+      a: "Absolutely — many of our students are <b>adults and new Muslims</b> learning from zero. Lessons move at your pace with patient, encouraging tutors. It's never too late to learn the Quran. 🌙" },
+    { k: ["contact", "human", "talk", "call", "number", "whatsapp"],
+      a: "Chat with our team right now on WhatsApp — <b>+92 306 5015322</b>. We reply within minutes, 7 days a week. 💬",
+      wa: "Assalam-o-Alaikum! I have a question about TajweedPro classes." },
+    { k: ["salam", "hello", "hi", "hey", "assalam"],
+      a: "Wa Alaikum Assalam! 🌙 Welcome to TajweedPro. I can help with courses, fees, free trial, female teachers, and class timings. What would you like to know?" }
+  ];
+
+  var HANDOFF = "Let me connect you on WhatsApp and our team will confirm 🙂";
+  var HANDOFF_WA = "Assalam-o-Alaikum! I have a question about TajweedPro classes.";
+
+  var root = document.getElementById("cbRoot"),
+      fab = document.getElementById("cbFab"),
+      panel = document.getElementById("cbPanel"),
+      closeBtn = document.getElementById("cbClose"),
+      badge = document.getElementById("cbBadge"),
+      body = document.getElementById("cbBody"),
+      chips = document.getElementById("cbChips"),
+      input = document.getElementById("cbInput"),
+      send = document.getElementById("cbSend"),
+      greeted = false;
+
+  var CHIP_DEFS = [
+    { t: "📚 Courses", q: "What courses do you offer?" },
+    { t: "💰 Fees", q: "What are the fees?" },
+    { t: "🎁 Free Trial", q: "I want to book a free trial class" },
+    { t: "🧕 Female Teacher", q: "Can I get a female teacher for my daughter?" },
+    { t: "💬 Contact", q: "How can I contact you?" }
+  ];
+
+  function esc(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+
+  function addMsg(html, isUser) {
+    var d = document.createElement("div");
+    d.className = "cb-msg" + (isUser ? " user" : "");
+    d.innerHTML = html;
+    body.appendChild(d);
+    body.scrollTop = body.scrollHeight;
+  }
+
+  function answer(q) {
+    var text = (q || "").toLowerCase();
+    for (var i = 0; i < KB.length; i++) {
+      for (var j = 0; j < KB[i].k.length; j++) {
+        if (text.indexOf(KB[i].k[j]) !== -1) {
+          var html = KB[i].a;
+          if (KB[i].wa) html += '<br><a class="cb-wa" href="' + wa(KB[i].wa) + '" target="_blank" rel="noopener">💬 Continue on WhatsApp</a>';
+          return html;
+        }
+      }
+    }
+    return HANDOFF + '<br><a class="cb-wa" href="' + wa(HANDOFF_WA) + '" target="_blank" rel="noopener">💬 Chat on WhatsApp</a>';
+  }
+
+  function renderChips() {
+    chips.innerHTML = "";
+    CHIP_DEFS.forEach(function (c) {
+      var b = document.createElement("button");
+      b.type = "button"; b.textContent = c.t;
+      b.addEventListener("click", function () {
+        addMsg(esc(c.q), true);
+        setTimeout(function () { addMsg(answer(c.q)); }, 350);
+      });
+      chips.appendChild(b);
+    });
+  }
+
+  function greet() {
+    if (greeted) return; greeted = true;
+    renderChips();
+    addMsg("Assalam-o-Alaikum! 🌙 Welcome to <b>TajweedPro</b> — online Quran recitation classes with Tajweed, 1-on-1.");
+    setTimeout(function () {
+      addMsg("I can answer questions about <b>courses</b>, <b>fees</b>, the <b>free trial</b>, <b>female teachers</b> and <b>timings</b>. Tap a button below or type your question. 😊");
+    }, 500);
+  }
+
+  function openPanel() {
+    panel.classList.add("open"); panel.setAttribute("aria-hidden", "false");
+    fab.setAttribute("aria-expanded", "true"); badge.style.display = "none";
+    greet();
+    setTimeout(function () { input.focus(); }, 350);
+  }
+  function closePanel() {
+    panel.classList.remove("open"); panel.setAttribute("aria-hidden", "true");
+    fab.setAttribute("aria-expanded", "false");
+  }
+  fab.addEventListener("click", function () {
+    panel.classList.contains("open") ? closePanel() : openPanel();
+  });
+  closeBtn.addEventListener("click", closePanel);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closePanel(); });
+
+  function submit() {
+    var v = input.value.trim();
+    if (!v) { input.focus(); return; }
+    addMsg(esc(v), true); input.value = "";
+    setTimeout(function () { addMsg(answer(v)); }, 400);
+  }
+  send.addEventListener("click", submit);
+  input.addEventListener("keydown", function (e) { if (e.key === "Enter") submit(); });
+})();
+</script>
+<!--- /TAJWEEDPRO CHATBOT WIDGET ================================================== -->
+
+
+
+
+
+<!-- ================= LEGAL MODALS ================= -->
+<div class="legal-overlay" id="legalOverlay" hidden>
+  <div class="legal-box" role="dialog" aria-modal="true" aria-labelledby="legalTitle">
+    <button class="legal-close" id="legalClose" aria-label="Close">✕</button>
+    <h3 id="legalTitle"></h3>
+    <div id="legalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var overlay=document.getElementById('legalOverlay'),
+      title=document.getElementById('legalTitle'),
+      body=document.getElementById('legalBody');
+  var docs={
+    privacy:{t:'Privacy Policy',h:'<p><b>What we collect:</b> When you book a free trial, we ask for your name, WhatsApp number, course choice and tutor preference — only what is needed to arrange your classes.</p><p><b>How we use it:</b> Your details are used solely to contact you about classes, send progress reports and class reminders on WhatsApp. We never sell, rent or share your personal information with third parties for marketing.</p><p><b>Payments:</b> Monthly fees are confirmed over WhatsApp; we do not store card details on this website.</p><p><b>Your rights:</b> Message us on WhatsApp at any time to update or delete your information.</p>'},
+    terms:{t:'Terms of Service',h:'<p><b>Free trial:</b> The 3-day trial includes 3 full live 1-on-1 classes. No card is required and there is no obligation to continue.</p><p><b>Fees & cancellation:</b> Monthly fees are billed in advance and confirmed on WhatsApp. You may cancel anytime — classes already paid for are completed, no lock-in.</p><p><b>Conduct:</b> Classes are 1-on-1 live sessions. Students are expected to join on time; missed classes can be rescheduled with 12 hours notice.</p><p><b>Contact:</b> For any question about these terms, WhatsApp us at +92 306 5015322.</p>'}
+  };
+  function openDoc(k){var d=docs[k];if(!d)return;title.textContent=d.t;body.innerHTML=d.h;overlay.hidden=false;document.body.style.overflow='hidden';}
+  function closeDoc(){overlay.hidden=true;document.body.style.overflow='';}
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('[data-legal]');
+    if(t){e.preventDefault();openDoc(t.getAttribute('data-legal'));return;}
+    if(e.target===overlay||e.target.closest('#legalClose'))closeDoc();
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!overlay.hidden)closeDoc();});
+})();
+</script>
+</body>
+</html>

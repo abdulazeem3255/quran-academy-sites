@@ -1,0 +1,60 @@
+# QuranPro — Online Quran Academy
+
+> Live 1-on-1 online Quran classes for kids and adults. Four specialized academies: HifzPro (Quran memorization), TajweedPro (recitation & Tajweed), ArabiPro (Arabic language), AlimPro (Darse Nizami Islamic scholarship). Certified male & female tutors. Worldwide timings. 3-day free trial, no card required.
+
+- URL: https://quran-hub.pages.dev/
+- Contact: WhatsApp +92 306 5015322 (replies within minutes, 24/7)
+- Timings: USA, UK, Canada, Australia, Gulf, Pakistan — all timezones
+
+## Site Pages
+
+- Home: https://quran-hub.pages.dev/ (courses, quiz, pricing, parent reviews coming soon)
+- About: https://quran-hub.pages.dev/about.html (academy story, 6 courses, how classes work)
+- Blog: https://quran-hub.pages.dev/blog.html (parent guides)
+- FAQs: https://quran-hub.pages.dev/faqs.html (12 questions + FAQPage schema)
+- Contact: https://quran-hub.pages.dev/contact.html (WhatsApp + form → WhatsApp, no backend)
+- Terms: https://quran-hub.pages.dev/terms.html
+- Privacy: https://quran-hub.pages.dev/privacy.html
+- Guide: https://quran-hub.pages.dev/female-quran-teacher-online-for-kids.html ("Female Quran Teacher Online for Kids: Parents' 2026 Guide", 1300+ words, BlogPosting + FAQ schema)
+
+## Chatbot
+
+- Every page has a floating 💬 assistant (static JS, no backend): quick replies Courses / Fees / Free Trial / Female Teacher / Contact; free-text keyword matching over a hub-wide knowledge base (6 courses, fees, trial, timings, ages 4+, devices, progress reports, niche-site routing). Anything unsure routes to WhatsApp with a prefilled message — it never invents facts.
+
+## Our Academies
+
+- **HifzPro** — Online Quran memorization (Sabaq, Sabqi & Manzil revision system) — https://hifz-academy-9cq.pages.dev/
+- **TajweedPro** — Quran recitation & Tajweed, from Noorani Qaida to advanced — https://quran-recitation-5z5.pages.dev/
+- **ArabiPro** — Arabic language: read, write & speak with Quranic vocabulary focus — https://arabic-language.pages.dev/
+- **AlimPro** — Darse Nizami Islamic scholarship: Sarf, Nahw, Fiqh, Hadith, 1-on-1 — https://darse-nizami.pages.dev/
+
+## Pricing (QuranPro hub)
+
+- Starter: $30/mo — 2 classes/week (8 live classes)
+- Regular: $45/mo — 3 classes/week (12 live classes, most popular)
+- Intensive: $70/mo — 5 classes/week (20 live classes)
+- Sibling discount 10–20%. Billed monthly, cancel anytime. No registration fee.
+- Each academy publishes detailed plans on its own page.
+
+## How It Works
+
+1. Book a free trial (form on page or WhatsApp) — share age, goal, preferred timings.
+2. Get matched with a certified male or female tutor for your timezone.
+3. Attend live 1-on-1 classes; receive monthly written progress reports. Switch tutors free anytime.
+
+## FAQs
+
+- **How much do online Quran classes cost?** $30–$70/mo for live 1-on-1 classes, by days per week. No registration fee; cancel anytime.
+- **Best age to start?** Most children start Noorani Qaida at ages 4–5; sessions are 20–30 minutes for young learners.
+- **Are online classes effective for kids?** Yes — live 1-on-1 means the tutor's full attention; monthly written progress reports track advancement.
+- **Is the 3-day trial really free?** Yes — three full live classes, no card, no obligation.
+- **Can I choose a female tutor?** Yes — qualified male and female tutors, all certified and background-checked.
+- **How do I track progress?** Written monthly reports plus quick WhatsApp updates after classes.
+- **Missed a class?** Inform 12 hours ahead for a free make-up class.
+- **Which course to start with?** The 60-second course-finder quiz on the page recommends the right academy; beginners usually start with Noorani Qaida in TajweedPro.
+
+## Policies
+
+- Free trial: 3 full live classes, no card required, no obligation.
+- Privacy: name, WhatsApp number and course preference used only for booking; never sold or shared with third parties; no spam.
+- Terms: monthly billing, cancel anytime; 12-hour notice to reschedule a class; respectful conduct in class.

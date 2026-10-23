@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="hifz">
+<head>
+<meta charset="UTF-8" />
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4K7GKMZLHG"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-4K7GKMZLHG');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&family=Marcellus&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../shared/design-system.css" />
+<style>
+  .page-hero{background:linear-gradient(135deg,var(--primary-deep),var(--primary-dark));color:#fff;text-align:center;padding:76px 20px 60px;position:relative;overflow:hidden;}
+  .page-hero::after{content:"";position:absolute;top:-80px;right:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.35),transparent 70%);}
+  .page-hero h1{color:#fff;font-size:clamp(28px,5vw,44px);margin:0 0 14px;line-height:1.3;position:relative;}
+  .page-hero p{color:rgba(255,255,255,.88);max-width:680px;margin:0 auto;font-size:16.5px;line-height:1.75;position:relative;}
+  .crumb{font-size:13.5px;color:rgba(255,255,255,.72);margin-bottom:16px;position:relative;}
+  .crumb a{color:#f3d27a;text-decoration:none;}
+  .article-meta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;font-size:13.5px;color:rgba(255,255,255,.75);margin-top:20px;position:relative;}
+  .prose{max-width:820px;margin:0 auto;font-size:16.5px;line-height:1.85;color:var(--ink-soft);}
+  .prose h2{font-size:clamp(22px,3.5vw,30px);color:var(--ink);margin:46px 0 16px;line-height:1.35;}
+  .prose h3{font-size:19px;color:var(--primary-dark);margin:32px 0 12px;}
+  .prose p{margin:0 0 18px;}
+  .prose ul,.prose ol{margin:0 0 22px;padding-left:24px;display:grid;gap:10px;}
+  .prose li::marker{color:var(--primary);}
+  .prose a{color:var(--primary-dark);font-weight:600;}
+  .prose figure{margin:34px 0;text-align:center;}
+  .prose img{max-width:100%;border-radius:var(--r-lg);box-shadow:var(--shadow-lg);}
+  .prose figcaption{font-size:13.5px;color:var(--muted);margin-top:10px;}
+  .callout{background:var(--primary-soft);border-left:5px solid var(--gold);border-radius:0 var(--r-md) var(--r-md) 0;padding:18px 22px;margin:28px 0;font-size:15.5px;line-height:1.75;color:var(--ink-soft);}
+  .callout b{color:var(--primary-dark);}
+  .contact-grid{display:grid;gap:26px;max-width:960px;margin:0 auto;}
+  @media(min-width:860px){.contact-grid{grid-template-columns:1fr 1.1fr;align-items:start;}}
+  .wa-card{background:linear-gradient(135deg,#075e54,#128c7e);border-radius:var(--r-lg);padding:36px 30px;color:#fff;text-align:center;box-shadow:var(--shadow-lg);}
+  .wa-card h3{color:#fff;font-size:22px;margin:0 0 10px;}
+  .wa-card p{color:rgba(255,255,255,.88);font-size:15.5px;line-height:1.7;margin:0 0 8px;}
+  .wa-big{font-size:clamp(22px,4vw,30px);font-weight:800;color:#fff;margin:14px 0 22px !important;letter-spacing:.01em;}
+  .blog-grid{display:grid;gap:26px;max-width:920px;margin:0 auto;}
+  @media(min-width:720px){.blog-grid{grid-template-columns:1fr 1fr;}}
+  .post-card{background:#fff;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-lg);display:flex;flex-direction:column;border-top:5px solid var(--gold);}
+  .post-card img{width:100%;height:220px;object-fit:cover;}
+  .post-card .pc-body{padding:26px;display:flex;flex-direction:column;gap:12px;flex:1;}
+  .post-card h3{font-size:20px;margin:0;line-height:1.45;}
+  .post-card h3 a{color:var(--ink);text-decoration:none;}
+  .post-card h3 a:hover{color:var(--primary-dark);}
+  .post-tag{align-self:flex-start;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--primary-dark);background:var(--primary-soft);padding:5px 12px;border-radius:99px;}
+  .post-card p{font-size:15px;color:var(--ink-soft);line-height:1.7;margin:0;flex:1;}
+  .post-card .read-more{color:var(--primary-dark);font-weight:700;text-decoration:none;font-size:15px;}
+  .post-date{font-size:13px;color:var(--muted);}
+  .toc{background:var(--primary-soft);border-radius:var(--r-md);padding:22px 26px;margin:30px 0;}
+  .toc b{display:block;margin-bottom:12px;color:var(--primary-dark);font-size:16px;}
+  .toc ol{margin:0;padding-left:20px;display:grid;gap:8px;font-size:15px;}
+  .toc a{color:var(--ink);text-decoration:none;}
+  .toc a:hover{color:var(--primary-dark);}
+</style>
+<link rel="canonical" href="https://hifz-academy-9cq.pages.dev/contact.html" />
+<title>Contact HifzPro | Book Free Hifz Trial on WhatsApp</title>
+<meta name="description" content="Contact HifzPro — WhatsApp +92 306 5015322 for Hifz class bookings, fees, timings & female teachers. Replies within minutes, 7 days a week, 24/7 worldwide." />
+<meta name="robots" content="index, follow" />
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://hifz-academy-9cq.pages.dev/contact.html" />
+<meta property="og:image" content="https://hifz-academy-9cq.pages.dev/images/hero-hifz.jpg" />
+<meta property="og:image:alt" content="Contact HifzPro | Book Free Hifz Trial on WhatsApp" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:title" content="Contact HifzPro | Book Free Hifz Trial on WhatsApp" />
+<meta property="og:description" content="Contact HifzPro — WhatsApp +92 306 5015322 for Hifz class bookings, fees, timings & female teachers. Replies within minutes, 7 days a week, 24/7 worldwide." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Contact HifzPro | Book Free Hifz Trial on WhatsApp" />
+<meta name="twitter:description" content="Contact HifzPro — WhatsApp +92 306 5015322 for Hifz class bookings, fees, timings & female teachers. Replies within minutes, 7 days a week, 24/7 worldwide." />
+<meta name="twitter:image" content="https://hifz-academy-9cq.pages.dev/images/hero-hifz.jpg" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ContactPage","name":"Contact HifzPro",
+     "url":"https://hifz-academy-9cq.pages.dev/contact.html","description":"Contact HifzPro on WhatsApp at +92 306 5015322 for Hifz class bookings, fees, timings and female teacher requests."}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "HifzPro",
+  "url": "https://hifz-academy-9cq.pages.dev/",
+  "contactPoint": {"@type": "ContactPoint", "telephone": "+92-306-5015322",
+    "contactType": "customer service", "availableLanguage": ["English", "Urdu", "Arabic"],
+    "url": "https://wa.me/923065015322"}
+}
+</script>
+</head>
+<body>
+<!-- ================= STICKY HEADER ================= -->
+<header class="site-header" id="siteHeader">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="brand-mark">☪</span><span>HifzPro<small>ONLINE HIFZ ACADEMY</small></span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="faqs.html">FAQs</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a class="btn btn--primary btn--sm nav-cta" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20to%20book%20a%20FREE%20Hifz%20trial%20class." target="_blank" rel="noopener">🎁 Free Trial</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+  <nav class="nav-mobile" id="navMobile" aria-label="Mobile">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="faqs.html">FAQs</a>
+    <a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+    <a href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20to%20book%20a%20FREE%20Hifz%20trial%20class." target="_blank" rel="noopener" style="color:var(--primary);font-weight:700">🎁 Book Free Trial</a>
+  </nav>
+</header>
+
+<!-- ================= PAGE HERO ================= -->
+<section class="page-hero">
+  <div class="container">
+    <div class="crumb"><a href="index.html">Home</a> &nbsp;›&nbsp; Contact</div>
+    <h1 class="reveal">Contact HifzPro</h1>
+    <p class="reveal" data-delay="1">Questions about Hifz classes, fees, timings or female teachers? Message us — we reply within minutes, 7 days a week.</p>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<div class="section"><div class="container">
+  <div class="contact-grid">
+    <div class="wa-card reveal">
+      <div style="font-size:52px;margin-bottom:10px">💬</div>
+      <h3>Chat on WhatsApp</h3>
+      <p>The fastest way to reach us — free trial bookings, fee questions, tutor requests and class timings.</p>
+      <p class="wa-big">+92 306 5015322</p>
+      <a class="btn btn--gold btn--lg" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20have%20a%20question%20about%20HifzPro%20Hifz%20classes." target="_blank" rel="noopener">💬 Open WhatsApp Chat</a>
+      <p style="margin-top:18px;font-size:14px">⏰ Available 24/7 · USA · UK · Canada · Australia · Gulf</p>
+    </div>
+    <form class="lead-form reveal" id="contactForm" data-delay="1" novalidate>
+      <h3 class="form-title">📩 Send Us a Message</h3>
+      <p class="form-sub">Fill this in — it opens WhatsApp with your message pre-filled. No login needed.</p>
+      <div class="form-group">
+        <label for="cf-name">Your name</label>
+        <input class="form-control" id="cf-name" name="name" type="text" placeholder="e.g. Ahmed Khan" required autocomplete="name" />
+      </div>
+      <div class="form-group">
+        <label for="cf-phone">Your WhatsApp number</label>
+        <input class="form-control" id="cf-phone" name="phone" type="tel" placeholder="e.g. +1 555 123 4567" required autocomplete="tel" />
+      </div>
+      <div class="form-group">
+        <label for="cf-course">Course interest</label>
+        <select class="form-control" id="cf-course" name="course" required>
+          <option value="" disabled selected>Choose a course…</option>
+          <option>Hifz (Quran Memorization)</option>
+          <option>Juz Amma Memorization (kids starter)</option>
+          <option>Weekend-Only Hifz</option>
+          <option>Hifz Restart Program</option>
+          <option>Not sure — need guidance</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="cf-msg">Your message</label>
+        <textarea class="form-control" id="cf-msg" name="message" rows="4" placeholder="e.g. I want Hifz classes for my 9-year-old daughter with a female teacher, after school UK time."></textarea>
+      </div>
+      <button type="submit" class="btn btn--whatsapp btn--lg btn--block"><span class="btn-icon">💬</span> Send via WhatsApp</button>
+      <p class="form-note">Your details are only used to reply to you — see our <a href="privacy.html">Privacy Policy</a>.</p>
+    </form>
+  </div>
+</div></div>
+
+<!-- ================= OTHER WAYS ================= -->
+<div class="section section--alt"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Good to Know</div>
+    <h2 class="section-title">Before You <span class="hl">Message Us</span></h2>
+  </div>
+  <div class="grid grid--3">
+    <div class="card reveal"><div class="card-ic">🎁</div><h3>Free Trial First</h3><p>Every new family starts with 3 free live classes — no card, no obligation. Most questions are answered best by simply trying a class.</p></div>
+    <div class="card reveal" data-delay="1"><div class="card-ic">🧕</div><h3>Female Teachers</h3><p>Certified Hafizas are available for daughters, sisters and ladies. Mention it in your message and we'll match you.</p></div>
+    <div class="card reveal" data-delay="2"><div class="card-ic">🌍</div><h3>All Timezones</h3><p>We teach 24/7 across the USA, UK, Canada, Australia and the Gulf — tell us your city and we'll find a slot.</p></div>
+  </div>
+  <div class="text-center reveal" style="margin-top:32px">
+    <p style="color:var(--ink-soft);font-size:15.5px;line-height:1.7;max-width:640px;margin:0 auto 20px">Looking for other Quran courses — Qaida, Nazra, Arabic, Translation or Tafseer? Visit our sister hub:</p>
+    <a class="btn btn--secondary" href="https://quran-hub.pages.dev" target="_blank" rel="noopener">📖 More courses: QuranHub</a>
+  </div>
+</div></div>
+
+<script>
+(function () {
+  var form = document.getElementById("contactForm");
+  if (!form) return;
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = form.querySelector("[name='name']").value.trim();
+    var phone = form.querySelector("[name='phone']").value.trim();
+    var course = form.querySelector("[name='course']").value;
+    var msg = form.querySelector("[name='message']").value.trim();
+    var firstBad = !name ? form.querySelector("[name='name']")
+      : !phone ? form.querySelector("[name='phone']")
+      : !course ? form.querySelector("[name='course']") : null;
+    if (firstBad) {
+      firstBad.style.borderColor = "#e11d48"; firstBad.focus();
+      setTimeout(function () { firstBad.style.borderColor = ""; }, 2500);
+      return;
+    }
+    var text = "Assalam-o-Alaikum! I am contacting HifzPro.\n\n" +
+      "Name: " + name + "\n" +
+      "My WhatsApp: " + phone + "\n" +
+      "Course interest: " + course +
+      (msg ? "\nMessage: " + msg : "");
+    window.open("https://wa.me/923065015322?text=" + encodeURIComponent(text), "_blank", "noopener");
+  });
+})();
+</script>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><span class="brand-mark">☪</span><span>HifzPro<small>ONLINE HIFZ ACADEMY</small></span></a>
+        <p>Live 1-on-1 Quran memorization for kids and adults — certified male &amp; female Huffaz tutors, the Sabaq · Sabqi · Manzil revision system, and weekly parent reports.</p>
+        <a class="footer-wa" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!" target="_blank" rel="noopener">💬 +92 306 5015322</a>
+      </div>
+      <div><h4 class="footer-h">Program</h4><ul class="footer-links"><li><a href="index.html#method">Sabaq · Sabqi · Manzil</a></li><li><a href="index.html#pricing">Pricing</a></li><li><a href="index.html#trial">Free Trial</a></li><li><a href="blog.html">Blog</a></li></ul></div>
+      <div><h4 class="footer-h">Quick Links</h4><ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul></div>
+      <div><h4 class="footer-h">Contact</h4><ul class="footer-links"><li><a href="https://wa.me/923065015322" target="_blank" rel="noopener">WhatsApp: +92 306 5015322</a></li><li><a href="contact.html">Timings: 24/7 Worldwide</a></li><li><a href="https://quran-hub.pages.dev" target="_blank" rel="noopener">More courses: QuranHub</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 HifzPro — Hifz Academy. All rights reserved.</span>
+      <span>Made with 🤍 for the Ummah</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating UI -->
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+<script src="../shared/features.js"></script>
+<script>QuranFeatures.init({ toTop: true });</script>
+<script src="chatbot.js"></script>
+
+<script>QuranFeatures.init({ mobileCta: true, toTop: true });</script>
+<!--- ============================================================================
+  WHATSAPP CHAT WIDGET — self-contained, zero dependencies.
+  Drop this snippet just before 
+
+</body> on any page. Works standalone
+  (all CSS/JS inline). Touch targets >= 44px. Mobile-first.
+  Number: +92 306 5015322 → wa.me/923065015322
+============================================================================= -->
+<style>
+  .qw-root, .qw-root * { box-sizing: border-box; font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .qw-fab {
+    position: fixed; right: 20px; bottom: 20px; z-index: 9990;
+    width: 64px; height: 64px; border-radius: 50%; border: 0; cursor: pointer;
+    background: #25d366; color: #fff; font-size: 32px;
+    display: grid; place-items: center;
+    box-shadow: 0 10px 30px rgba(37, 211, 102, 0.5);
+    transition: transform 0.3s cubic-bezier(0.22,1,0.36,1);
+  }
+  .qw-fab:hover { transform: scale(1.1) rotate(6deg); }
+  .qw-fab:active { transform: scale(0.95); }
+  .qw-fab::before {
+    content: ""; position: absolute; inset: 0; border-radius: 50%;
+    border: 3px solid #25d366; animation: qw-pulse 2s ease-out infinite; pointer-events: none;
+  }
+  @keyframes qw-pulse { 0% { transform: scale(1); opacity: 0.8; } 100% { transform: scale(1.6); opacity: 0; } }
+  .qw-badge {
+    position: absolute; top: -2px; right: -2px; min-width: 24px; height: 24px;
+    border-radius: 999px; background: #e11d48; color: #fff;
+    font-size: 12px; font-weight: 700; display: grid; place-items: center;
+    padding: 0 6px; border: 2px solid #fff;
+  }
+  .qw-panel {
+    position: fixed; right: 20px; bottom: 96px; z-index: 9990;
+    width: min(360px, calc(100vw - 32px)); max-height: min(520px, calc(100dvh - 130px));
+    background: #fff; border-radius: 20px; overflow: hidden;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.28);
+    display: flex; flex-direction: column;
+    transform: translateY(24px) scale(0.96); opacity: 0; pointer-events: none;
+    transform-origin: bottom right;
+    transition: transform 0.35s cubic-bezier(0.22,1,0.36,1), opacity 0.3s;
+  }
+  .qw-panel.open { transform: none; opacity: 1; pointer-events: auto; }
+  .qw-head { background: #075e54; color: #fff; padding: 18px; display: flex; align-items: center; gap: 12px; }
+  .qw-av {
+    width: 48px; height: 48px; border-radius: 50%; flex: 0 0 auto;
+    background: linear-gradient(135deg, #128c7e, #075e54);
+    display: grid; place-items: center; font-size: 24px; position: relative;
+  }
+  .qw-av::after {
+    content: ""; position: absolute; bottom: 1px; right: 1px; width: 13px; height: 13px;
+    border-radius: 50%; background: #25d366; border: 2px solid #075e54;
+  }
+  .qw-head b { display: block; font-size: 16px; }
+  .qw-head small { color: #bfe9d2; font-size: 12.5px; }
+  .qw-close {
+    margin-left: auto; width: 44px; height: 44px; border-radius: 12px; border: 0; cursor: pointer;
+    background: rgba(255,255,255,0.14); color: #fff; font-size: 20px; display: grid; place-items: center;
+  }
+  .qw-body { background: #ece5dd; padding: 16px; overflow-y: auto; flex: 1; display: flex; flex-direction: column; gap: 10px; }
+  .qw-msg {
+    max-width: 85%; background: #fff; border-radius: 4px 14px 14px 14px;
+    padding: 12px 14px; font-size: 14.5px; line-height: 1.55; color: #1a1a1a;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.12); animation: qw-in 0.4s cubic-bezier(0.22,1,0.36,1);
+  }
+  @keyframes qw-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .qw-msg .qw-time { display: block; text-align: right; font-size: 11px; color: #8a8a8a; margin-top: 4px; }
+  .qw-quick { display: flex; flex-wrap: wrap; gap: 8px; }
+  .qw-quick button {
+    min-height: 44px; padding: 10px 18px; border-radius: 999px; cursor: pointer;
+    border: 1.5px solid #25d366; background: #fff; color: #128c7e;
+    font-size: 14px; font-weight: 600; transition: all 0.25s;
+  }
+  .qw-quick button:hover { background: #25d366; color: #fff; transform: translateY(-2px); }
+  .qw-foot { display: flex; gap: 8px; padding: 12px; background: #f0f0f0; align-items: center; }
+  .qw-input {
+    flex: 1; min-height: 48px; border: 0; border-radius: 999px; padding: 12px 18px;
+    font-size: 15px; background: #fff; color: #1a1a1a; outline: none;
+    box-shadow: inset 0 0 0 1px #ddd;
+  }
+  .qw-input:focus { box-shadow: inset 0 0 0 2px #25d366; }
+  .qw-send {
+    width: 52px; height: 52px; border-radius: 50%; border: 0; cursor: pointer; flex: 0 0 auto;
+    background: #25d366; color: #fff; font-size: 22px; display: grid; place-items: center;
+    box-shadow: 0 4px 14px rgba(37,211,102,0.45); transition: transform 0.25s;
+  }
+  .qw-send:hover { transform: scale(1.1); }
+  .qw-send:active { transform: scale(0.94); }
+  @media (prefers-reduced-motion: reduce) { .qw-fab::before, .qw-msg { animation: none; } }
+</style>
+
+<div class="qw-root" id="qwRoot">
+  <div class="qw-panel" id="qwPanel" role="dialog" aria-label="Chat with us on WhatsApp" aria-hidden="true">
+    <div class="qw-head">
+      <div class="qw-av">☪</div>
+      <div><b>HifzPro</b><small>● Online now — replies within minutes</small></div>
+      <button class="qw-close" id="qwClose" aria-label="Close chat">✕</button>
+    </div>
+    <div class="qw-body" id="qwBody">
+      <div class="qw-msg">Assalam-o-Alaikum! 🌙 Welcome to HifzPro.<span class="qw-time" id="qwTime1"></span></div>
+      <div class="qw-msg">How can we help you today? Tap a question below or type your own message.<span class="qw-time" id="qwTime2"></span></div>
+      <div class="qw-quick">
+        <button type="button" data-qw="Assalam-o-Alaikum! I want to know the course fees.">💰 Course fees?</button>
+        <button type="button" data-qw="Assalam-o-Alaikum! I want to book a FREE trial class.">🎁 Free trial?</button>
+        <button type="button" data-qw="Assalam-o-Alaikum! What are the class timings?">🕐 Timings?</button>
+      </div>
+    </div>
+    <div class="qw-foot">
+      <input class="qw-input" id="qwInput" type="text" placeholder="Type your message…" aria-label="Type your message" maxlength="500" />
+      <button class="qw-send" id="qwSend" aria-label="Send via WhatsApp">➤</button>
+    </div>
+  </div>
+  <button class="qw-fab" id="qwFab" aria-label="Chat with us on WhatsApp" aria-expanded="false">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 1 1 8.38 4.63M12.05 0A11.8 11.8 0 0 0 .25 11.8c0 2.08.55 4.11 1.59 5.9L.06 24l6.44-1.69a11.77 11.77 0 0 0 5.55 1.41h.01A11.8 11.8 0 0 0 12.05 0"/></svg>
+    <span class="qw-badge" id="qwBadge">1</span>
+  </button>
+</div>
+
+<script>
+(function () {
+  var WA = "923065015322";
+  var fab = document.getElementById("qwFab"),
+      panel = document.getElementById("qwPanel"),
+      closeBtn = document.getElementById("qwClose"),
+      badge = document.getElementById("qwBadge"),
+      input = document.getElementById("qwInput"),
+      send = document.getElementById("qwSend");
+
+  function stamp(id) {
+    var el = document.getElementById(id), d = new Date(), h = d.getHours(), m = d.getMinutes(),
+        ap = h >= 12 ? "PM" : "AM"; h = h % 12 || 12;
+    if (el) el.textContent = h + ":" + (m < 10 ? "0" + m : m) + " " + ap;
+  }
+  stamp("qwTime1"); stamp("qwTime2");
+
+  function openPanel() {
+    panel.classList.add("open"); panel.setAttribute("aria-hidden", "false");
+    fab.setAttribute("aria-expanded", "true"); badge.style.display = "none";
+    setTimeout(function () { input.focus(); }, 350);
+  }
+  function closePanel() {
+    panel.classList.remove("open"); panel.setAttribute("aria-hidden", "true");
+    fab.setAttribute("aria-expanded", "false");
+  }
+  fab.addEventListener("click", function () {
+    panel.classList.contains("open") ? closePanel() : openPanel();
+  });
+  closeBtn.addEventListener("click", closePanel);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closePanel(); });
+
+  function sendToWA(text) {
+    text = (text || "").trim();
+    if (!text) { input.focus(); return; }
+    window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(text), "_blank", "noopener");
+  }
+  send.addEventListener("click", function () { sendToWA(input.value); input.value = ""; });
+  input.addEventListener("keydown", function (e) { if (e.key === "Enter") { sendToWA(input.value); input.value = ""; } });
+  document.querySelectorAll("[data-qw]").forEach(function (b) {
+    b.addEventListener("click", function () { sendToWA(b.getAttribute("data-qw")); });
+  });
+})();
+</script>
+<!--- /WHATSAPP CHAT WIDGET ================================================== -->
+</body>
+</html>

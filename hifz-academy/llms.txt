@@ -1,0 +1,57 @@
+# HifzPro — Online Hifz Academy
+
+> HifzPro is an online academy for Quran memorization (Hifz), offering live 1-on-1 classes for kids and adults with certified male and female tutors.
+
+## What we offer
+
+- **1-on-1 Online Hifz Classes**: Live Quran memorization sessions with certified Huffaz tutors, for kids (ages 5+) and adults.
+- **Sabaq · Sabqi · Manzil system**: New portion each class (Sabaq), revision of the last 7 days (Sabqi), and rotation of all memorized Juz (Manzil) so nothing is forgotten.
+- **Weekly parent progress reports** via WhatsApp: Sabaq completed, Sabqi scores, Manzil Juz covered.
+- **Free revision tracker** and monthly tutor calls for parents.
+- **3-day free trial**: 3 full live classes, no card required, no obligation.
+
+## Pricing (USD/month, billed monthly, cancel anytime)
+
+- **Part-Time** — $40/mo: 2 classes per week (8 classes/month)
+- **Regular** — $55/mo: 3 classes per week (12 classes/month) — most popular
+- **Intensive** — $70/mo: 5 classes per week (20 classes/month)
+- Sibling discount available. Weekend-only plans available on request.
+
+## How it works
+
+1. Book a free trial on WhatsApp.
+2. Meet your tutor and get a personal memorization plan.
+3. Memorize with daily Sabaq + structured revision; parents get weekly reports.
+
+## Honest timelines
+
+- Juz Amma (30th Juz): typically 3–6 months for kids.
+- Full Quran Hifz: typically 2–5 years of steady memorization, depending on age, daily practice and class frequency.
+
+## Contact
+
+- **WhatsApp**: +92 306 5015322 (replies within minutes, 7 days a week)
+- **Chat**: https://wa.me/923065015322
+- **Timings**: 24/7 across all timezones — USA, UK, Canada, Australia, Gulf.
+- **Tutors**: Certified male tutors (Huffaz) and female tutors (Hafizas); free tutor switching anytime.
+
+## FAQs
+
+- **Best age to start Hifz?** Children can begin short surahs around 5–7; the sweet spot for a full program is 8–9. Adults can start at any age.
+- **Does my child need Tajweed first?** They should read fluently first; Tajweed is corrected continuously during Hifz.
+- **Is online Hifz effective?** 1-on-1 online is often more effective than group classes because the tutor hears every ayah and personalizes revision.
+- **How are parents kept informed?** Weekly WhatsApp reports + monthly summary calls + free revision tracker.
+- **Can we switch tutors?** Yes, free anytime — rematched usually within 24 hours.
+- **Is the trial really free?** Yes — 3 full classes, no card, no obligation.
+
+## Site pages (multi-page site, Oct 2026)
+
+- **Home**: / — full SEO (title, meta, OG/Twitter, Course + FAQPage + WebPage JSON-LD), plan quiz, pricing, FAQs, parent-reviews placeholder (honest "coming soon" — no fake testimonials).
+- **About**: /about.html — academy story, Sabaq·Sabqi·Manzil explained, who we teach, honest no-guarantee note.
+- **FAQs**: /faqs.html — 12 real Hifz questions + FAQPage JSON-LD.
+- **Contact**: /contact.html — big WhatsApp button + form (name, WhatsApp number, course interest, message) → opens WhatsApp prefilled, no backend.
+- **Terms**: /terms.html · **Privacy**: /privacy.html — full Google-compliant pages.
+- **Blog**: /blog.html — article index.
+- **Article**: /how-long-to-memorize-quran.html — 1200+ words targeting "how long does it take to memorize the quran" (keyword in title/URL/intro/H2s/alt/meta/conclusion + internal links + Article JSON-LD).
+- **Chatbot**: chatbot.js on every page — floating 💬 assistant, warm simple English, quick replies (Courses, Fees, Free Trial, Female Teacher, Contact). Prices quoted exactly as on the site ($40/$55/$70); unsure questions → WhatsApp handoff, never invented.
+- **Footer**: links to all pages + "More courses: QuranHub" (https://quran-hub.pages.dev). Sitemap: /sitemap.xml.

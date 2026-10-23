@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="hub">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shared Components — Quran Academy Design System</title>
+<!-- Fonts: Amiri (Arabic) + Poppins/Inter (Latin) -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="design-system.css" />
+<style>
+  /* Demo-only helpers (not part of the design system) */
+  .demo-bar { position: sticky; top: 0; z-index: 500; background: #0e1512; color: #fff; padding: 10px 0; font-size: 14px; }
+  .demo-bar .container { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .demo-bar select { min-height: 44px; border-radius: 10px; padding: 8px 14px; font-size: 15px; background: #fff; }
+  .demo-sec-label { background: #0e1512; color: #e8c766; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; padding: 8px 18px; border-radius: 999px; display: inline-block; margin-bottom: 8px; font-weight: 700; }
+  .demo-note { background: #fff8e6; border: 1px dashed #c9a227; border-radius: 12px; padding: 14px 18px; font-size: 13.5px; color: #6b5d1e; margin: 0 0 28px; }
+  .demo-note code { background: #fff; padding: 2px 8px; border-radius: 6px; font-size: 13px; }
+</style>
+</head>
+<body>
+
+<!-- DEMO theme switcher (remove on real sites — set data-theme on <html> instead) -->
+<div class="demo-bar"><div class="container">
+  <strong>🎨 Theme preview:</strong>
+  <select id="themeSwitch" aria-label="Preview theme">
+    <option value="hub" selected>hub — Main Hub (emerald)</option>
+    <option value="hifz">hifz — Hifz Academy (green)</option>
+    <option value="recite">recite — Quran Recitation (teal)</option>
+    <option value="arabic">arabic — Arabic Language (blue)</option>
+    <option value="nizami">nizami — Darse Nizami (maroon)</option>
+  </select>
+  <span style="opacity:.7">Every component below re-themes instantly via CSS variables.</span>
+</div></div>
+
+<!-- ================= 1. STICKY HEADER / NAV ================= -->
+<div class="container" style="padding-top:40px"><span class="demo-sec-label">1 · Sticky Header</span>
+<div class="demo-note">Copy <code>&lt;header class="site-header"&gt;…&lt;/header&gt;</code> into each site. Update brand name + links. Mobile menu toggles via <code>features.js</code>.</div></div>
+<header class="site-header" id="siteHeader">
+  <div class="container nav">
+    <a class="brand" href="#"><span class="brand-mark">☪</span><span>Quran Academy<small>ONLINE · WORLDWIDE</small></span></a>
+    <ul class="nav-links">
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="btn btn--primary btn--sm nav-cta" href="#trial">🎁 Free Trial</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+  <nav class="nav-mobile" id="navMobile" aria-label="Mobile">
+    <a href="#courses">Courses</a><a href="#pricing">Pricing</a>
+    <a href="#testimonials">Reviews</a><a href="#faq">FAQ</a>
+    <a href="#trial" style="color:var(--primary);font-weight:700">🎁 Book Free Trial</a>
+  </nav>
+</header>
+
+<!-- ================= 2. HERO ================= -->
+<div class="container" style="padding-top:48px"><span class="demo-sec-label">2 · Hero Section</span>
+<div class="demo-note">Swap <code>.hero-ar</code> Arabic line, headline, subtext and CTAs per site. Trust badges row uses <code>.hero-badges</code>.</div></div>
+<section class="hero">
+  <div class="container hero-inner">
+    <p class="hero-ar reveal">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+    <h1 class="hero-title reveal" data-delay="1">Learn Quran Online with <span class="gold">Certified Tutors</span></h1>
+    <p class="hero-sub reveal" data-delay="2">1-on-1 live classes for kids &amp; adults — male and female tutors, flexible timings across every timezone, and a 3-day free trial with zero commitment.</p>
+    <div class="hero-ctas reveal" data-delay="3">
+      <a href="#trial" class="btn btn--gold btn--lg">🎁 Book Free Trial</a>
+      <a href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20course%20details." target="_blank" rel="noopener" class="btn btn--whatsapp btn--lg"><span class="btn-icon">💬</span> WhatsApp Us</a>
+    </div>
+    <div class="hero-badges reveal" data-delay="4">
+      <span><span class="tick">✓</span> 3-Day Free Trial</span>
+      <span><span class="tick">✓</span> Male &amp; Female Tutors</span>
+      <span><span class="tick">✓</span> 1-on-1 Live Classes</span>
+      <span><span class="tick">✓</span> Worldwide Timings</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. TRUST BADGES ROW ================= -->
+<div class="section"><div class="container">
+  <span class="demo-sec-label">3 · Trust Badges Row</span>
+  <div class="demo-note">Place directly after the hero (negative margin overlaps the hero wave). Edit the 4 items per site.</div>
+  <div class="trust-row reveal">
+    <div class="trust-item"><span class="trust-ic">👨‍🏫</span><div><b>1-on-1 Classes</b><small>Personal attention, faster progress</small></div></div>
+    <div class="trust-item"><span class="trust-ic">👩‍🏫</span><div><b>Male / Female Tutors</b><small>Certified &amp; background-checked</small></div></div>
+    <div class="trust-item"><span class="trust-ic">🎁</span><div><b>3-Day Free Trial</b><small>No card, no commitment</small></div></div>
+    <div class="trust-item"><span class="trust-ic">🌍</span><div><b>Worldwide</b><small>USA · UK · Canada · Australia</small></div></div>
+  </div>
+</div></div>
+
+<!-- ================= 4. STATS / ANIMATED COUNTERS ================= -->
+<div class="section" style="padding-top:0"><div class="container">
+  <span class="demo-sec-label">4 · Animated Counters</span>
+  <div class="demo-note">Set numbers via <code>data-count</code>. Animated by <code>features.js</code> when scrolled into view. Add <code>data-suffix="+"</code> for a suffix.</div>
+  <div class="stats-band reveal">
+    <div class="stats-grid">
+      <div><div class="stat-num"><span data-count="500" data-suffix="+">0</span></div><div class="stat-label">Happy Students</div></div>
+      <div><div class="stat-num"><span data-count="50" data-suffix="+">0</span></div><div class="stat-label">Expert Tutors</div></div>
+      <div><div class="stat-num"><span data-count="10" data-suffix="+">0</span></div><div class="stat-label">Years Experience</div></div>
+      <div><div class="stat-num"><span data-count="15" data-suffix="+">0</span></div><div class="stat-label">Countries Served</div></div>
+    </div>
+  </div>
+</div></div>
+
+<!-- ================= 5. COURSE / FEATURE CARDS ================= -->
+<div class="section section--alt"><div class="container">
+  <div class="section-head reveal">
+    <span class="demo-sec-label">5 · Cards</span>
+    <div class="eyebrow">Our Programs</div>
+    <h2 class="section-title">Choose Your <span class="hl">Path</span></h2>
+    <p class="section-sub">Structured courses for every age and level — from first Qaida to advanced scholarship.</p>
+  </div>
+  <div class="grid grid--3">
+    <div class="card reveal"><div class="card-ic">📖</div><h3>Hifz Program</h3><p>Memorize the entire Quran with a personalized Sabaq, Sabqi &amp; Manzil revision system.</p><ul class="tick-list"><li><span class="t">✓</span>Daily Sabaq with Tajweed correction</li><li><span class="t">✓</span>Weekly revision tracking for parents</li></ul></div>
+    <div class="card reveal" data-delay="1"><div class="card-ic">🎙️</div><h3>Nazra &amp; Tajweed</h3><p>Fluent recitation with perfect pronunciation — master every rule of Tajweed.</p><ul class="tick-list"><li><span class="t">✓</span>Makharij correction with audio drills</li><li><span class="t">✓</span>Ijazah-track certification path</li></ul></div>
+    <div class="card reveal" data-delay="2"><div class="card-ic">🔤</div><h3>Arabic Language</h3><p>Read, write and speak Arabic — from alphabet to conversational fluency.</p><ul class="tick-list"><li><span class="t">✓</span>Sarf &amp; Nahw made simple</li><li><span class="t">✓</span>Quranic vocabulary focus</li></ul></div>
+  </div>
+</div></div>
+
+<!-- ================= 6. COUNTDOWN ================= -->
+<div class="section section--dark"><div class="container text-center">
+  <span class="demo-sec-label">6 · Countdown Timer</span>
+  <div class="demo-note" style="text-align:left">Auto-targets the next free-trial batch via <code>features.js</code> — set <code>data-countdown-batch</code> on the wrapper. Light variant: add <code>countdown--light</code>.</div>
+  <div class="eyebrow reveal">Limited Seats</div>
+  <h2 class="section-title reveal" data-delay="1">Next Free Trial Batch Starts In</h2>
+  <p class="section-sub reveal" data-delay="2" style="margin-bottom:32px">New batches every Monday — reserve your child's seat today.</p>
+  <div class="countdown reveal" data-delay="3" data-countdown-batch data-batch-day="1" data-batch-hour="9">
+    <div class="cd-cell"><div class="cd-num" data-cd="d">00</div><div class="cd-lbl">Days</div></div>
+    <div class="cd-cell"><div class="cd-num" data-cd="h">00</div><div class="cd-lbl">Hours</div></div>
+    <div class="cd-cell"><div class="cd-num" data-cd="m">00</div><div class="cd-lbl">Minutes</div></div>
+    <div class="cd-cell"><div class="cd-num" data-cd="s">00</div><div class="cd-lbl">Seconds</div></div>
+  </div>
+</div></div>
+
+<!-- ================= 7. PRICING ================= -->
+<div class="section" id="pricing"><div class="container">
+  <div class="section-head reveal">
+    <span class="demo-sec-label">7 · Pricing Cards</span>
+    <div class="eyebrow">Simple Pricing</div>
+    <h2 class="section-title">Plans for <span class="hl">Every Family</span></h2>
+    <p class="section-sub">Update prices per site/course. The <code>.featured</code> card is highlighted in gold.</p>
+  </div>
+  <div class="pricing-grid">
+    <div class="pricing-card reveal">
+      <div class="pricing-name">Starter</div><p class="pricing-desc">2 classes per week</p>
+      <div class="pricing-price">$30<small>/mo</small></div><div class="pricing-per">Billed monthly · cancel anytime</div>
+      <ul class="pricing-feats"><li><span class="t">✓</span>8 live classes / month</li><li><span class="t">✓</span>1-on-1 certified tutor</li><li><span class="t">✓</span>Monthly progress report</li></ul>
+      <a class="btn btn--secondary btn--block" href="https://wa.me/923065015322?text=I%20want%20the%20Starter%20plan%20($30/mo).">Choose Starter</a>
+    </div>
+    <div class="pricing-card featured reveal" data-delay="1">
+      <div class="pricing-flag">Most Popular</div>
+      <div class="pricing-name">Regular</div><p class="pricing-desc">3 classes per week</p>
+      <div class="pricing-price">$45<small>/mo</small></div><div class="pricing-per">Billed monthly · cancel anytime</div>
+      <ul class="pricing-feats"><li><span class="t">✓</span>12 live classes / month</li><li><span class="t">✓</span>1-on-1 certified tutor</li><li><span class="t">✓</span>Weekly parent updates</li><li><span class="t">✓</span>Revision &amp; test plans</li></ul>
+      <a class="btn btn--primary btn--block" href="https://wa.me/923065015322?text=I%20want%20the%20Regular%20plan%20($45/mo).">Choose Regular</a>
+    </div>
+    <div class="pricing-card reveal" data-delay="2">
+      <div class="pricing-name">Intensive</div><p class="pricing-desc">5 classes per week</p>
+      <div class="pricing-price">$70<small>/mo</small></div><div class="pricing-per">Billed monthly · cancel anytime</div>
+      <ul class="pricing-feats"><li><span class="t">✓</span>20 live classes / month</li><li><span class="t">✓</span>Priority tutor matching</li><li><span class="t">✓</span>Daily parent updates</li></ul>
+      <a class="btn btn--secondary btn--block" href="https://wa.me/923065015322?text=I%20want%20the%20Intensive%20plan%20($70/mo).">Choose Intensive</a>
+    </div>
+  </div>
+</div></div>
+
+<!-- ================= 8. TESTIMONIALS ================= -->
+<div class="section section--alt" id="testimonials"><div class="container">
+  <div class="section-head reveal">
+    <span class="demo-sec-label">8 · Testimonial Carousel</span>
+    <div class="eyebrow">Parent Reviews</div>
+    <h2 class="section-title">Loved by <span class="hl">Families Worldwide</span></h2>
+    <p class="section-sub">Auto-rotates every 6s (pauses on hover). Replace with real testimonials.</p>
+  </div>
+  <div class="testi-wrap reveal" data-testi>
+    <div class="testi-track">
+      <div class="testi-slide active"><div class="testi-card"><div class="testi-stars">★★★★★</div><p class="testi-text">"My 7-year-old finished Noorani Qaida in 4 months. The female tutor is patient and punctual — best decision for our family."</p><div class="testi-who"><span class="testi-av">S</span><div><b>Umm Sarah</b><small>Parent · United Kingdom</small></div></div></div></div>
+      <div class="testi-slide"><div class="testi-card"><div class="testi-stars">★★★★★</div><p class="testi-text">"I memorized 5 paras in 6 months with the Sabaq/Sabqi system. The daily revision tracking kept me accountable."</p><div class="testi-who"><span class="testi-av">A</span><div><b>Ahmed R.</b><small>Hifz Student · USA</small></div></div></div></div>
+      <div class="testi-slide"><div class="testi-card"><div class="testi-stars">★★★★★</div><p class="testi-text">"As a working mother I needed flexible timings. They adjusted to my timezone and my daughter loves her teacher."</p><div class="testi-who"><span class="testi-av">F</span><div><b>Fatima K.</b><small>Parent · Canada</small></div></div></div></div>
+    </div>
+    <div class="testi-nav">
+      <button class="testi-btn" data-testi-prev aria-label="Previous review">‹</button>
+      <div class="testi-dots" data-testi-dots></div>
+      <button class="testi-btn" data-testi-next aria-label="Next review">›</button>
+    </div>
+  </div>
+</div></div>
+
+<!-- ================= 9. FAQ ================= -->
+<div class="section" id="faq"><div class="container">
+  <div class="section-head reveal">
+    <span class="demo-sec-label">9 · FAQ Accordion</span>
+    <div class="eyebrow">Questions</div>
+    <h2 class="section-title">Frequently <span class="hl">Asked</span></h2>
+  </div>
+  <div class="faq-list reveal" data-faq>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">How do online Quran classes work?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Classes run live 1-on-1 over Zoom/WhatsApp video at a time you choose. Your tutor shares screen, corrects recitation in real time, and sends a short progress note after every class.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Is the 3-day trial really free?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes — 3 full classes with a certified tutor, no card required and no obligation. If you don't love it, you simply don't continue.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Can I choose a male or female tutor?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Absolutely. Tell us your preference when booking and we'll match you accordingly. All tutors are certified and background-checked.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">What are the class timings?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">We teach across all timezones — USA, UK, Canada, Australia, Gulf and Pakistan. Pick any slot that suits your family, including weekends.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">How do I pay the monthly fee?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Bank transfer, JazzCash/Easypaisa (Pakistan), or international transfer via Payoneer/Wise. Details are shared on WhatsApp after your trial.</div></div></div>
+  </div>
+</div></div>
+
+<!-- ================= 10. CTA BAND ================= -->
+<div class="section" style="padding-top:0"><div class="container">
+  <span class="demo-sec-label">10 · CTA Band</span>
+  <div class="demo-note">Drop before the footer on every page. Keep the copy action-focused.</div>
+  <div class="cta-band reveal">
+    <h2>Start Your 3-Day Free Trial Today</h2>
+    <p>No card required. Meet your tutor, experience a real class, then decide. Seats for this week's batch are limited.</p>
+    <div class="hero-ctas">
+      <a href="#trial" class="btn btn--gold btn--lg">🎁 Claim Free Trial</a>
+      <a href="https://wa.me/923065015322" target="_blank" rel="noopener" class="btn btn--ghost btn--lg">💬 Chat on WhatsApp</a>
+    </div>
+  </div>
+</div></div>
+
+<!-- ================= 11. FREE TRIAL FORM ================= -->
+<div class="section section--alt" id="trial"><div class="container">
+  <div class="text-center reveal" style="margin-bottom:8px"><span class="demo-sec-label">11 · Free Trial Form</span></div>
+  <div class="section-head reveal">
+    <div class="eyebrow">Get Started</div>
+    <h2 class="section-title">Book Your <span class="hl">Free Trial</span></h2>
+    <p class="section-sub">Fill this in — it opens WhatsApp with your details pre-filled. We reply within minutes.</p>
+  </div>
+  <form class="lead-form reveal" data-lead-form novalidate>
+    <h3 class="form-title">🎁 Free Trial Request</h3>
+    <p class="form-sub">3 days · live 1-on-1 · zero commitment</p>
+    <div class="form-group">
+      <label for="lf-name">Your name</label>
+      <input class="form-control" id="lf-name" name="name" type="text" placeholder="e.g. Ahmed Khan" required autocomplete="name" />
+    </div>
+    <div class="form-group">
+      <label for="lf-phone">WhatsApp number</label>
+      <input class="form-control" id="lf-phone" name="phone" type="tel" placeholder="e.g. +1 555 123 4567" required autocomplete="tel" />
+    </div>
+    <div class="form-group">
+      <label for="lf-course">Select course</label>
+      <select class="form-control" id="lf-course" name="course" required>
+        <option value="" disabled selected>Choose a course…</option>
+        <option>Hifz (Quran Memorization)</option>
+        <option>Nazra / Quran Recitation with Tajweed</option>
+        <option>Arabic Language</option>
+        <option>Darse Nizami / Islamic Scholarship</option>
+        <option>Not sure — need guidance</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="lf-tutor">Tutor preference</label>
+      <select class="form-control" id="lf-tutor" name="tutor">
+        <option value="" disabled selected>Choose…</option>
+        <option>Male tutor</option>
+        <option>Female tutor</option>
+        <option>No preference</option>
+      </select>
+    </div>
+    <button type="submit" class="btn btn--whatsapp btn--lg btn--block"><span class="btn-icon">💬</span> Send via WhatsApp</button>
+    <p class="form-note">By submitting you agree to be contacted on WhatsApp at <b>+92 306 5015322</b>.</p>
+  </form>
+</div></div>
+
+<!-- ================= 12. FOOTER ================= -->
+<div class="container" style="padding-top:8px"><span class="demo-sec-label">12 · Footer</span>
+<div class="demo-note">Update course links per site. Keep the WhatsApp CTA and copyright.</div></div>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#"><span class="brand-mark">☪</span><span>Quran Academy<small>ONLINE · WORLDWIDE</small></span></a>
+        <p>Live 1-on-1 Quran &amp; Islamic courses for kids and adults — certified male &amp; female tutors, flexible worldwide timings.</p>
+        <a class="footer-wa" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!" target="_blank" rel="noopener">💬 +92 306 5015322</a>
+      </div>
+      <div><h4 class="footer-h">Courses</h4><ul class="footer-links"><li><a href="#">Hifz Program</a></li><li><a href="#">Nazra &amp; Tajweed</a></li><li><a href="#">Arabic Language</a></li><li><a href="#">Darse Nizami</a></li></ul></div>
+      <div><h4 class="footer-h">Quick Links</h4><ul class="footer-links"><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li><li><a href="#testimonials">Reviews</a></li><li><a href="#trial">Free Trial</a></li></ul></div>
+      <div><h4 class="footer-h">Contact</h4><ul class="footer-links"><li><a href="https://wa.me/923065015322">WhatsApp: +92 306 5015322</a></li><li><a href="#">Timings: 24/7 Worldwide</a></li><li><a href="#">Email: info@example.com</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Quran Academy. All rights reserved.</span>
+      <span>Made with 🤍 for the Ummah</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating UI injected by features.js -->
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+<div class="mobile-cta" id="mobileCta">
+  <a class="btn btn--gold" href="#trial">🎁 Free Trial</a>
+  <a class="btn btn--whatsapp" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!" target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+
+<script src="features.js"></script>
+<script>
+  // DEMO ONLY: theme switcher
+  document.getElementById("themeSwitch").addEventListener("change", function (e) {
+    document.documentElement.setAttribute("data-theme", e.target.value);
+  });
+  // DEMO ONLY: update countdown target label — handled by features.js automatically.
+  QuranFeatures.init({ mobileCta: true, toTop: true });
+</script>
+
+<!-- WhatsApp widget: paste the full contents of whatsapp-widget.html here on real sites -->
+<!--#include virtual="whatsapp-widget.html" -->
+
+</body>
+</html>

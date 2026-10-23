@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="arabic">
+<head>
+<meta charset="UTF-8" />
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4K7GKMZLHG"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-4K7GKMZLHG');
+</script>
+<link rel="canonical" href="https://arabic-language.pages.dev/" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Learn Arabic Online for Kids | ArabiPro — 1-on-1 Classes</title>
+<meta name="description" content="Learn Arabic online — 1-on-1 classes for kids & adults. Quranic Arabic course with native tutors. Understand the Quran in Arabic. Free trial, from $34/mo." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://arabic-language.pages.dev/" />
+<meta property="og:image" content="https://arabic-language.pages.dev/images/hero-arabi.jpg" />
+<meta property="og:image:alt" content="Learn Arabic Online | ArabiPro — 1-on-1 Arabic Classes" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:title" content="Learn Arabic Online | ArabiPro — 1-on-1 Arabic Classes" />
+<meta property="og:description" content="Live 1-on-1 Arabic classes with ArabiPro native tutors. Quranic + Modern Standard Arabic, from $34/mo. 3-day free trial." />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Learn Arabic Online | ArabiPro — 1-on-1 Arabic Classes" />
+<meta name="twitter:description" content="Live 1-on-1 Arabic classes for kids & adults. Native tutors, from $34/mo. 3-day free trial on WhatsApp." />
+<meta name="twitter:image" content="https://arabic-language.pages.dev/images/hero-arabi.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&family=Marcellus&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../shared/design-system.css" />
+<link rel="stylesheet" href="site.css" />
+<link rel="stylesheet" href="chatbot.css" />
+<style>
+  /* Chatbot stacks below the WhatsApp widget on the home page */
+  .qw-fab { bottom: 96px !important; }
+  .qw-panel { bottom: 172px !important; }
+</style>
+<style>
+  /* Arabic Language site — small local additions (design system carries the rest) */
+  .track-table { width: 100%; border-collapse: collapse; margin: 0 auto; max-width: 860px; background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(26,75,143,.10); }
+  .track-table th, .track-table td { padding: 16px 18px; text-align: left; font-size: 15px; border-bottom: 1px solid #eef1f6; vertical-align: top; }
+  .track-table th { background: var(--primary); color: #fff; font-weight: 700; }
+  .track-table tr:last-child td { border-bottom: 0; }
+  .track-table td:first-child { font-weight: 700; white-space: nowrap; }
+  .quiz-box { background: #fff; border-radius: 20px; padding: 32px 28px; max-width: 760px; margin: 28px auto 0; box-shadow: 0 14px 40px rgba(26,75,143,.12); border: 1px solid #e8edf5; }
+  .quiz-q { font-weight: 700; font-size: 19px; margin-bottom: 18px; }
+  .quiz-opts { display: grid; gap: 12px; }
+  .quiz-opt { min-height: 52px; text-align: left; padding: 14px 18px; border-radius: 14px; border: 2px solid #e2e8f2; background: #f8fafd; font-size: 16px; font-weight: 600; cursor: pointer; transition: all .2s; width: 100%; color: #1c2b4a; }
+  .quiz-opt:hover, .quiz-opt.selected { border-color: var(--primary); background: var(--primary-soft); transform: translateY(-2px); }
+  .quiz-result { display: none; margin-top: 22px; padding: 22px; border-radius: 16px; background: linear-gradient(135deg, var(--primary-deep), var(--primary)); color: #fff; }
+  .quiz-result.show { display: block; animation: quizIn .45s cubic-bezier(.22,1,.36,1); }
+  @keyframes quizIn { from { opacity: 0; transform: translateY(14px);} to { opacity: 1; transform: none; } }
+  .quiz-result h3 { margin: 0 0 10px; font-size: 20px; color: #fff; }
+  .quiz-result p { margin: 0 0 16px; color: rgba(255,255,255,.88); font-size: 15.5px; line-height: 1.65; }
+  .level-num { width: 52px; height: 52px; border-radius: 50%; background: var(--primary); color: #fff; font-weight: 800; font-size: 20px; display: grid; place-items: center; margin-bottom: 14px; }
+  .ar-sample { font-size: 30px; line-height: 2; }
+  .who-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+  /* Local tap-target hardening (≥44px) — does not touch shared files */
+  .footer-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 10px; margin-left: -10px; }
+  .testi-dot { width: 44px !important; height: 44px !important; min-width: 44px !important; min-height: 44px !important; background: transparent !important; position: relative; }
+  .testi-dot::after { content: ""; position: absolute; left: 50%; top: 50%; width: 10px; height: 10px; border-radius: 50%; background: var(--line); transform: translate(-50%, -50%); transition: all var(--dur); }
+  .testi-dot.active::after { background: var(--gold); transform: translate(-50%, -50%) scale(1.35); }
+  .qw-close { width: 44px !important; height: 44px !important; flex: 0 0 auto !important; }
+  .qw-quick button { min-height: 44px !important; }
+  @media (max-width: 560px) { .track-table th, .track-table td { padding: 12px 10px; font-size: 13.5px; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Learn Arabic Online — 1-on-1 Arabic Language Classes for Kids & Adults",
+  "description": "Live 1-on-1 online Arabic classes for kids and adults. Native Arab tutors teach the alphabet, reading, writing, conversation (Modern Standard Arabic) and Quranic Arabic vocabulary. Plans from $34/month with a 3-day free trial.",
+  "provider": {
+    "@type": "Organization",
+    "name": "ArabiPro",
+    "description": "ArabiPro is an online Arabic language academy offering live 1-on-1 classes for kids and adults. If you have wondered how to understand the Quran in Arabic without translation — our Quranic Arabic track is built exactly for that. Native tutors teach the Arabic alphabet, reading, everyday conversation and Quranic Arabic vocabulary across four structured levels. Classes run worldwide across all timezones with a 3-day free trial and no card required.",
+    "sameAs": [],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+92-306-5015322",
+      "contactType": "customer service",
+      "availableLanguage": ["English", "Urdu", "Arabic"],
+      "url": "https://wa.me/923065015322"
+    }
+  },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "online",
+    "courseWorkload": "2 to 5 live classes per week, 30 minutes each"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "34",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://wa.me/923065015322"
+  },
+  "inLanguage": ["en", "ar"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What age can my child start learning Arabic online?", "acceptedAnswer": {"@type": "Answer", "text": "Children can start from age 4. Lessons for ages 4–7 are 20–30 minutes, playful and visual; ages 8+ take 30–45 minute structured classes. Adults of any age can start as complete beginners."}},
+    {"@type": "Question", "name": "How long does it take to learn to read Arabic?", "acceptedAnswer": {"@type": "Answer", "text": "Most children master the alphabet in 1–3 months and read short words and sentences within 9–18 months at 2–3 classes per week. Conversational fluency typically takes 2–3 years of consistent study."}},
+    {"@type": "Question", "name": "Should my child learn Quranic Arabic or Modern Standard Arabic?", "acceptedAnswer": {"@type": "Answer", "text": "We teach Modern Standard Arabic as the foundation (speaking, reading, writing) and weave in high-frequency Quranic vocabulary from the start, so students move toward understanding the Quran in Arabic. Quranic Arabic is classical; MSA is its modern descendant — they reinforce each other."}},
+    {"@type": "Question", "name": "Do I need to know Arabic to help my child?", "acceptedAnswer": {"@type": "Answer", "text": "No. All correction and practice happen in class with the tutor, and parents receive short written updates after lessons. Many of our parents don't speak Arabic at all."}},
+    {"@type": "Question", "name": "Can I choose a male or female tutor?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Tell us your preference when booking the free trial and we will match you accordingly. All tutors are native Arabic speakers, certified and background-checked."}},
+    {"@type": "Question", "name": "Can parents sit in on the lessons?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, parents are welcome to observe, especially for younger children. We also send written progress notes after class so you always know what was covered."}},
+    {"@type": "Question", "name": "How many lessons per week do you recommend?", "acceptedAnswer": {"@type": "Answer", "text": "2–3 classes of 30 minutes per week is the sweet spot for kids. 2 days suits busy families; 3 days is our most popular for steady progress; 5 days is for intensive learners."}},
+    {"@type": "Question", "name": "What happens if we miss a class?", "acceptedAnswer": {"@type": "Answer", "text": "Just inform us on WhatsApp in advance and we reschedule the class to another slot that week. We keep it flexible for families."}},
+        {"@type": "Question", "name": "Can I hire a native Arabic teacher online for my child?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Yes. All our Arabic tutors are native speakers. Tell us your child's age and goals and we will match you with a qualified native Arabic teacher — male or female — for live 1-on-1 lessons." } },
+    {"@type": "Question", "name": "Do you offer Arabic classes for kids in Dubai or the UAE?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Yes. Many expat families in Dubai, Abu Dhabi and Sharjah choose our online Arabic classes for kids. Timings are set to Gulf Standard Time." } },
+    {"@type": "Question", "name": "Do you have online Arabic tutors for students in London or the UK?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Yes. We teach students across London and the UK with GMT/BST timings. Our native-speaker tutors teach your child 1-on-1." } },
+    {"@type": "Question", "name": "How long does it take to learn Arabic?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Reading the alphabet takes 1–2 months. Basic reading takes 4–6 months. Understanding Quranic Arabic well takes 12–18 months of steady 1-on-1 study." } },
+    {"@type": "Question", "name": "How much do online Arabic classes cost?", "acceptedAnswer": {"@type": "Answer", "text": "Our published plans are $34/month for 2 classes per week, $48/month for 3 classes per week (most popular), and $79/month for 5 classes per week. Sibling discounts of 10% apply. The 3-day trial is completely free."}}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Learn Arabic Online | ArabiPro — 1-on-1 Arabic Classes",
+  "description": "Learn Arabic online with ArabiPro — live 1-on-1 classes for kids & adults with native tutors. Quranic + Modern Standard Arabic, from alphabet to conversation. Plans from $34/mo. 3-day free trial — book on WhatsApp.",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".hero-title", ".hero-sub", ".faq-q"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "name": "About ArabiPro",
+  "description": "ArabiPro is an online Arabic language academy offering live 1-on-1 classes for kids and adults. Native tutors teach the Arabic alphabet, reading, everyday conversation and Quranic Arabic vocabulary across four structured levels. Classes run worldwide across all timezones with a 3-day free trial and no card required."
+}
+</script>
+
+<style>
+.legal-overlay{position:fixed;inset:0;z-index:9999;background:rgba(10,15,13,.72);display:flex;align-items:center;justify-content:center;padding:20px;}
+.legal-overlay[hidden]{display:none;}
+.legal-box{background:#fff;color:#1a1a1a;border-radius:18px;max-width:560px;width:100%;max-height:80vh;overflow-y:auto;padding:28px;position:relative;box-shadow:0 24px 70px rgba(0,0,0,.35);}
+.legal-box h3{margin:0 0 12px;font-size:20px;}
+.legal-box p{font-size:14.5px;line-height:1.7;margin:0 0 12px;color:#333;}
+.legal-close{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:12px;border:0;background:#f0f0f0;font-size:18px;cursor:pointer;}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"ArabiPro — Online Arabic Classes","url":"https://arabic-language.pages.dev/"}
+</script>
+</head>
+<body>
+
+<!-- ================= STICKY HEADER ================= -->
+<header class="site-header" id="siteHeader">
+  <div class="container nav">
+    <a class="brand" href="#top"><span class="brand-mark">☪</span><span>ArabiPro<small>ARABIC LANGUAGE ACADEMY</small></span></a>
+    <ul class="nav-links">
+      <li><a href="#curriculum">Curriculum</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="faqs.html">FAQs</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a class="btn btn--primary btn--sm nav-cta" href="#trial">🎁 Free Trial</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+  <nav class="nav-mobile" id="navMobile" aria-label="Mobile">
+    <a href="#curriculum">Curriculum</a><a href="#pricing">Pricing</a>
+    <a href="about.html">About</a><a href="faqs.html">FAQs</a>
+    <a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+    <a href="#trial" style="color:var(--primary);font-weight:700">🎁 Book Free Trial</a>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top" role="img" aria-label="Learn Arabic online for kids — child learning Arabic alphabet online with a native tutor">
+  <div class="container hero-inner">
+    <div class="hero-ar-frame reveal"><p class="hero-ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p></div>
+    <h1 class="hero-title reveal" data-delay="1">Learn Arabic Online with <span class="gold">Native 1-on-1 Tutors</span></h1>
+    <p class="hero-sub reveal" data-delay="2">Online Arabic classes for kids &amp; adults — learn Arabic online 1-on-1: alphabet, reading, writing and real conversation, plus Quranic vocabulary from day one. Where can your child learn Arabic online 1-on-1? Right here — with native male &amp; female tutors, worldwide timings, 3-day free trial.</p>
+    <div class="hero-ctas reveal" data-delay="3">
+      <a href="#trial" class="btn btn--gold btn--lg">🎁 Book Free Trial</a>
+      <a href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20a%20FREE%20Arabic%20trial%20class." target="_blank" rel="noopener" class="btn btn--whatsapp btn--lg"><span class="btn-icon">💬</span> WhatsApp Us</a>
+    </div>
+    <div class="hero-badges reveal" data-delay="4">
+      <span><span class="tick">✓</span> 3-Day Free Trial</span>
+      <span><span class="tick">✓</span> Native Arab Tutors</span>
+      <span><span class="tick">✓</span> 1-on-1 Live Classes</span>
+      <span><span class="tick">✓</span> From $34/month</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRUST ROW ================= -->
+<div class="section"><div class="container">
+  <div class="trust-row reveal">
+    <div class="trust-item"><span class="trust-ic">🗣️</span><div><b>Speak from Lesson One</b><small>Conversation, not just alphabet drills</small></div></div>
+    <div class="trust-item"><span class="trust-ic">📖</span><div><b>Quranic Vocabulary</b><small>High-frequency Quran words built in</small></div></div>
+    <div class="trust-item"><span class="trust-ic">👩‍🏫</span><div><b>Male / Female Tutors</b><small>Native speakers, certified &amp; checked</small></div></div>
+    <div class="trust-item"><span class="trust-ic">💰</span><div><b>Published Pricing</b><small>$34–$79/mo · no hidden fees</small></div></div>
+  </div>
+</div></div>
+
+<!-- ================= STATS ================= -->
+<div class="section" style="padding-top:0"><div class="container">
+  <div class="stats-band reveal">
+    <div class="stats-grid">
+      <div><div class="stat-num"><span data-count="100" data-suffix="%">0</span></div><div class="stat-label">1-on-1 Live Classes</div></div>
+      <div><div class="stat-num"><span data-count="3">0</span></div><div class="stat-label">Day Free Trial</div></div>
+      <div><div class="stat-num"><span data-count="6">0</span></div><div class="stat-label">Course Tracks Offered</div></div>
+      <div><div class="stat-num"><span data-count="24" data-suffix="/7">0</span></div><div class="stat-label">Worldwide Timings</div></div>
+    </div>
+  </div>
+</div></div>
+
+<!-- ================= WHY LEARN ARABIC ================= -->
+<div class="section section--alt" id="why"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Why Arabic?</div>
+    <h2 class="section-title">More Than Reading — <span class="hl">Understanding</span></h2>
+    <p class="section-sub">Millions of Muslims recite the Quran daily without understanding a word. Learning Arabic turns recitation into a conversation with Allah's words.</p>
+  </div>
+  <div class="grid grid--3">
+    <div class="card reveal"><div class="card-ic">🤲</div><h3>Understand the Quran Directly</h3><p>No translation can carry the full depth of the Quran. Even basic Arabic unlocks the meaning of the verses you pray with every day.</p><div class="ar ar-sample" dir="rtl" lang="ar">ٱقْرَأْ</div><p style="font-size:13.5px;color:#5b6b8c;margin-top:6px"><i>Iqra — "Read!"</i> — the very first word revealed.</p></div>
+    <div class="card reveal" data-delay="1"><div class="card-ic">🧠</div><h3>A Gift for Young Minds</h3><p>Ages 4–8 are the golden window for language. Children who learn Arabic early gain stronger memory, sharper focus, and a lifelong connection to their deen.</p><div class="ar ar-sample" dir="rtl" lang="ar">اَلْعَرَبِيَّة</div><p style="font-size:13.5px;color:#5b6b8c;margin-top:6px"><i>Al-ʿArabiyyah</i> — "the Arabic language".</p></div>
+    <div class="card reveal" data-delay="2"><div class="card-ic">🌍</div><h3>Your Heritage, Alive</h3><p>For families raising children abroad: Arabic keeps your child connected to grandparents, culture, and the Muslim world — not just the prayer mat.</p><div class="ar ar-sample" dir="rtl" lang="ar">مَرْحَبًا</div><p style="font-size:13.5px;color:#5b6b8c;margin-top:6px"><i>Marḥaban</i> — "Hello!" — your child's first Arabic word.</p></div>
+  </div>
+</div></div>
+
+<!-- ================= CURRICULUM LEVELS ================= -->
+<div class="section" id="curriculum"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Our Curriculum</div>
+    <h2 class="section-title">A Clear Path: <span class="hl">Alphabet to Conversation</span></h2>
+    <p class="section-sub">No guessing where your child stands. Four published levels with honest milestones — you always know what's next.</p>
+  </div>
+  <div class="grid grid--2">
+    <div class="card reveal"><div class="level-num">1</div><h3>Foundation — The Alphabet</h3><p>28 letters, correct pronunciation (makharij), joining letters, short vowels (harakat). Your child reads their first Arabic words within weeks.</p><ul class="tick-list"><li><span class="t">✓</span>Letter shapes &amp; sounds with visual drills</li><li><span class="t">✓</span>Free alphabet chart &amp; worksheets</li><li><span class="t">✓</span>Typical duration: 1–3 months</li></ul></div>
+    <div class="card reveal" data-delay="1"><div class="level-num">2</div><h3>Elementary — Reading &amp; Words</h3><p>Fluent reading of words and short sentences, 300+ everyday words, basic greetings and self-introduction. Quranic words introduced by frequency.</p><ul class="tick-list"><li><span class="t">✓</span>Reading fluency with tutor correction</li><li><span class="t">✓</span>Everyday vocabulary &amp; simple dialogues</li><li><span class="t">✓</span>Typical duration: 4–6 months</li></ul></div>
+    <div class="card reveal" data-delay="2"><div class="level-num">3</div><h3>Intermediate — Conversation &amp; Grammar</h3><p>Real conversations about daily life, present/past tense, sentence building, and the grammar (nahw) made simple — no dry theory.</p><ul class="tick-list"><li><span class="t">✓</span>Speaking practice in every class</li><li><span class="t">✓</span>Practical grammar through examples</li><li><span class="t">✓</span>Typical duration: 6–12 months</li></ul></div>
+    <div class="card reveal" data-delay="3"><div class="level-num">4</div><h3>Advanced — Quranic Arabic</h3><p>The 1,000 most frequent Quranic words in frequency order, classical grammar (sarf), and guided reading of short surahs with understanding.</p><ul class="tick-list"><li><span class="t">✓</span>Understand ~70% of Quranic vocabulary</li><li><span class="t">✓</span>Sarf (morphology) made visual</li><li><span class="t">✓</span>Typical duration: 12–18 months</li></ul></div>
+  </div>
+</div></div>
+
+<!-- ================= MSA vs QURANIC ARABIC ================= -->
+<div class="section section--alt" id="tracks"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Honest Guidance</div>
+    <h2 class="section-title">Quranic Arabic vs <span class="hl">Modern Standard Arabic</span></h2>
+    <p class="section-sub">Parents ask us this constantly — so here's the straight answer, no marketing spin.</p>
+  </div>
+  <div class="reveal" style="overflow-x:auto">
+    <table class="track-table">
+      <thead><tr><th style="width:22%"></th><th>Modern Standard Arabic (MSA)</th><th>Quranic (Classical) Arabic</th></tr></thead>
+      <tbody>
+        <tr><td>What it is</td><td>The Arabic of news, books, schools and formal speech across the Arab world.</td><td>The Arabic of the Quran — 1,400 years old, richer and more precise.</td></tr>
+        <tr><td>Best for</td><td>Speaking, everyday conversation, reading modern books, travel.</td><td>Understanding the Quran, tafsir, and Islamic scholarship.</td></tr>
+        <tr><td>Our approach</td><td colspan="2" style="text-align:center"><b>We teach both as one connected language:</b> MSA as the foundation for speaking &amp; writing, with high-frequency Quranic vocabulary woven in from Level 2 — so your child speaks <i>and</i> understands the Quran.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ===== COURSE-FINDER QUIZ ===== -->
+  <div class="quiz-box reveal" id="quiz">
+    <div class="eyebrow" style="margin-bottom:8px">🧭 Course Finder</div>
+    <h3 style="margin:0 0 6px;font-size:22px">Which track fits your goal?</h3>
+    <p style="margin:0 0 20px;color:#5b6b8c;font-size:15px">Answer one question — we'll point you to the right starting level.</p>
+    <div class="quiz-q">What is your main goal?</div>
+    <div class="quiz-opts" role="group" aria-label="Learning goal">
+      <button type="button" class="quiz-opt" data-track="quran">🤲 I want to <b>understand the Quran</b> in Arabic</button>
+      <button type="button" class="quiz-opt" data-track="speak">🗣️ I want to <b>speak Arabic</b> conversationally</button>
+      <button type="button" class="quiz-opt" data-track="kids">👶 I want my child to learn the <b>alphabet &amp; reading</b> first</button>
+      <button type="button" class="quiz-opt" data-track="zero">🌱 I'm an adult <b>complete beginner</b> (new Muslim / busy parent)</button>
+    </div>
+    <div class="quiz-result" id="quizResult" aria-live="polite">
+      <h3 id="quizTitle"></h3>
+      <p id="quizText"></p>
+      <a href="#trial" class="btn btn--gold">🎁 Start This Track — Free Trial</a>
+    </div>
+  </div>
+</div></div>
+
+<!-- ================= WHO IS THIS FOR ================= -->
+<div class="section" id="who"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Is This For You?</div>
+    <h2 class="section-title">Built for <span class="hl">Every Learner</span></h2>
+  </div>
+  <div class="who-grid">
+    <div class="card reveal"><div class="card-ic">👶</div><h3>Kids (4–12)</h3><p>Playful, visual lessons — songs, stories and games in Arabic. Short 20–30 minute classes matched to young attention spans.</p></div>
+    <div class="card reveal" data-delay="1"><div class="card-ic">🧕</div><h3>Teens &amp; Adults</h3><p>Structured 30–45 minute classes that respect your time — conversation practice, grammar made simple, and real-life Arabic.</p></div>
+    <div class="card reveal" data-delay="2"><div class="card-ic">🌙</div><h3>New Muslims</h3><p>A gentle, judgment-free track from absolute zero: alphabet, prayer phrases, and everyday duas — at your pace, with patient tutors.</p></div>
+    <div class="card reveal" data-delay="3"><div class="card-ic">🏠</div><h3>Heritage Families</h3><p>For the child born abroad who hears little Arabic at home: we build speaking and vocabulary first, so Arabic becomes <i>theirs</i> again.</p></div>
+  </div>
+</div></div>
+
+<!-- ================= HOW IT WORKS ================= -->
+<div class="section section--alt"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Getting Started</div>
+    <h2 class="section-title">Learning Arabic in <span class="hl">3 Simple Steps</span></h2>
+  </div>
+  <div class="grid grid--3">
+    <div class="card reveal"><div class="level-num">1</div><h3>Book Your Free Trial</h3><p>Message us on WhatsApp or fill the form below. Tell us the learner's age, level and goal — we'll schedule 3 free classes, no card required.</p></div>
+    <div class="card reveal" data-delay="1"><div class="level-num">2</div><h3>Meet Your Tutor &amp; Get Assessed</h3><p>In the trial, your native tutor assesses the starting level (alphabet? reading? conversation?) and recommends the right track — Foundation, MSA, or Quranic.</p></div>
+    <div class="card reveal" data-delay="2"><div class="level-num">3</div><h3>Learn &amp; Watch Progress</h3><p>Regular live classes at your chosen times, free worksheets between lessons, and written progress notes for parents after class.</p></div>
+  </div>
+</div></div>
+
+<!-- ================= PRICING ================= -->
+<div class="section" id="pricing"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Simple Pricing</div>
+    <h2 class="section-title">Honest Plans, <span class="hl">Published Prices</span></h2>
+    <p class="section-sub">Most academies hide their fees behind a contact form. We publish ours — because trust starts with transparency. Sibling discount: <b>10% off</b> every plan.</p>
+  </div>
+  <div class="pricing-grid">
+    <div class="pricing-card reveal">
+      <div class="pricing-name">Starter</div><p class="pricing-desc">2 classes per week · 30 min each</p>
+      <div class="pricing-price">$34<small>/mo</small></div><div class="pricing-per">Billed monthly · cancel anytime</div>
+      <ul class="pricing-feats"><li><span class="t">✓</span>8 live 1-on-1 classes / month</li><li><span class="t">✓</span>Native certified tutor</li><li><span class="t">✓</span>Free alphabet chart &amp; worksheets</li><li><span class="t">✓</span>Monthly progress report</li></ul>
+      <a class="btn btn--secondary btn--block" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20the%20Arabic%20Starter%20plan%20($34/mo%2C%202x%2Fweek).">Choose Starter</a>
+    </div>
+    <div class="pricing-card featured reveal" data-delay="1">
+      <div class="pricing-flag">Most Popular</div>
+      <div class="pricing-name">Regular</div><p class="pricing-desc">3 classes per week · 30 min each</p>
+      <div class="pricing-price">$48<small>/mo</small></div><div class="pricing-per">Billed monthly · cancel anytime</div>
+      <ul class="pricing-feats"><li><span class="t">✓</span>12 live 1-on-1 classes / month</li><li><span class="t">✓</span>Native certified tutor</li><li><span class="t">✓</span>Speaking practice every class</li><li><span class="t">✓</span>Quranic vocabulary track included</li><li><span class="t">✓</span>Weekly parent updates</li></ul>
+      <a class="btn btn--primary btn--block" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20the%20Arabic%20Regular%20plan%20($48/mo%2C%203x%2Fweek).">Choose Regular</a>
+    </div>
+    <div class="pricing-card reveal" data-delay="2">
+      <div class="pricing-name">Intensive</div><p class="pricing-desc">5 classes per week · 30 min each</p>
+      <div class="pricing-price">$79<small>/mo</small></div><div class="pricing-per">Billed monthly · cancel anytime</div>
+      <ul class="pricing-feats"><li><span class="t">✓</span>20 live 1-on-1 classes / month</li><li><span class="t">✓</span>Priority tutor matching</li><li><span class="t">✓</span>Fastest path to conversation</li><li><span class="t">✓</span>Daily practice assignments</li></ul>
+      <a class="btn btn--secondary btn--block" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20the%20Arabic%20Intensive%20plan%20($79/mo%2C%205x%2Fweek).">Choose Intensive</a>
+    </div>
+  </div>
+  <p class="reveal text-center" style="margin-top:26px;color:#5b6b8c;font-size:14.5px">💳 Pay by bank transfer, JazzCash/Easypaisa (Pakistan) or Payoneer/Wise (international). UK parents: ask us for GBP pricing on WhatsApp.</p>
+</div></div>
+
+<!-- ================= FREE ALPHABET GUIDE LEAD MAGNET ================= -->
+<div class="section section--dark" id="guide"><div class="container text-center">
+  <div class="eyebrow reveal">🎁 Free Resource</div>
+  <h2 class="section-title reveal" data-delay="1" style="color:#fff">Free Arabic Alphabet Guide</h2>
+  <p class="section-sub reveal" data-delay="2" style="color:rgba(255,255,255,.85);max-width:620px;margin:0 auto 28px">All 28 letters with pronunciation, writing practice sheets and a read-along audio guide — perfect for your child's first week. Sent free on WhatsApp, no purchase needed.</p>
+  <div class="reveal" data-delay="3">
+    <div class="ar" dir="rtl" lang="ar" style="font-size:34px;color:var(--gold-light);margin-bottom:20px">ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن هـ و ي</div>
+    <a href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20Please%20send%20me%20the%20FREE%20Arabic%20Alphabet%20Guide." target="_blank" rel="noopener" class="btn btn--gold btn--lg">📩 Send Me the Free Guide</a>
+  </div>
+</div></div>
+
+<!-- ================= COUNTDOWN ================= -->
+<div class="section"><div class="container text-center">
+  <div class="eyebrow reveal">Limited Seats</div>
+  <h2 class="section-title reveal" data-delay="1">Next Free Trial Batch Starts In</h2>
+  <p class="section-sub reveal" data-delay="2" style="margin-bottom:32px">New Arabic batches every Monday — reserve your seat today.</p>
+  <div class="countdown reveal countdown--light" data-delay="3" data-countdown-batch data-batch-day="1" data-batch-hour="9">
+    <div class="cd-cell"><div class="cd-num" data-cd="d">00</div><div class="cd-lbl">Days</div></div>
+    <div class="cd-cell"><div class="cd-num" data-cd="h">00</div><div class="cd-lbl">Hours</div></div>
+    <div class="cd-cell"><div class="cd-num" data-cd="m">00</div><div class="cd-lbl">Minutes</div></div>
+    <div class="cd-cell"><div class="cd-num" data-cd="s">00</div><div class="cd-lbl">Seconds</div></div>
+  </div>
+</div></div>
+
+
+<!-- ================= ABOUT & CONTACT ================= -->
+<div class="section section--alt" id="about"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">About Us</div>
+    <h2 class="section-title">The <span class="hl">ArabiPro</span> Approach</h2>
+  </div>
+  <div class="grid grid--2">
+    <div class="card reveal"><div class="card-ic">🌙</div><h3>Who We Are</h3><p>ArabiPro is a dedicated online academy for the Arabic language. Native tutors take students from the alphabet through fluent reading, everyday conversation and Quranic Arabic vocabulary — always live and 1-on-1, across four published curriculum levels. Whether the goal is understanding the Quran directly or speaking with confidence, every student gets a personal learning track and regular progress updates.</p></div>
+    <div class="card reveal" data-delay="1"><div class="card-ic">💬</div><h3>Contact Us</h3><p>Message us on <b>WhatsApp +92 306 5015322</b> — we reply within minutes, 7 days a week. We teach across all timezones: USA, UK, Canada, Australia and the Gulf, so there is always a slot that fits your family.</p><p style="margin-top:12px"><a class="btn btn--whatsapp" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20have%20a%20question%20about%20ArabiPro%20classes." target="_blank" rel="noopener">💬 Chat on WhatsApp</a></p></div>
+  </div>
+</div></div>
+
+<!-- ================= FEMALE ARABIC TEACHER ================= -->
+<div class="section"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">For Daughters &amp; Sisters</div>
+    <h2 class="section-title">Female Arabic Teacher <span class="hl">Online</span></h2>
+    <p class="section-sub">Looking for a female Arabic teacher for your daughter? Our qualified female tutors teach Arabic online 1-on-1 — from the alphabet to Quranic Arabic — in a comfortable, supervised home setting.</p>
+  </div>
+  <div class="grid grid--3">
+    <div class="card reveal"><div class="card-ic">🧕</div><h3>Native Female Tutors</h3><p>Our female Arabic teachers are native speakers with certified training in teaching children — patient, structured and background-checked.</p></div>
+    <div class="card reveal" data-delay="1"><div class="card-ic">🏠</div><h3>Safe Home Learning</h3><p>Your daughter learns from home with you nearby. Popular with families in the UK, USA, Gulf and Australia.</p></div>
+    <div class="card reveal" data-delay="2"><div class="card-ic">💬</div><h3>Easy to Request</h3><p>Select "Female tutor" when booking your free trial. Not the right fit? Switching is free, usually within 24 hours.</p></div>
+  </div>
+</div></div>
+
+<!-- ================= FAQ ================= -->
+<div class="section" id="faq"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Questions</div>
+    <h2 class="section-title">Arabic Classes <span class="hl">FAQ</span></h2>
+    <p class="section-sub">Real questions parents ask us — answered honestly.</p>
+  </div>
+  <div class="faq-list reveal" data-faq>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">What age can my child start learning Arabic online?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">From age 4. Lessons for ages 4–7 are 20–30 minutes, playful and visual; ages 8+ take 30–45 minute structured classes. Adults of any age can start as complete beginners — it's never too late.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">How long does it take to learn to read Arabic?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Most children master the alphabet in 1–3 months and read short words and sentences within 9–18 months at 2–3 classes per week. Conversational fluency typically takes 2–3 years of consistent study — anyone promising "fluent in 30 days" isn't being honest.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Should my child learn Quranic Arabic or Modern Standard Arabic?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">We teach Modern Standard Arabic as the foundation (speaking, reading, writing) and weave high-frequency Quranic vocabulary in from Level 2. Quranic Arabic is classical; MSA is its modern descendant — learning them together means your child speaks <em>and</em> understands the Quran.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Do I need to know Arabic to help my child?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">No. All correction and practice happen in class with the tutor, and you receive short written updates after lessons. Many of our parents don't speak a word of Arabic.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Can I choose a male or female tutor?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. Tell us your preference when booking and we'll match you accordingly. All tutors are native Arabic speakers, certified and background-checked.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Can parents sit in on the lessons?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes — parents are welcome to observe, especially for younger children. We also send written progress notes after class so you always know exactly what was covered.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">How many lessons per week do you recommend?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">2–3 classes of 30 minutes per week is the sweet spot for kids. 2 days suits busy families; 3 days is our most popular for steady progress; 5 days is for intensive learners who want the fastest results.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">What happens if we miss a class?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Just inform us on WhatsApp in advance and we'll reschedule the class to another slot that week. Family life happens — we keep it flexible.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Can I hire a native Arabic teacher online for my child?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. All our Arabic tutors are native speakers. When you book, tell us your child's age and goals and we will match you with a qualified native Arabic teacher — male or female — for live 1-on-1 lessons.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Do you offer Arabic classes for kids in Dubai or the UAE?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. Many expat families in Dubai, Abu Dhabi and Sharjah choose our online Arabic classes for kids. Timings are set to Gulf Standard Time, and our Quranic Arabic track is especially popular with Muslim families in the UAE.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Do you have online Arabic tutors for students in London or the UK?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. We teach students across London and the UK with GMT/BST timings. British parents often search for an "Arabic tutor" — ours are native-speaker tutors (not just a course), teaching your child 1-on-1.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">How long does it take to learn Arabic?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Reading the alphabet takes 1–2 months. Basic reading and everyday words take 4–6 months. Understanding Quranic Arabic well enough to follow the meaning takes 12–18 months of steady 1-on-1 study — our most rewarding milestone for Muslim families.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">How much do online Arabic classes cost?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">$34/month for 2 classes per week, $48/month for 3 classes per week (most popular), and $79/month for 5 classes per week. Sibling discount: 10% off. The 3-day trial is completely free — no card required.</div></div></div>
+  </div>
+</div></div>
+
+<!-- ================= PARENT REVIEWS (coming soon) ================= -->
+<div class="section" id="reviews"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Parent Reviews</div>
+    <h2 class="section-title">What Parents <span class="hl">Say</span></h2>
+  </div>
+  <div class="reviews-soon reveal">
+    <div class="stars">⭐⭐⭐⭐⭐</div>
+    <h3 style="margin:0 0 10px">Reviews coming soon</h3>
+    <p style="margin:0;color:#5b6b8c;font-size:15.5px;line-height:1.7">We're collecting reviews from our first families. We publish only real, unedited parent reviews — never fake testimonials. Learning with us already? We'd love to hear from you:</p>
+    <p style="margin:18px 0 0"><a class="btn btn--whatsapp" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20would%20like%20to%20share%20my%20review%20of%20ArabiPro%20classes." target="_blank" rel="noopener">💬 Share Your Review</a></p>
+  </div>
+</div></div>
+
+<!-- ================= CTA BAND ================= -->
+<div class="section" style="padding-top:0"><div class="container">
+  <div class="cta-band reveal">
+    <h2>Give Your Child the Language of the Quran</h2>
+    <p>3 free classes · native tutor · zero commitment. The next batch starts Monday — seats are limited.</p>
+    <div class="hero-ctas">
+      <a href="#trial" class="btn btn--gold btn--lg">🎁 Claim Free Trial</a>
+      <a href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20a%20FREE%20Arabic%20trial%20class." target="_blank" rel="noopener" class="btn btn--ghost btn--lg">💬 Chat on WhatsApp</a>
+    </div>
+  </div>
+</div></div>
+
+<!-- ================= FREE TRIAL FORM ================= -->
+<div class="section section--alt" id="trial"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Get Started</div>
+    <h2 class="section-title">Book Your <span class="hl">Free Trial</span></h2>
+    <p class="section-sub">Fill this in — it opens WhatsApp with your details pre-filled. We reply within minutes.</p>
+  </div>
+  <form class="lead-form reveal" data-lead-form novalidate>
+    <h3 class="form-title">🎁 Free Arabic Trial Request</h3>
+    <p class="form-sub">3 days · live 1-on-1 · zero commitment</p>
+    <div class="form-group">
+      <label for="lf-name">Your name</label>
+      <input class="form-control" id="lf-name" name="name" type="text" placeholder="e.g. Ahmed Khan" required autocomplete="name" />
+    </div>
+    <div class="form-group">
+      <label for="lf-phone">WhatsApp number</label>
+      <input class="form-control" id="lf-phone" name="phone" type="tel" placeholder="e.g. +1 555 123 4567" required autocomplete="tel" />
+    </div>
+    <div class="form-group">
+      <label for="lf-course">Select course</label>
+      <select class="form-control" id="lf-course" name="course" required>
+        <option value="" disabled>Choose a course…</option>
+        <option selected>Arabic Language</option>
+        <option>Hifz (Quran Memorization)</option>
+        <option>Nazra / Quran Recitation with Tajweed</option>
+        <option>Darse Nizami / Islamic Scholarship</option>
+        <option>Not sure — need guidance</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="lf-tutor">Tutor preference</label>
+      <select class="form-control" id="lf-tutor" name="tutor">
+        <option value="" disabled selected>Choose…</option>
+        <option>Male tutor</option>
+        <option>Female tutor</option>
+        <option>No preference</option>
+      </select>
+    </div>
+    <button type="submit" class="btn btn--whatsapp btn--lg btn--block"><span class="btn-icon">💬</span> Send via WhatsApp</button>
+    <p class="form-note">By submitting you agree to be contacted on WhatsApp at <b>+92 306 5015322</b>.</p>
+  </form>
+</div></div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top"><span class="brand-mark">☪</span><span>ArabiPro<small>ARABIC LANGUAGE ACADEMY</small></span></a>
+        <p>Live 1-on-1 Arabic language classes for kids and adults — native certified tutors, Quranic + Modern Standard Arabic, flexible worldwide timings.</p>
+        <a class="footer-wa" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20a%20FREE%20Arabic%20trial%20class." target="_blank" rel="noopener">💬 +92 306 5015322</a>
+      </div>
+      <div><h4 class="footer-h">Our Courses</h4><ul class="footer-links"><li><a href="../hifz-academy/">HifzPro</a></li><li><a href="https://quran-recitation-5z5.pages.dev">TajweedPro</a></li><li><a href="#top">Arabic Language</a></li><li><a href="../darse-nizami/">Darse Nizami</a></li><li><a href="https://quran-hub.pages.dev">More courses →</a></li></ul></div>
+      <div><h4 class="footer-h">Quick Links</h4><ul class="footer-links"><li><a href="#curriculum">Curriculum</a></li><li><a href="#pricing">Pricing</a></li><li><a href="about.html">About Us</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="#guide">Free Alphabet Guide</a></li><li><a href="#trial">Free Trial</a></li></ul></div>
+      <div><h4 class="footer-h">Contact</h4><ul class="footer-links"><li><a href="https://wa.me/923065015322">WhatsApp: +92 306 5015322</a></li><li><span style="color:#aeb9cf">Timings: 24/7 Worldwide</span></li><li><span style="color:#aeb9cf">USA · UK · Canada · Australia · Gulf</span></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ArabiPro. All rights reserved.</span>
+      <span>Made with 🤍 for the Ummah</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating UI -->
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+<div class="mobile-cta" id="mobileCta">
+  <a class="btn btn--gold" href="#trial">🎁 Free Trial</a>
+  <a class="btn btn--whatsapp" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20a%20FREE%20Arabic%20trial%20class." target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+
+<script src="../shared/features.js"></script>
+<script src="chatbot.js"></script>
+<script>
+  QuranFeatures.init({ mobileCta: true, toTop: true });
+
+  /* Course-finder quiz — goal-based track recommendation */
+  (function () {
+    var tracks = {
+      quran: {
+        title: "📖 Recommended: Quranic Arabic Track",
+        text: "Start at Level 1 (alphabet) if needed, then move into the frequency-ordered Quranic vocabulary program — the 1,000 most common Quranic words first, so you understand ~70% of what you recite. 3 classes/week is ideal."
+      },
+      speak: {
+        title: "🗣️ Recommended: Modern Standard Arabic Track",
+        text: "Conversation from lesson one: greetings, daily life, real dialogues — with grammar introduced through speaking, not theory. Start with 3 classes/week for steady conversational progress."
+      },
+      kids: {
+        title: "👶 Recommended: Kids Foundation Track",
+        text: "Playful 20–30 minute classes: the 28 letters with songs and visuals, then words and short sentences. Your child reads their first Arabic words within weeks. 2–3 classes/week suits young learners."
+      },
+      zero: {
+        title: "🌱 Recommended: Absolute Beginner Track",
+        text: "A gentle path from zero: alphabet, pronunciation, prayer phrases and everyday duas at your pace with a patient native tutor. 2 classes/week fits a busy schedule — and your 3-day trial is free."
+      }
+    };
+    var box = document.getElementById("quiz");
+    var result = document.getElementById("quizResult");
+    if (!box || !result) return;
+    box.querySelectorAll(".quiz-opt").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        box.querySelectorAll(".quiz-opt").forEach(function (b) { b.classList.remove("selected"); });
+        btn.classList.add("selected");
+        var t = tracks[btn.getAttribute("data-track")];
+        document.getElementById("quizTitle").textContent = t.title;
+        document.getElementById("quizText").textContent = t.text;
+        result.classList.add("show");
+        result.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      });
+    });
+  })();
+</script>
+
+<!--- ============================================================================
+  WHATSAPP CHAT WIDGET — self-contained, zero dependencies.
+  Number: +92 306 5015322 → wa.me/923065015322
+============================================================================= -->
+<style>
+  .qw-root, .qw-root * { box-sizing: border-box; font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .qw-fab {
+    position: fixed; right: 20px; bottom: 20px; z-index: 9990;
+    width: 64px; height: 64px; border-radius: 50%; border: 0; cursor: pointer;
+    background: #25d366; color: #fff; font-size: 32px;
+    display: grid; place-items: center;
+    box-shadow: 0 10px 30px rgba(37, 211, 102, 0.5);
+    transition: transform 0.3s cubic-bezier(0.22,1,0.36,1);
+  }
+  .qw-fab:hover { transform: scale(1.1) rotate(6deg); }
+  .qw-fab:active { transform: scale(0.95); }
+  .qw-fab::before {
+    content: ""; position: absolute; inset: 0; border-radius: 50%;
+    border: 3px solid #25d366; animation: qw-pulse 2s ease-out infinite; pointer-events: none;
+  }
+  @keyframes qw-pulse { 0% { transform: scale(1); opacity: 0.8; } 100% { transform: scale(1.6); opacity: 0; } }
+  .qw-badge {
+    position: absolute; top: -2px; right: -2px; min-width: 24px; height: 24px;
+    border-radius: 999px; background: #e11d48; color: #fff;
+    font-size: 12px; font-weight: 700; display: grid; place-items: center;
+    padding: 0 6px; border: 2px solid #fff;
+  }
+  .qw-panel {
+    position: fixed; right: 20px; bottom: 96px; z-index: 9990;
+    width: min(360px, calc(100vw - 32px)); max-height: min(520px, calc(100dvh - 130px));
+    background: #fff; border-radius: 20px; overflow: hidden;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.28);
+    display: flex; flex-direction: column;
+    transform: translateY(24px) scale(0.96); opacity: 0; pointer-events: none;
+    transform-origin: bottom right;
+    transition: transform 0.35s cubic-bezier(0.22,1,0.36,1), opacity 0.3s;
+  }
+  .qw-panel.open { transform: none; opacity: 1; pointer-events: auto; }
+  .qw-head { background: #075e54; color: #fff; padding: 18px; display: flex; align-items: center; gap: 12px; }
+  .qw-av {
+    width: 48px; height: 48px; border-radius: 50%; flex: 0 0 auto;
+    background: linear-gradient(135deg, #128c7e, #075e54);
+    display: grid; place-items: center; font-size: 24px; position: relative;
+  }
+  .qw-av::after {
+    content: ""; position: absolute; bottom: 1px; right: 1px; width: 13px; height: 13px;
+    border-radius: 50%; background: #25d366; border: 2px solid #075e54;
+  }
+  .qw-head b { display: block; font-size: 16px; }
+  .qw-head small { color: #bfe9d2; font-size: 12.5px; }
+  .qw-close {
+    margin-left: auto; width: 44px; height: 44px; border-radius: 12px; border: 0; cursor: pointer;
+    background: rgba(255,255,255,0.14); color: #fff; font-size: 20px; display: grid; place-items: center;
+  }
+  .qw-body { background: #ece5dd; padding: 16px; overflow-y: auto; flex: 1; display: flex; flex-direction: column; gap: 10px; }
+  .qw-msg {
+    max-width: 85%; background: #fff; border-radius: 4px 14px 14px 14px;
+    padding: 12px 14px; font-size: 14.5px; line-height: 1.55; color: #1a1a1a;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.12); animation: qw-in 0.4s cubic-bezier(0.22,1,0.36,1);
+  }
+  @keyframes qw-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .qw-msg .qw-time { display: block; text-align: right; font-size: 11px; color: #8a8a8a; margin-top: 4px; }
+  .qw-quick { display: flex; flex-wrap: wrap; gap: 8px; }
+  .qw-quick button {
+    min-height: 44px; padding: 10px 18px; border-radius: 999px; cursor: pointer;
+    border: 1.5px solid #25d366; background: #fff; color: #128c7e;
+    font-size: 14px; font-weight: 600; transition: all 0.25s;
+  }
+  .qw-quick button:hover { background: #25d366; color: #fff; transform: translateY(-2px); }
+  .qw-foot { display: flex; gap: 8px; padding: 12px; background: #f0f0f0; align-items: center; }
+  .qw-input {
+    flex: 1; min-height: 48px; border: 0; border-radius: 999px; padding: 12px 18px;
+    font-size: 15px; background: #fff; color: #1a1a1a; outline: none;
+    box-shadow: inset 0 0 0 1px #ddd;
+  }
+  .qw-input:focus { box-shadow: inset 0 0 0 2px #25d366; }
+  .qw-send {
+    width: 52px; height: 52px; border-radius: 50%; border: 0; cursor: pointer; flex: 0 0 auto;
+    background: #25d366; color: #fff; font-size: 22px; display: grid; place-items: center;
+    box-shadow: 0 4px 14px rgba(37,211,102,0.45); transition: transform 0.25s;
+  }
+  .qw-send:hover { transform: scale(1.1); }
+  .qw-send:active { transform: scale(0.94); }
+  @media (prefers-reduced-motion: reduce) { .qw-fab::before, .qw-msg { animation: none; } }
+</style>
+
+<div class="qw-root" id="qwRoot">
+  <div class="qw-panel" id="qwPanel" role="dialog" aria-label="Chat with us on WhatsApp" aria-hidden="true">
+    <div class="qw-head">
+      <div class="qw-av">☪</div>
+      <div><b>ArabiPro</b><small>● Online now — replies within minutes</small></div>
+      <button class="qw-close" id="qwClose" aria-label="Close chat">✕</button>
+    </div>
+    <div class="qw-body" id="qwBody">
+      <div class="qw-msg">Assalam-o-Alaikum! 🌙 Want to learn Arabic?<span class="qw-time" id="qwTime1"></span></div>
+      <div class="qw-msg">Tap a question below or type your own message — we reply within minutes.<span class="qw-time" id="qwTime2"></span></div>
+      <div class="qw-quick">
+        <button type="button" data-qw="Assalam-o-Alaikum! I want the FREE Arabic Alphabet Guide.">📩 Free alphabet guide</button>
+        <button type="button" data-qw="Assalam-o-Alaikum! I want to book a FREE Arabic trial class.">🎁 Free trial?</button>
+        <button type="button" data-qw="Assalam-o-Alaikum! What are the Arabic course fees?">💰 Course fees?</button>
+      </div>
+    </div>
+    <div class="qw-foot">
+      <input class="qw-input" id="qwInput" type="text" placeholder="Type your message…" aria-label="Type your message" maxlength="500" />
+      <button class="qw-send" id="qwSend" aria-label="Send via WhatsApp">➤</button>
+    </div>
+  </div>
+  <button class="qw-fab" id="qwFab" aria-label="Chat with us on WhatsApp" aria-expanded="false">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 1 1 8.38 4.63M12.05 0A11.8 11.8 0 0 0 .25 11.8c0 2.08.55 4.11 1.59 5.9L.06 24l6.44-1.69a11.77 11.77 0 0 0 5.55 1.41h.01A11.8 11.8 0 0 0 12.05 0"/></svg>
+    <span class="qw-badge" id="qwBadge">1</span>
+  </button>
+</div>
+
+<script>
+(function () {
+  var WA = "923065015322";
+  var fab = document.getElementById("qwFab"),
+      panel = document.getElementById("qwPanel"),
+      closeBtn = document.getElementById("qwClose"),
+      badge = document.getElementById("qwBadge"),
+      input = document.getElementById("qwInput"),
+      send = document.getElementById("qwSend");
+
+  function stamp(id) {
+    var el = document.getElementById(id), d = new Date(), h = d.getHours(), m = d.getMinutes(),
+        ap = h >= 12 ? "PM" : "AM"; h = h % 12 || 12;
+    if (el) el.textContent = h + ":" + (m < 10 ? "0" + m : m) + " " + ap;
+  }
+  stamp("qwTime1"); stamp("qwTime2");
+
+  function openPanel() {
+    panel.classList.add("open"); panel.setAttribute("aria-hidden", "false");
+    fab.setAttribute("aria-expanded", "true"); badge.style.display = "none";
+    setTimeout(function () { input.focus(); }, 350);
+  }
+  function closePanel() {
+    panel.classList.remove("open"); panel.setAttribute("aria-hidden", "true");
+    fab.setAttribute("aria-expanded", "false");
+  }
+  fab.addEventListener("click", function () {
+    panel.classList.contains("open") ? closePanel() : openPanel();
+  });
+  closeBtn.addEventListener("click", closePanel);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closePanel(); });
+
+  function sendToWA(text) {
+    text = (text || "").trim();
+    if (!text) { input.focus(); return; }
+    window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(text), "_blank", "noopener");
+  }
+  send.addEventListener("click", function () { sendToWA(input.value); input.value = ""; });
+  input.addEventListener("keydown", function (e) { if (e.key === "Enter") { sendToWA(input.value); input.value = ""; } });
+  document.querySelectorAll("[data-qw]").forEach(function (b) {
+    b.addEventListener("click", function () { sendToWA(b.getAttribute("data-qw")); });
+  });
+})();
+</script>
+<!--- /WHATSAPP CHAT WIDGET ================================================== -->
+
+
+<!-- ================= LEGAL MODALS ================= -->
+<div class="legal-overlay" id="legalOverlay" hidden>
+  <div class="legal-box" role="dialog" aria-modal="true" aria-labelledby="legalTitle">
+    <button class="legal-close" id="legalClose" aria-label="Close">✕</button>
+    <h3 id="legalTitle"></h3>
+    <div id="legalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var overlay=document.getElementById('legalOverlay'),
+      title=document.getElementById('legalTitle'),
+      body=document.getElementById('legalBody');
+  var docs={
+    privacy:{t:'Privacy Policy',h:'<p><b>What we collect:</b> When you book a free trial, we ask for your name, WhatsApp number, course choice and tutor preference — only what is needed to arrange your classes.</p><p><b>How we use it:</b> Your details are used solely to contact you about classes, send progress reports and class reminders on WhatsApp. We never sell, rent or share your personal information with third parties for marketing.</p><p><b>Payments:</b> Monthly fees are confirmed over WhatsApp; we do not store card details on this website.</p><p><b>Your rights:</b> Message us on WhatsApp at any time to update or delete your information.</p>'},
+    terms:{t:'Terms of Service',h:'<p><b>Free trial:</b> The 3-day trial includes 3 full live 1-on-1 classes. No card is required and there is no obligation to continue.</p><p><b>Fees & cancellation:</b> Monthly fees are billed in advance and confirmed on WhatsApp. You may cancel anytime — classes already paid for are completed, no lock-in.</p><p><b>Conduct:</b> Classes are 1-on-1 live sessions. Students are expected to join on time; missed classes can be rescheduled with 12 hours notice.</p><p><b>Contact:</b> For any question about these terms, WhatsApp us at +92 306 5015322.</p>'}
+  };
+  function openDoc(k){var d=docs[k];if(!d)return;title.textContent=d.t;body.innerHTML=d.h;overlay.hidden=false;document.body.style.overflow='hidden';}
+  function closeDoc(){overlay.hidden=true;document.body.style.overflow='';}
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('[data-legal]');
+    if(t){e.preventDefault();openDoc(t.getAttribute('data-legal'));return;}
+    if(e.target===overlay||e.target.closest('#legalClose'))closeDoc();
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!overlay.hidden)closeDoc();});
+})();
+</script>
+</body>
+</html>

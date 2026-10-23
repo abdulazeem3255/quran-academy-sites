@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hifz-academy-9cq.pages.dev/sitemap.xml

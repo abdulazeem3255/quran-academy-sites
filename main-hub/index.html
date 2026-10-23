@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="hub">
+<head>
+<meta charset="UTF-8" />
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4K7GKMZLHG"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-4K7GKMZLHG');
+</script>
+<link rel="canonical" href="https://quran-hub.pages.dev/" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Online Quran Classes for Kids & Adults | QuranPro Hub</title>
+<meta name="description" content="Online Quran classes for kids & adults — learn Quran 1-on-1 with certified male & female teachers. Hifz, Tajweed & Arabic courses. 3-day free trial — book now." />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#0a6e4f" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://quran-hub.pages.dev/" />
+<meta property="og:image" content="https://quran-hub.pages.dev/images/hero-hub.jpg" />
+<meta property="og:image:alt" content="QuranPro | Online Quran Classes for Kids & Adults" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:title" content="Online Quran Classes for Kids & Adults | QuranPro Hub" />
+<meta property="og:description" content="Online Quran classes for kids & adults — learn Quran 1-on-1 with certified male & female teachers. Hifz, Tajweed & Arabic courses. 3-day free trial — book now." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Online Quran Classes for Kids & Adults | QuranPro Hub" />
+<meta name="twitter:description" content="Online Quran classes for kids & adults — learn Quran 1-on-1 with certified male & female teachers. Hifz, Tajweed & Arabic courses. 3-day free trial — book now." />
+<meta name="twitter:image" content="https://quran-hub.pages.dev/images/hero-hub.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&family=Marcellus&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../shared/design-system.css" />
+<link rel="stylesheet" href="chatbot.css" />
+<style>
+  /* ---- Hub-only styles (course finder quiz + why-grid) ---- */
+  .quiz { max-width: 640px; margin: 0 auto; background: var(--white); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 36px 30px; box-shadow: var(--shadow-md); }
+  .quiz-progress { height: 8px; background: var(--bg-alt); border-radius: 999px; overflow: hidden; margin-bottom: 12px; }
+  .quiz-progress-bar { height: 100%; width: 0; background: linear-gradient(90deg, var(--primary), var(--gold)); transition: width .4s var(--ease); border-radius: 999px; }
+  .quiz-step { font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); margin: 0 0 18px; text-align: center; }
+  .quiz-q { font-family: var(--font-head); font-size: 22px; margin: 0 0 20px; text-align: center; }
+  .quiz-opts { display: grid; gap: 12px; }
+  .quiz-opt { display: flex; gap: 14px; align-items: center; text-align: left; width: 100%; min-height: 64px; padding: 14px 18px; border: 2px solid var(--line); border-radius: var(--r-md); background: var(--bg); cursor: pointer; font-family: var(--font-body); font-size: 16px; font-weight: 600; color: var(--ink); transition: border-color .25s var(--ease), background .25s var(--ease), transform .25s var(--ease); }
+  .quiz-opt:hover { border-color: var(--primary); background: var(--primary-soft); transform: translateY(-2px); }
+  .quiz-opt:active { transform: scale(0.98); }
+  .qo-ic { font-size: 28px; flex: 0 0 auto; }
+  .quiz-opt small { display: block; font-weight: 400; color: var(--muted); font-size: 13px; margin-top: 2px; }
+  .quiz-nav { display: flex; gap: 12px; margin-top: 24px; justify-content: center; }
+  .quiz-back, .quiz-restart { min-height: 44px; padding: 10px 22px; border-radius: 999px; border: 1px solid var(--line); background: #fff; cursor: pointer; font-weight: 600; font-size: 14px; color: var(--muted); font-family: var(--font-body); transition: all .25s var(--ease); }
+  .quiz-back:hover, .quiz-restart:hover { border-color: var(--primary); color: var(--primary); }
+  .quiz-cta { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin: 0 0 22px; }
+  .quiz-result .pill { margin-bottom: 4px; }
+  .why-grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+  @media (min-width: 720px) { .why-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1024px) { .why-grid { grid-template-columns: repeat(3, 1fr); } }
+  .why-item { display: flex; gap: 14px; align-items: flex-start; background: var(--white); border: 1px solid var(--line); border-radius: var(--r-md); padding: 22px 20px; box-shadow: var(--shadow-sm); transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease); }
+  .why-item:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+  .why-item .trust-ic { width: 50px; height: 50px; font-size: 24px; border-radius: 14px; }
+  .why-item b { font-family: var(--font-head); font-size: 16px; display: block; margin-bottom: 4px; }
+  .why-item small { color: var(--muted); font-size: 13.5px; line-height: 1.55; }
+  .course-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; font-weight: 700; font-size: 15px; color: var(--primary); min-height: 44px; }
+  .course-link:hover { color: var(--primary-dark); gap: 12px; }
+  .parents-check { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 16px; }
+  .parents-check li { display: flex; gap: 14px; align-items: flex-start; }
+  .parents-check .t { flex: 0 0 auto; width: 30px; height: 30px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 15px; font-weight: 700; color: #fff; background: linear-gradient(135deg, var(--primary-light), var(--primary-dark)); }
+  .parents-check b { display: block; font-family: var(--font-head); font-size: 16px; }
+  .parents-check span { color: var(--muted); font-size: 14.5px; }
+  /* Legal modals (Privacy / Terms) */
+  .legal-modal{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:20px}
+  .legal-modal.open{display:flex}
+  .legal-overlay{position:absolute;inset:0;background:rgba(10,15,12,.65)}
+  .legal-box{position:relative;background:#fff;color:#1a1a1a;max-width:620px;width:100%;max-height:82vh;overflow:auto;border-radius:18px;padding:34px 30px;box-shadow:0 24px 70px rgba(0,0,0,.35);text-align:left}
+  .legal-box h3{font-family:var(--font-head);font-size:22px;margin:0 0 16px}
+  .legal-box p{font-size:15px;line-height:1.65;margin:0 0 12px;color:#333}
+  .legal-close{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:12px;border:0;background:#f1f1f1;cursor:pointer;font-size:18px;color:#333}
+  .legal-date{font-size:12.5px;color:#888;margin:18px 0 0}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "QuranPro",
+  "description": "QuranPro is an online Quran academy running four specialized academies — built for parents wondering what to look for when choosing an online Quran tutor — HifzPro (Quran memorization), TajweedPro (recitation & Tajweed), ArabiPro (Arabic language) and AlimPro (Darse Nizami Islamic scholarship) — with live 1-on-1 classes by certified male and female tutors for kids and adults worldwide.",
+  "url": "https://quran-hub.pages.dev/",
+  "telephone": "+92-306-5015322",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+92-306-5015322",
+    "contactType": "admissions",
+    "areaServed": "Worldwide",
+    "availableLanguage": [
+      "English",
+      "Urdu"
+    ]
+  },
+  "areaServed": "Worldwide",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "QuranPro | Online Quran Classes for Kids & Adults — 1-on-1",
+  "url": "https://quran-hub.pages.dev/",
+  "description": "QuranPro — live 1-on-1 online Quran classes for kids & adults. Four specialized academies: HifzPro, TajweedPro, ArabiPro, AlimPro. 3-day free trial, no card required.",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".hero-title",
+      ".hero-sub",
+      ".faq-q"
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "name": "About QuranPro",
+  "url": "https://quran-hub.pages.dev/#about-quranpro",
+  "mainEntity": {
+    "@type": "Organization",
+    "name": "QuranPro"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "QuranPro — Specialized Academies",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "item": { "@type": "Course", "name": "HifzPro — Online Quran Memorization", "url": "https://hifz-academy-9cq.pages.dev/", "description": "Memorize the Quran online with a proven Sabaq, Sabqi and Manzil revision system.", "provider": { "@type": "Organization", "name": "QuranPro" } } },
+    { "@type": "ListItem", "position": 2, "item": { "@type": "Course", "name": "TajweedPro — Quran Recitation & Tajweed", "url": "https://quran-recitation-5z5.pages.dev/", "description": "Flawless Quran recitation from Noorani Qaida to advanced Tajweed.", "provider": { "@type": "Organization", "name": "QuranPro" } } },
+    { "@type": "ListItem", "position": 3, "item": { "@type": "Course", "name": "ArabiPro — Arabic Language Academy", "url": "https://arabic-language.pages.dev/", "description": "Read, write and speak Arabic with a Quranic vocabulary focus.", "provider": { "@type": "Organization", "name": "QuranPro" } } },
+    { "@type": "ListItem", "position": 4, "item": { "@type": "Course", "name": "AlimPro — Darse Nizami Islamic Scholarship", "url": "https://darse-nizami.pages.dev/", "description": "Classical Islamic scholarship: Sarf, Nahw, Fiqh and Hadith, taught 1-on-1.", "provider": { "@type": "Organization", "name": "QuranPro" } } }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How much do online Quran classes cost per month?", "acceptedAnswer": { "@type": "Answer", "text": "Our plans range from $30 to $70 per month for live 1-on-1 classes, depending on how many days per week you choose. There is no registration fee, sibling discounts of 10–20% apply, and you can cancel anytime." } },
+    { "@type": "Question", "name": "What is the best age for my child to start learning the Quran?", "acceptedAnswer": { "@type": "Answer", "text": "Most children start Noorani Qaida between ages 4 and 5. We keep sessions short (20–30 minutes) for young learners and make every class interactive and encouraging." } },
+    { "@type": "Question", "name": "Are online Quran classes effective for kids?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Because every class is live and 1-on-1, your child gets the tutor's full attention — something group madrasa classes cannot offer. Monthly written progress reports show exactly how your child is advancing." } },
+    { "@type": "Question", "name": "Is the 3-day free trial really free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — three full live classes with a certified tutor, with no card required and no obligation. If you do not love the experience, you simply do not continue." } },
+    { "@type": "Question", "name": "Can I choose a female tutor for my daughter?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. We have qualified male and female tutors. Tell us your preference when booking and we will match you accordingly — all tutors are certified and background-checked." } },
+    { "@type": "Question", "name": "How will I know my child is actually progressing?", "acceptedAnswer": { "@type": "Answer", "text": "You receive a written monthly progress report covering what was learned, memorization or recitation milestones, and next goals — plus quick WhatsApp updates after classes." } },
+    { "@type": "Question", "name": "What happens if we miss a class?", "acceptedAnswer": { "@type": "Answer", "text": "Life happens. Just inform us at least 12 hours in advance and we will reschedule a make-up class at a time that suits you." } },
+    { "@type": "Question", "name": "Where can I hire a female Quran teacher online for my daughter?",
+      "acceptedAnswer": { "@type": "Answer", "text": "You can hire one right here. Our certified female Quran teachers teach girls 1-on-1 — Hifz, Tajweed, Nazra and Qaida. Select 'Female tutor' when booking your free trial, at no extra cost." } },
+    { "@type": "Question", "name": "Do you offer online Quran classes in the USA?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. We teach many families across the USA with timings set to all US timezones. Our 1-on-1 format is ideal for American Muslim families." } },
+    { "@type": "Question", "name": "Do you offer online Quran classes in Australia?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Australian families in Sydney, Melbourne, Brisbane and Perth learn with us, with timings set to AEST/AWST." } },
+    { "@type": "Question", "name": "Do you offer online Quran classes in Dubai or the UAE?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Expat Muslim families in Dubai, Abu Dhabi and Sharjah are among our most active students, with Gulf Standard Time scheduling." } },
+    { "@type": "Question", "name": "Which course should my child start with?", "acceptedAnswer": { "@type": "Answer", "text": "Take our 60-second course-finder quiz on this page — it recommends the right specialized academy based on age, goal and current level. Complete beginners usually start with Noorani Qaida in our TajweedPro academy." } }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"QuranPro — Online Quran Classes","url":"https://quran-hub.pages.dev/"}
+</script>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="siteHeader">
+  <div class="container nav">
+    <a class="brand" href="#top" aria-label="QuranPro — home"><span class="brand-mark">☪</span><span>QuranPro<small>ONLINE QURAN ACADEMY</small></span></a>
+    <ul class="nav-links">
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="faqs.html">FAQs</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a class="btn btn--primary btn--sm nav-cta" href="#trial">🎁 Free Trial</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+  <nav class="nav-mobile" id="navMobile" aria-label="Mobile">
+    <a href="#courses">Courses</a>
+    <a href="about.html">About</a>
+    <a href="blog.html">Blog</a>
+    <a href="faqs.html">FAQs</a>
+    <a href="contact.html">Contact</a>
+    <a href="#trial" style="color:var(--primary);font-weight:700">🎁 Book Free Trial</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- ================= HERO ================= -->
+<section class="hero" role="img" aria-label="Online Quran classes for kids — best online Quran academy with 1-on-1 tutors">
+  <div class="container hero-inner">
+    <div class="hero-ar-frame reveal"><p class="hero-ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p></div>
+    <h1 class="hero-title reveal" data-delay="1">Online Quran Classes for <span class="gold">Kids &amp; Adults</span></h1>
+    <p class="hero-sub reveal" data-delay="2">The best online Quran classes for kids &amp; adults — learn Quran online 1-on-1 with certified male &amp; female tutors. Looking for the best online Quran academy for your kids? Choose Hifz, Tajweed recitation, Arabic language or Darse Nizami. Flexible timings across the USA, UK, Canada, Australia &amp; worldwide.</p>
+    <div class="hero-ctas reveal" data-delay="3">
+      <a href="#trial" class="btn btn--gold btn--lg">🎁 Book Free Trial</a>
+      <a href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20details%20about%20online%20Quran%20classes." target="_blank" rel="noopener" class="btn btn--whatsapp btn--lg"><span class="btn-icon">💬</span> WhatsApp Us</a>
+    </div>
+    <div class="hero-badges reveal" data-delay="4">
+      <span><span class="tick">✓</span> 3-Day Free Trial</span>
+      <span><span class="tick">✓</span> Male &amp; Female Tutors</span>
+      <span><span class="tick">✓</span> 1-on-1 Live Classes</span>
+      <span><span class="tick">✓</span> Worldwide Timings</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRUST ROW ================= -->
+<div class="section" style="padding-top:0"><div class="container">
+  <div class="trust-row reveal">
+    <div class="trust-item"><span class="trust-ic">👨‍🏫</span><div><b>1-on-1 Classes</b><small>Personal attention, faster progress</small></div></div>
+    <div class="trust-item"><span class="trust-ic">👩‍🏫</span><div><b>Male / Female Tutors</b><small>Certified &amp; background-checked</small></div></div>
+    <div class="trust-item"><span class="trust-ic">🎁</span><div><b>3-Day Free Trial</b><small>No card, no commitment</small></div></div>
+    <div class="trust-item"><span class="trust-ic">🌍</span><div><b>Worldwide</b><small>USA · UK · Canada · Australia</small></div></div>
+  </div>
+</div></div>
+
+<!-- ================= STATS ================= -->
+<div class="section" style="padding-top:0"><div class="container">
+  <div class="stats-band reveal">
+    <div class="stats-grid">
+      <div><div class="stat-num"><span data-count="4">0</span></div><div class="stat-label">Specialized Academies</div></div>
+      <div><div class="stat-num"><span data-count="6">0</span></div><div class="stat-label">Courses Offered</div></div>
+      <div><div class="stat-num"><span data-count="3">0</span></div><div class="stat-label">Day Free Trial</div></div>
+      <div><div class="stat-num"><span data-count="24" data-suffix="/7">0</span></div><div class="stat-label">WhatsApp Support</div></div>
+    </div>
+  </div>
+</div></div>
+
+<!-- ================= COURSE GRID (links to 4 specialized sites) ================= -->
+<div class="section section--alt" id="courses"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Our Academies</div>
+    <h2 class="section-title">Choose Your <span class="hl">Path</span></h2>
+    <p class="section-sub">Four specialized academies — each one focused on a single goal, so your child gets expert teaching, not generic classes.</p>
+  </div>
+  <div class="grid grid--4">
+    <article class="card reveal">
+      <div class="card-ic">🧠</div>
+      <h3>HifzPro</h3>
+      <p>Memorize the entire Quran with a proven Sabaq, Sabqi &amp; Manzil revision system.</p>
+      <a class="course-link card-link" href="https://hifz-academy-9cq.pages.dev/">Explore HifzPro <span aria-hidden="true">→</span></a>
+    </article>
+    <article class="card reveal" data-delay="1">
+      <div class="card-ic">🎙️</div>
+      <h3>TajweedPro</h3>
+      <p>Flawless recitation — from Noorani Qaida to advanced Tajweed.</p>
+      <a class="course-link card-link" href="https://quran-recitation-5z5.pages.dev/">Explore TajweedPro <span aria-hidden="true">→</span></a>
+    </article>
+    <article class="card reveal" data-delay="2">
+      <div class="card-ic">🔤</div>
+      <h3>ArabiPro</h3>
+      <p>Read, write &amp; speak Arabic with a Quranic vocabulary focus.</p>
+      <a class="course-link card-link" href="https://arabic-language.pages.dev/">Explore ArabiPro <span aria-hidden="true">→</span></a>
+    </article>
+    <article class="card reveal" data-delay="3">
+      <div class="card-ic">🎓</div>
+      <h3>AlimPro</h3>
+      <p>Classical Islamic scholarship — Sarf, Nahw, Fiqh &amp; Hadith, 1-on-1.</p>
+      <a class="course-link card-link" href="https://darse-nizami.pages.dev/">Explore AlimPro <span aria-hidden="true">→</span></a>
+    </article>
+  </div>
+</div></div>
+
+<!-- ================= COURSE-FINDER QUIZ (the differentiator) ================= -->
+<div class="section" id="quiz"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">60-Second Quiz</div>
+    <h2 class="section-title">Which Course Is <span class="hl">Right for You?</span></h2>
+    <p class="section-sub">Answer 4 quick questions — we will recommend the perfect academy for your age, goal and level.</p>
+  </div>
+  <div class="quiz reveal" id="quizApp" aria-live="polite">
+    <div class="quiz-progress" aria-hidden="true"><div class="quiz-progress-bar" id="quizBar"></div></div>
+    <p class="quiz-step" id="quizStep">Step 1 of 4</p>
+    <div id="quizBody"></div>
+    <div class="quiz-nav" id="quizNav">
+      <button type="button" class="quiz-back" id="quizBack">← Back</button>
+      <button type="button" class="quiz-restart" id="quizRestart">↺ Restart</button>
+    </div>
+  </div>
+</div></div>
+
+<!-- ================= HOW IT WORKS ================= -->
+<div class="section section--alt" id="how"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Simple Process</div>
+    <h2 class="section-title">Start in <span class="hl">3 Easy Steps</span></h2>
+    <p class="section-sub">From first message to first class — usually within 24 hours.</p>
+  </div>
+  <div class="grid grid--3">
+    <div class="card reveal"><div class="card-ic">📝</div><h3>1. Book Your Free Trial</h3><p>Fill the form below or message us on WhatsApp. Tell us the student's age, goal and preferred timings.</p></div>
+    <div class="card reveal" data-delay="1"><div class="card-ic">👨‍🏫</div><h3>2. Meet Your Tutor</h3><p>Get matched with a certified male or female tutor for your timezone — then enjoy 3 full trial classes.</p></div>
+    <div class="card reveal" data-delay="2"><div class="card-ic">📈</div><h3>3. Learn &amp; Track Progress</h3><p>Attend live 1-on-1 classes and receive monthly written progress reports. Switch tutors free anytime.</p></div>
+  </div>
+</div></div>
+
+<!-- ================= WHY CHOOSE US ================= -->
+<div class="section" id="why"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Why Families Choose Us</div>
+    <h2 class="section-title">Built for <span class="hl">Muslim Parents</span> Abroad</h2>
+    <p class="section-sub">Everything a parent in the USA, UK or Canada needs to feel confident about their child's Quran education.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-item reveal"><span class="trust-ic">🎁</span><div><b>3-Day Free Trial</b><small>Three full live classes before you pay anything — no card required, no obligation.</small></div></div>
+    <div class="why-item reveal" data-delay="1"><span class="trust-ic">🧕</span><div><b>Male &amp; Female Tutors</b><small>Qualified, certified and background-checked tutors matched to your preference.</small></div></div>
+    <div class="why-item reveal" data-delay="2"><span class="trust-ic">👨‍👩‍👧</span><div><b>Sibling Discount</b><small>Save 10–20% when two or more children from one family enroll.</small></div></div>
+    <div class="why-item reveal"><span class="trust-ic">🌍</span><div><b>Every Timezone</b><small>USA, UK, Canada, Australia, Gulf — pick any slot, including weekends.</small></div></div>
+    <div class="why-item reveal" data-delay="1"><span class="trust-ic">📊</span><div><b>Monthly Progress Reports</b><small>Written reports on lessons, milestones and next goals — not just verbal reassurance.</small></div></div>
+    <div class="why-item reveal" data-delay="2"><span class="trust-ic">🔄</span><div><b>Switch Tutor Free</b><small>Not the right fit? We will rematch you with another tutor at no cost, anytime.</small></div></div>
+  </div>
+</div></div>
+
+<!-- ================= PRICING OVERVIEW ================= -->
+<div class="section section--alt" id="pricing"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Simple Pricing</div>
+    <h2 class="section-title">Plans for <span class="hl">Every Family</span></h2>
+    <p class="section-sub">Transparent monthly pricing — no registration fee, no contracts, cancel anytime. Specialized academies publish their detailed plans on their own pages.</p>
+  </div>
+  <div class="pricing-grid">
+    <div class="pricing-card reveal">
+      <div class="pricing-name">Starter</div><p class="pricing-desc">2 classes per week</p>
+      <div class="pricing-price">$30<small>/mo</small></div><div class="pricing-per">8 live classes · billed monthly · cancel anytime</div>
+      <ul class="pricing-feats">
+        <li><span class="t">✓</span>1-on-1 certified tutor</li>
+        <li><span class="t">✓</span>30-minute live classes</li>
+        <li><span class="t">✓</span>Monthly progress report</li>
+        <li><span class="t">✓</span>Make-up class on prior notice</li>
+      </ul>
+      <a class="btn btn--secondary btn--block" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20the%20Starter%20plan%20($30/mo%2C%202%20classes%2Fweek)." target="_blank" rel="noopener">Choose Starter</a>
+    </div>
+    <div class="pricing-card featured reveal" data-delay="1">
+      <div class="pricing-flag">Most Popular</div>
+      <div class="pricing-name">Regular</div><p class="pricing-desc">3 classes per week</p>
+      <div class="pricing-price">$45<small>/mo</small></div><div class="pricing-per">12 live classes · billed monthly · cancel anytime</div>
+      <ul class="pricing-feats">
+        <li><span class="t">✓</span>1-on-1 certified tutor</li>
+        <li><span class="t">✓</span>30-minute live classes</li>
+        <li><span class="t">✓</span>Weekly parent updates</li>
+        <li><span class="t">✓</span>Revision &amp; test plans</li>
+        <li><span class="t">✓</span>Priority scheduling</li>
+      </ul>
+      <a class="btn btn--primary btn--block" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20the%20Regular%20plan%20($45/mo%2C%203%20classes%2Fweek)." target="_blank" rel="noopener">Choose Regular</a>
+    </div>
+    <div class="pricing-card reveal" data-delay="2">
+      <div class="pricing-name">Intensive</div><p class="pricing-desc">5 classes per week</p>
+      <div class="pricing-price">$70<small>/mo</small></div><div class="pricing-per">20 live classes · billed monthly · cancel anytime</div>
+      <ul class="pricing-feats">
+        <li><span class="t">✓</span>1-on-1 certified tutor</li>
+        <li><span class="t">✓</span>Priority tutor matching</li>
+        <li><span class="t">✓</span>Daily parent updates</li>
+        <li><span class="t">✓</span>Ideal for Hifz students</li>
+      </ul>
+      <a class="btn btn--secondary btn--block" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20the%20Intensive%20plan%20($70/mo%2C%205%20classes%2Fweek)." target="_blank" rel="noopener">Choose Intensive</a>
+    </div>
+  </div>
+  <p class="text-center reveal" style="margin-top:32px;color:var(--muted);font-size:15px">Need a specialized plan? See detailed pricing on each academy: <a href="https://hifz-academy-9cq.pages.dev/">HifzPro</a> · <a href="https://quran-recitation-5z5.pages.dev/">TajweedPro</a> · <a href="https://arabic-language.pages.dev/">ArabiPro</a> · <a href="https://darse-nizami.pages.dev/">AlimPro</a></p>
+</div></div>
+
+<!-- ================= FOR PARENTS ================= -->
+<div class="section" id="parents"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">For Parents</div>
+    <h2 class="section-title">Your Child's Safety <span class="hl">Comes First</span></h2>
+    <p class="section-sub">We know trust is everything. Here is exactly how we protect your child and keep you in control.</p>
+  </div>
+  <div class="grid grid--2" style="align-items:start">
+    <div class="reveal">
+      <div class="card" style="height:100%">
+        <div class="card-ic">🛡️</div>
+        <h3>A Safe Learning Environment</h3>
+        <p>Every tutor is identity-verified and background-checked before teaching a single class. Parents are always welcome to sit in, and lessons can be monitored.</p>
+        <ul class="tick-list">
+          <li><span class="t">✓</span>Background-checked, certified tutors only</li>
+          <li><span class="t">✓</span>Parents may observe any live class</li>
+          <li><span class="t">✓</span>Female tutors available for daughters</li>
+          <li><span class="t">✓</span>Direct WhatsApp line to tutor &amp; admin</li>
+        </ul>
+      </div>
+    </div>
+    <div class="reveal" data-delay="1">
+      <ul class="parents-check">
+        <li><span class="t">✓</span><div><b>Monthly written progress reports</b><span>Know exactly what your child learned, memorized and needs to revise.</span></div></li>
+        <li><span class="t">✓</span><div><b>Prayer-time-aware scheduling</b><span>Class slots respect prayer times and your family's routine.</span></div></li>
+        <li><span class="t">✓</span><div><b>Make-up classes</b><span>Missed a class with 12-hour notice? We reschedule it — no class is ever lost.</span></div></li>
+        <li><span class="t">✓</span><div><b>You stay involved</b><span>Quick WhatsApp updates after classes keep you connected to your child's journey.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></div>
+
+<!-- ================= COUNTDOWN ================= -->
+<div class="section section--dark"><div class="container text-center">
+  <div class="eyebrow reveal">Limited Seats</div>
+  <h2 class="section-title reveal" data-delay="1">Next Free Trial Batch Starts In</h2>
+  <p class="section-sub reveal" data-delay="2" style="margin-bottom:32px">New batches every Monday — reserve your child's seat today.</p>
+  <div class="countdown reveal" data-delay="3" data-countdown-batch data-batch-day="1" data-batch-hour="9">
+    <div class="cd-cell"><div class="cd-num" data-cd="d">00</div><div class="cd-lbl">Days</div></div>
+    <div class="cd-cell"><div class="cd-num" data-cd="h">00</div><div class="cd-lbl">Hours</div></div>
+    <div class="cd-cell"><div class="cd-num" data-cd="m">00</div><div class="cd-lbl">Minutes</div></div>
+    <div class="cd-cell"><div class="cd-num" data-cd="s">00</div><div class="cd-lbl">Seconds</div></div>
+  </div>
+</div></div>
+
+<!-- ================= PARENT REVIEWS (coming soon — no fake testimonials) ================= -->
+<div class="section section--alt" id="reviews"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Parent Reviews</div>
+    <h2 class="section-title">Reviews <span class="hl">Coming Soon</span></h2>
+    <p class="section-sub">We are collecting verified reviews from our families. If you are a QuranPro parent, share your honest experience with us on WhatsApp — real feedback will appear here.</p>
+  </div>
+  <div class="card reveal" style="max-width:640px;margin:0 auto;text-align:center">
+    <div class="card-ic" style="font-size:48px">⭐</div>
+    <h3>No Fake Reviews — Ever</h3>
+    <p style="max-width:520px;margin:0 auto 18px">We will never publish invented testimonials. This space is reserved for real, verified parent reviews.</p>
+    <a class="btn btn--whatsapp" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20to%20share%20my%20review%20of%20QuranPro." target="_blank" rel="noopener">💬 Share Your Review</a>
+  </div>
+</div></div>
+
+<!-- ================= ABOUT QURANPRO ================= -->
+<div class="section section--alt" id="about-quranpro"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">About Us</div>
+    <h2 class="section-title">About <span class="hl">QuranPro</span></h2>
+    <p class="section-sub">One hub, four specialized academies — so every student learns from a specialist, not a generalist.</p>
+  </div>
+  <div class="grid grid--3">
+    <div class="card reveal"><div class="card-ic">🎯</div><h3>Specialists, Not Generalists</h3><p>QuranPro runs four focused academies — <a href="https://hifz-academy-9cq.pages.dev/">HifzPro</a>, <a href="https://quran-recitation-5z5.pages.dev/">TajweedPro</a>, <a href="https://arabic-language.pages.dev/">ArabiPro</a> and <a href="https://darse-nizami.pages.dev/">AlimPro</a>. Each has its own curriculum, tutors and pricing.</p></div>
+    <div class="card reveal" data-delay="1"><div class="card-ic">🤝</div><h3>Honest &amp; Transparent</h3><p>Published fees, a free 3-day trial with no card, monthly progress reports, and free tutor switching. If we&apos;re not the right fit, we&apos;ll say so — you owe nothing.</p></div>
+    <div class="card reveal" data-delay="2"><div class="card-ic">🌍</div><h3>Families Worldwide</h3><p>Students across the USA, UK, Canada, Australia, the Gulf and Pakistan learn with certified male &amp; female tutors at times that suit their family&apos;s routine.</p></div>
+  </div>
+</div></div>
+
+<!-- ================= CONTACT ================= -->
+<div class="section" id="contact"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Contact</div>
+    <h2 class="section-title">Talk to <span class="hl">Us</span></h2>
+    <p class="section-sub">Questions about courses, fees or timings? Message us — a real person replies, usually within minutes.</p>
+  </div>
+  <div class="card reveal" style="max-width:640px;margin:0 auto;text-align:center">
+    <div class="card-ic" style="font-size:52px">💬</div>
+    <h3>WhatsApp: +92 306 5015322</h3>
+    <p style="max-width:520px;margin:0 auto 18px">Available 24/7 across all timezones — USA, UK, Canada, Australia, Gulf &amp; Pakistan. Ask about any academy: HifzPro, TajweedPro, ArabiPro or AlimPro.</p>
+    <a href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20have%20a%20question%20about%20QuranPro." target="_blank" rel="noopener" class="btn btn--whatsapp btn--lg">💬 Chat on WhatsApp</a>
+  </div>
+</div></div>
+
+<!-- ================= FEMALE QURAN TEACHER ================= -->
+<div class="section"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">For Daughters &amp; Sisters</div>
+    <h2 class="section-title">Female Quran Teacher <span class="hl">Online</span></h2>
+    <p class="section-sub">Where can I hire a female Quran teacher online? Right here. Our certified female tutors teach girls, sisters and ladies 1-on-1 — Hifz, Tajweed, Nazra and Qaida — in a safe, supervised home setting.</p>
+  </div>
+  <div class="grid grid--3">
+    <div class="card reveal"><div class="card-ic">🧕</div><h3>Certified Female Tutors</h3><p>Hafizas and Qariahs with Ijazah, trained specifically to teach children — patient, punctual and background-checked.</p></div>
+    <div class="card reveal" data-delay="1"><div class="card-ic">🏠</div><h3>Learn Safely at Home</h3><p>Your daughter learns with you nearby. The top choice for Muslim parents in the UK, USA, Australia and the Gulf.</p></div>
+    <div class="card reveal" data-delay="2"><div class="card-ic">💬</div><h3>Request in One Tap</h3><p>Choose "Female tutor" in the free trial form. Not the right fit? Switching tutors is free, usually within 24 hours.</p><p style="margin:12px 0 0"><a href="female-quran-teacher-online-for-kids.html">Read our 2026 guide: how to choose a female Quran teacher online for kids <span aria-hidden="true">→</span></a></p></div>
+  </div>
+</div></div>
+
+<!-- ================= FAQ ================= -->
+<div class="section" id="faq"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Questions</div>
+    <h2 class="section-title">Frequently <span class="hl">Asked</span></h2>
+    <p class="section-sub">Real answers to the questions parents ask us most.</p>
+  </div>
+  <div class="faq-list reveal" data-faq>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">How much do online Quran classes cost per month?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Our plans range from $30 to $70 per month for live 1-on-1 classes, depending on how many days per week you choose. There is no registration fee, siblings get 10–20% off, and you can cancel anytime.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">What is the best age for my child to start?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Most children begin Noorani Qaida between ages 4 and 5. We keep sessions short (20–30 minutes) for young learners and make every class interactive, patient and encouraging.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Are online Quran classes effective for kids?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. Because every class is live and 1-on-1, your child gets the tutor's full attention — something group classes cannot offer. Our monthly written progress reports show exactly how your child is advancing.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Is the 3-day free trial really free?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes — three full live classes with a certified tutor, no card required and no obligation. If you do not love the experience, you simply do not continue.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Can I choose a female tutor for my daughter?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Absolutely. We have qualified male and female tutors. Tell us your preference when booking and we will match you accordingly — every tutor is certified and background-checked.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">How will I know my child is actually progressing?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">You receive a written monthly progress report covering lessons completed, memorization or recitation milestones and next goals — plus quick WhatsApp updates after classes.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">What happens if we miss a class?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Life happens. Just inform us at least 12 hours in advance and we will arrange a make-up class at a time that suits your family — no class is ever lost.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Where can I hire a female Quran teacher online for my daughter?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">You can hire one right here. Our certified female Quran teachers (Hafizas and Qariahs) teach girls 1-on-1 — Hifz, Tajweed, Nazra and Qaida. Just select "Female tutor" when booking your free trial, at no extra cost.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Do you offer online Quran classes in the USA?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. We teach many families across the USA with timings set to all US timezones (EST, CST, MST, PST). Our 1-on-1 format is ideal for American Muslim families looking for consistent, qualified Quran tutors.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Do you offer online Quran classes in Australia?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. Australian families in Sydney, Melbourne, Brisbane and Perth learn with us. Timings are set to AEST/AWST, including after-school and weekend slots that suit Aussie family routines.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Do you offer online Quran classes in Dubai or the UAE?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. Expat Muslim families in Dubai, Abu Dhabi and Sharjah are among our most active students. Timings follow Gulf Standard Time, and our female Quran teachers are especially popular with UAE families.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Which course should my child start with?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Take our 60-second course-finder quiz above — it recommends the right academy based on age, goal and current level. Complete beginners usually start with Noorani Qaida in our TajweedPro academy.</div></div></div>
+  </div>
+</div></div>
+
+<!-- ================= BLOG ================= -->
+<div class="section section--alt" id="blog"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Guides for Parents</div>
+    <h2 class="section-title">From the <span class="hl">QuranPro Blog</span></h2>
+    <p class="section-sub">Practical guides to help you choose the right Quran education for your family.</p>
+  </div>
+  <div class="grid grid--3">
+    <article class="card reveal">
+      <div class="card-ic">🧕</div>
+      <h3>Female Quran Teacher Online for Kids: Parents' 2026 Guide</h3>
+      <p>Searching for a <a href="female-quran-teacher-online-for-kids.html">female Quran teacher online for kids</a>? Learn what to check before you enroll, how 1-on-1 classes work, fees and FAQs.</p>
+      <a class="course-link card-link" href="female-quran-teacher-online-for-kids.html">Read the guide <span aria-hidden="true">→</span></a>
+    </article>
+    <article class="card reveal" data-delay="1">
+      <div class="card-ic">✍️</div>
+      <h3>More Guides Coming Soon</h3>
+      <p>We are writing practical guides on Hifz for kids, Tajweed basics, choosing class timings abroad, and more.</p>
+      <a class="course-link card-link" href="blog.html">Visit the blog <span aria-hidden="true">→</span></a>
+    </article>
+    <article class="card reveal" data-delay="2">
+      <div class="card-ic">❓</div>
+      <h3>Questions? Start Here</h3>
+      <p>Twelve honest answers about fees, the free trial, female teachers, timings and how online classes work.</p>
+      <a class="course-link card-link" href="faqs.html">Read the FAQs <span aria-hidden="true">→</span></a>
+    </article>
+  </div>
+</div></div>
+
+<!-- ================= CTA BAND ================= -->
+<div class="section" style="padding-top:0"><div class="container">
+  <div class="cta-band reveal">
+    <h2>Start Your 3-Day Free Trial Today</h2>
+    <p>No card required. Meet your tutor, experience a real class, then decide. Seats for this week's batch are limited.</p>
+    <div class="hero-ctas">
+      <a href="#trial" class="btn btn--gold btn--lg">🎁 Claim Free Trial</a>
+      <a href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20to%20book%20a%20free%20trial%20class." target="_blank" rel="noopener" class="btn btn--ghost btn--lg">💬 Chat on WhatsApp</a>
+    </div>
+  </div>
+</div></div>
+
+<!-- ================= FREE TRIAL FORM ================= -->
+<div class="section section--alt" id="trial"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Get Started</div>
+    <h2 class="section-title">Book Your <span class="hl">Free Trial</span></h2>
+    <p class="section-sub">Fill this in — it opens WhatsApp with your details pre-filled. We reply within minutes.</p>
+  </div>
+  <form class="lead-form reveal" data-lead-form novalidate>
+    <h3 class="form-title">🎁 Free Trial Request</h3>
+    <p class="form-sub">3 days · live 1-on-1 · zero commitment</p>
+    <div class="form-group">
+      <label for="lf-name">Your name</label>
+      <input class="form-control" id="lf-name" name="name" type="text" placeholder="e.g. Ahmed Khan" required autocomplete="name" />
+    </div>
+    <div class="form-group">
+      <label for="lf-phone">WhatsApp number</label>
+      <input class="form-control" id="lf-phone" name="phone" type="tel" placeholder="e.g. +1 555 123 4567" required autocomplete="tel" />
+    </div>
+    <div class="form-group">
+      <label for="lf-course">Select course</label>
+      <select class="form-control" id="lf-course" name="course" required>
+        <option value="" disabled selected>Choose a course…</option>
+        <option>Hifz (Quran Memorization)</option>
+        <option>Nazra / Quran Recitation with Tajweed</option>
+        <option>Arabic Language</option>
+        <option>Darse Nizami / Islamic Scholarship</option>
+        <option>Not sure — need guidance</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="lf-tutor">Tutor preference</label>
+      <select class="form-control" id="lf-tutor" name="tutor">
+        <option value="" selected>No preference</option>
+        <option>Male tutor</option>
+        <option>Female tutor</option>
+      </select>
+    </div>
+    <button type="submit" class="btn btn--whatsapp btn--lg btn--block"><span class="btn-icon">💬</span> Send via WhatsApp</button>
+    <p class="form-note">By submitting you agree to be contacted on WhatsApp at <b>+92 306 5015322</b>.</p>
+  </form>
+</div></div>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top"><span class="brand-mark">☪</span><span>QuranPro<small>ONLINE QURAN ACADEMY</small></span></a>
+        <p>Live 1-on-1 Quran &amp; Islamic courses for kids and adults — certified male &amp; female tutors, flexible worldwide timings.</p>
+        <a class="footer-wa" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!" target="_blank" rel="noopener">💬 +92 306 5015322</a>
+      </div>
+      <div><h4 class="footer-h">Our Academies</h4><ul class="footer-links"><li><a href="https://hifz-academy-9cq.pages.dev/">HifzPro</a></li><li><a href="https://quran-recitation-5z5.pages.dev/">TajweedPro</a></li><li><a href="https://arabic-language.pages.dev/">ArabiPro</a></li><li><a href="https://darse-nizami.pages.dev/">AlimPro</a></li></ul></div>
+      <div><h4 class="footer-h">Quick Links</h4><ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="blog.html">Blog</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="contact.html">Contact</a></li><li><a href="#reviews">Parent Reviews</a></li><li><a href="#trial">Free Trial</a></li><li><a href="terms.html">Terms &amp; Conditions</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
+      <div><h4 class="footer-h">Contact</h4><ul class="footer-links"><li><a href="https://wa.me/923065015322" target="_blank" rel="noopener">WhatsApp: +92 306 5015322</a></li><li><a href="#trial">Timings: 24/7 Worldwide</a></li><li><a href="#how">How It Works</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 QuranPro. All rights reserved.</span>
+      <span>Made with 🤍 for the Ummah</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating UI -->
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+<div class="mobile-cta" id="mobileCta">
+  <a class="btn btn--gold" href="#trial">🎁 Free Trial</a>
+  <a class="btn btn--whatsapp" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20course%20details." target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+
+<script src="../shared/features.js"></script>
+<script>
+  QuranFeatures.init({ mobileCta: true, toTop: true });
+</script>
+<script>
+/* ---- Course-finder quiz (hub differentiator) ---- */
+(function () {
+  var root = document.getElementById("quizApp");
+  if (!root) return;
+  var body = document.getElementById("quizBody"),
+      bar = document.getElementById("quizBar"),
+      stepEl = document.getElementById("quizStep"),
+      backBtn = document.getElementById("quizBack"),
+      restartBtn = document.getElementById("quizRestart");
+
+  var QUESTIONS = [
+    { id: "who", q: "Who is the class for?", opts: [
+      { v: "child",  ic: "🧒", t: "My child",    d: "Ages 4–12" },
+      { v: "teen",   ic: "🧑", t: "My teenager", d: "Ages 13–17" },
+      { v: "adult",  ic: "👤", t: "Myself",      d: "Adult learner" },
+      { v: "revert", ic: "🌙", t: "New Muslim",  d: "Recently embraced Islam" }
+    ]},
+    { id: "goal", q: "What is the main goal?", opts: [
+      { v: "read",    ic: "📖", t: "Learn to read the Quran",   d: "From Noorani Qaida upward" },
+      { v: "hifz",    ic: "🧠", t: "Memorize the Quran",        d: "Become a Hafiz / Hafiza" },
+      { v: "recite",  ic: "🎙️", t: "Perfect recitation & Tajweed", d: "Fix mistakes, beautify tilawat" },
+      { v: "arabic",  ic: "🔤", t: "Learn Arabic language",     d: "Read, write & speak Arabic" },
+      { v: "scholar", ic: "🎓", t: "Islamic scholarship",       d: "Alim / Alimah level study" }
+    ]},
+    { id: "level", q: "What is the current level?", opts: [
+      { v: "beginner", ic: "🌱", t: "Complete beginner", d: "Cannot read Arabic script yet" },
+      { v: "little",   ic: "📗", t: "Can read a little", d: "Slow, or makes mistakes" },
+      { v: "fluent",   ic: "📘", t: "Reads fluently",    d: "Comfortable with the script" }
+    ]},
+    { id: "tutor", q: "Any tutor preference?", opts: [
+      { v: "male",   ic: "👨", t: "Male tutor",    d: "" },
+      { v: "female", ic: "🧕", t: "Female tutor",  d: "" },
+      { v: "any",    ic: "🤝", t: "No preference", d: "" }
+    ]}
+  ];
+
+  var COURSES = {
+    hifz:   { name: "HifzPro",                 icon: "🧠", link: "https://hifz-academy-9cq.pages.dev/",    blurb: "Quran memorization with a proven Sabaq, Sabqi & Manzil revision system." },
+    recite: { name: "TajweedPro",              icon: "🎙️", link: "https://quran-recitation-5z5.pages.dev/", blurb: "Flawless recitation — from Noorani Qaida to advanced Tajweed." },
+    arabic: { name: "ArabiPro",                 icon: "🔤", link: "https://arabic-language.pages.dev/",     blurb: "Read, write and speak Arabic with a Quranic vocabulary focus." },
+    nizami: { name: "AlimPro",                  icon: "🎓", link: "https://darse-nizami.pages.dev/",       blurb: "Classical Islamic scholarship — Sarf, Nahw, Fiqh & Hadith, 1-on-1." }
+  };
+
+  var answers = {}, step = 0, done = false;
+
+  function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
+
+  function render() {
+    var total = QUESTIONS.length, Q = QUESTIONS[step];
+    bar.style.width = Math.round((step / total) * 100) + "%";
+    stepEl.textContent = "Step " + (step + 1) + " of " + total;
+    backBtn.style.display = "";
+    var html = '<h3 class="quiz-q">' + esc(Q.q) + '</h3><div class="quiz-opts" role="listbox" aria-label="' + esc(Q.q) + '">';
+    Q.opts.forEach(function (o) {
+      html += '<button type="button" class="quiz-opt" role="option" data-v="' + o.v + '">' +
+        '<span class="qo-ic" aria-hidden="true">' + o.ic + "</span>" +
+        "<span>" + esc(o.t) + (o.d ? "<small>" + esc(o.d) + "</small>" : "") + "</span></button>";
+    });
+    body.innerHTML = html + "</div>";
+    Array.prototype.forEach.call(body.querySelectorAll(".quiz-opt"), function (btn) {
+      btn.addEventListener("click", function () {
+        answers[Q.id] = btn.getAttribute("data-v");
+        step++;
+        if (step >= total) done = true;
+        done ? renderResult() : render();
+      });
+    });
+    backBtn.style.visibility = step === 0 ? "hidden" : "visible";
+  }
+
+  function recommend() {
+    var g = answers.goal, l = answers.level, w = answers.who, key, why;
+    if (g === "hifz") {
+      key = "hifz";
+      why = "You want to memorize the Quran — HifzPro's Sabaq / Sabqi / Manzil system is built exactly for that journey.";
+    } else if (g === "arabic") {
+      key = "arabic";
+      why = "To learn the language of the Quran, ArabiPro takes you from the alphabet to real reading and conversation.";
+    } else if (g === "scholar") {
+      key = "nizami";
+      why = "For serious scholarship, AlimPro offers 1-on-1 classical study with a published book-by-book syllabus.";
+    } else if (g === "recite") {
+      key = "recite";
+      why = "Perfect — TajweedPro specializes in fixing mistakes and mastering every rule of Tajweed.";
+    } else {
+      if (w === "revert") {
+        key = "recite";
+        why = "Welcome! TajweedPro has a gentle beginner track designed especially for new Muslims.";
+      } else if (l === "fluent") {
+        key = "hifz";
+        why = "Since you already read fluently, memorization is the natural next step — HifzPro will structure it for you.";
+      } else {
+        key = "recite";
+        why = "Starting from the beginning? TajweedPro starts with Noorani Qaida and builds you up step by step.";
+      }
+    }
+    return { key: key, why: why };
+  }
+
+  function renderResult() {
+    var r = recommend(), c = COURSES[r.key];
+    bar.style.width = "100%";
+    stepEl.textContent = "Your result";
+    var tutorTxt = answers.tutor === "male" ? "a male tutor" : answers.tutor === "female" ? "a female tutor" : "a tutor";
+    var wa = "https://wa.me/923065015322?text=" + encodeURIComponent(
+      "Assalam-o-Alaikum! I took the course-finder quiz and was recommended: " + c.name + ". I would like a FREE trial class with " + tutorTxt + "."
+    );
+    body.innerHTML =
+      '<div class="quiz-result">' +
+      '<div class="card-ic" style="margin:0 auto 18px">' + c.icon + "</div>" +
+      '<span class="pill pill--gold">✨ Recommended for you</span>' +
+      '<h3 style="font-family:var(--font-head);font-size:24px;margin:14px 0 10px">' + esc(c.name) + "</h3>" +
+      '<p style="color:var(--muted);max-width:460px;margin:0 auto 8px">' + esc(r.why) + "</p>" +
+      '<p style="color:var(--muted);font-size:14px;max-width:460px;margin:0 auto 24px">' + esc(c.blurb) + "</p>" +
+      '<div class="quiz-cta">' +
+      '<a class="btn btn--primary" href="' + c.link + '">Explore ' + esc(c.name) + " →</a>" +
+      '<a class="btn btn--whatsapp" href="' + wa + '" target="_blank" rel="noopener">💬 Book Free Trial</a>' +
+      "</div></div>";
+    backBtn.style.display = "none";
+  }
+
+  backBtn.addEventListener("click", function () {
+    if (step > 0) { step--; done = false; render(); }
+  });
+  restartBtn.addEventListener("click", function () {
+    answers = {}; step = 0; done = false; render();
+  });
+  render();
+})();
+</script>
+
+<!-- ================= LEGAL MODALS ================= -->
+<div class="legal-modal" id="legalPrivacy" role="dialog" aria-modal="true" aria-label="Privacy Policy">
+  <div class="legal-overlay" data-legal-close></div>
+  <div class="legal-box">
+    <button class="legal-close" data-legal-close aria-label="Close">✕</button>
+    <h3>Privacy Policy</h3>
+    <p><b>What we collect:</b> only what you share to book classes — your name, WhatsApp number, and course preference.</p>
+    <p><b>What we never do:</b> no card details for the free trial, no selling or sharing your data with third parties, no spam.</p>
+    <p><b>Your control:</b> message us on WhatsApp anytime to update or delete your details.</p>
+    <p class="legal-date">Last updated: October 2026</p>
+  </div>
+</div>
+<div class="legal-modal" id="legalTerms" role="dialog" aria-modal="true" aria-label="Terms of Service">
+  <div class="legal-overlay" data-legal-close></div>
+  <div class="legal-box">
+    <button class="legal-close" data-legal-close aria-label="Close">✕</button>
+    <h3>Terms of Service</h3>
+    <p><b>Free trial:</b> 3 full live classes, no card required, no obligation.</p>
+    <p><b>Billing:</b> monthly plans ($30–$70), cancel anytime — no contracts, no refunds for partial months.</p>
+    <p><b>Classes:</b> 30-minute live classes. Give 12-hour notice to reschedule; otherwise the class counts as taken.</p>
+    <p><b>Conduct:</b> respectful behavior in class; we may end enrollment for misuse.</p>
+    <p class="legal-date">Last updated: October 2026</p>
+  </div>
+</div>
+<script>
+(function () {
+  function openM(id) { var m = document.getElementById(id); if (m) { m.classList.add("open"); document.body.style.overflow = "hidden"; } }
+  function closeM() { document.querySelectorAll(".legal-modal.open").forEach(function (m) { m.classList.remove("open"); }); document.body.style.overflow = ""; }
+  document.querySelectorAll("[data-legal-open]").forEach(function (a) { a.addEventListener("click", function (e) { e.preventDefault(); openM(a.getAttribute("data-legal-open")); }); });
+  document.querySelectorAll("[data-legal-close]").forEach(function (a) { a.addEventListener("click", closeM); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeM(); });
+})();
+</script>
+<!--- ============================================================================
+  WHATSAPP CHAT WIDGET — self-contained, zero dependencies.
+  Drop this snippet just before </body> on any page. Works standalone
+  (all CSS/JS inline). Touch targets >= 44px. Mobile-first.
+  Number: +92 306 5015322 → wa.me/923065015322
+============================================================================= -->
+<style>
+  .qw-root, .qw-root * { box-sizing: border-box; font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .qw-fab {
+    position: fixed; right: 20px; bottom: 20px; z-index: 9990;
+    width: 64px; height: 64px; border-radius: 50%; border: 0; cursor: pointer;
+    background: #25d366; color: #fff; font-size: 32px;
+    display: grid; place-items: center;
+    box-shadow: 0 10px 30px rgba(37, 211, 102, 0.5);
+    transition: transform 0.3s cubic-bezier(0.22,1,0.36,1);
+  }
+  .qw-fab:hover { transform: scale(1.1) rotate(6deg); }
+  .qw-fab:active { transform: scale(0.95); }
+  .qw-fab::before {
+    content: ""; position: absolute; inset: 0; border-radius: 50%;
+    border: 3px solid #25d366; animation: qw-pulse 2s ease-out infinite; pointer-events: none;
+  }
+  @keyframes qw-pulse { 0% { transform: scale(1); opacity: 0.8; } 100% { transform: scale(1.6); opacity: 0; } }
+  .qw-badge {
+    position: absolute; top: -2px; right: -2px; min-width: 24px; height: 24px;
+    border-radius: 999px; background: #e11d48; color: #fff;
+    font-size: 12px; font-weight: 700; display: grid; place-items: center;
+    padding: 0 6px; border: 2px solid #fff;
+  }
+  .qw-panel {
+    position: fixed; right: 20px; bottom: 96px; z-index: 9990;
+    width: min(360px, calc(100vw - 32px)); max-height: min(520px, calc(100dvh - 130px));
+    background: #fff; border-radius: 20px; overflow: hidden;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.28);
+    display: flex; flex-direction: column;
+    transform: translateY(24px) scale(0.96); opacity: 0; pointer-events: none;
+    transform-origin: bottom right;
+    transition: transform 0.35s cubic-bezier(0.22,1,0.36,1), opacity 0.3s;
+  }
+  .qw-panel.open { transform: none; opacity: 1; pointer-events: auto; }
+  .qw-head { background: #075e54; color: #fff; padding: 18px; display: flex; align-items: center; gap: 12px; }
+  .qw-av {
+    width: 48px; height: 48px; border-radius: 50%; flex: 0 0 auto;
+    background: linear-gradient(135deg, #128c7e, #075e54);
+    display: grid; place-items: center; font-size: 24px; position: relative;
+  }
+  .qw-av::after {
+    content: ""; position: absolute; bottom: 1px; right: 1px; width: 13px; height: 13px;
+    border-radius: 50%; background: #25d366; border: 2px solid #075e54;
+  }
+  .qw-head b { display: block; font-size: 16px; }
+  .qw-head small { color: #bfe9d2; font-size: 12.5px; }
+  .qw-close {
+    margin-left: auto; width: 44px; height: 44px; border-radius: 12px; border: 0; cursor: pointer;
+    background: rgba(255,255,255,0.14); color: #fff; font-size: 20px; display: grid; place-items: center;
+  }
+  .qw-body { background: #ece5dd; padding: 16px; overflow-y: auto; flex: 1; display: flex; flex-direction: column; gap: 10px; }
+  .qw-msg {
+    max-width: 85%; background: #fff; border-radius: 4px 14px 14px 14px;
+    padding: 12px 14px; font-size: 14.5px; line-height: 1.55; color: #1a1a1a;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.12); animation: qw-in 0.4s cubic-bezier(0.22,1,0.36,1);
+  }
+  @keyframes qw-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .qw-msg .qw-time { display: block; text-align: right; font-size: 11px; color: #8a8a8a; margin-top: 4px; }
+  .qw-quick { display: flex; flex-wrap: wrap; gap: 8px; }
+  .qw-quick button {
+    min-height: 44px; padding: 10px 18px; border-radius: 999px; cursor: pointer;
+    border: 1.5px solid #25d366; background: #fff; color: #128c7e;
+    font-size: 14px; font-weight: 600; transition: all 0.25s;
+  }
+  .qw-quick button:hover { background: #25d366; color: #fff; transform: translateY(-2px); }
+  .qw-foot { display: flex; gap: 8px; padding: 12px; background: #f0f0f0; align-items: center; }
+  .qw-input {
+    flex: 1; min-height: 48px; border: 0; border-radius: 999px; padding: 12px 18px;
+    font-size: 15px; background: #fff; color: #1a1a1a; outline: none;
+    box-shadow: inset 0 0 0 1px #ddd;
+  }
+  .qw-input:focus { box-shadow: inset 0 0 0 2px #25d366; }
+  .qw-send {
+    width: 52px; height: 52px; border-radius: 50%; border: 0; cursor: pointer; flex: 0 0 auto;
+    background: #25d366; color: #fff; font-size: 22px; display: grid; place-items: center;
+    box-shadow: 0 4px 14px rgba(37,211,102,0.45); transition: transform 0.25s;
+  }
+  .qw-send:hover { transform: scale(1.1); }
+  .qw-send:active { transform: scale(0.94); }
+  @media (prefers-reduced-motion: reduce) { .qw-fab::before, .qw-msg { animation: none; } }
+</style>
+
+<div class="qw-root" id="qwRoot">
+  <div class="qw-panel" id="qwPanel" role="dialog" aria-label="Chat with us on WhatsApp" aria-hidden="true">
+    <div class="qw-head">
+      <div class="qw-av">☪</div>
+      <div><b>QuranPro</b><small>● Online now — replies within minutes</small></div>
+      <button class="qw-close" id="qwClose" aria-label="Close chat">✕</button>
+    </div>
+    <div class="qw-body" id="qwBody">
+      <div class="qw-msg">Assalam-o-Alaikum! 🌙 Welcome to QuranPro.<span class="qw-time" id="qwTime1"></span></div>
+      <div class="qw-msg">How can we help you today? Tap a question below or type your own message.<span class="qw-time" id="qwTime2"></span></div>
+      <div class="qw-quick">
+        <button type="button" data-qw="Assalam-o-Alaikum! I want to know the course fees.">💰 Course fees?</button>
+        <button type="button" data-qw="Assalam-o-Alaikum! I want to book a FREE trial class.">🎁 Free trial?</button>
+        <button type="button" data-qw="Assalam-o-Alaikum! What are the class timings?">🕐 Timings?</button>
+      </div>
+    </div>
+    <div class="qw-foot">
+      <input class="qw-input" id="qwInput" type="text" placeholder="Type your message…" aria-label="Type your message" maxlength="500" />
+      <button class="qw-send" id="qwSend" aria-label="Send via WhatsApp">➤</button>
+    </div>
+  </div>
+  <button class="qw-fab" id="qwFab" aria-label="Chat with us on WhatsApp" aria-expanded="false">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 1 1 8.38 4.63M12.05 0A11.8 11.8 0 0 0 .25 11.8c0 2.08.55 4.11 1.59 5.9L.06 24l6.44-1.69a11.77 11.77 0 0 0 5.55 1.41h.01A11.8 11.8 0 0 0 12.05 0"/></svg>
+    <span class="qw-badge" id="qwBadge">1</span>
+  </button>
+</div>
+
+<script>
+(function () {
+  var WA = "923065015322";
+  var fab = document.getElementById("qwFab"),
+      panel = document.getElementById("qwPanel"),
+      closeBtn = document.getElementById("qwClose"),
+      badge = document.getElementById("qwBadge"),
+      input = document.getElementById("qwInput"),
+      send = document.getElementById("qwSend");
+
+  function stamp(id) {
+    var el = document.getElementById(id), d = new Date(), h = d.getHours(), m = d.getMinutes(),
+        ap = h >= 12 ? "PM" : "AM"; h = h % 12 || 12;
+    if (el) el.textContent = h + ":" + (m < 10 ? "0" + m : m) + " " + ap;
+  }
+  stamp("qwTime1"); stamp("qwTime2");
+
+  function openPanel() {
+    panel.classList.add("open"); panel.setAttribute("aria-hidden", "false");
+    fab.setAttribute("aria-expanded", "true"); badge.style.display = "none";
+    setTimeout(function () { input.focus(); }, 350);
+  }
+  function closePanel() {
+    panel.classList.remove("open"); panel.setAttribute("aria-hidden", "true");
+    fab.setAttribute("aria-expanded", "false");
+  }
+  fab.addEventListener("click", function () {
+    panel.classList.contains("open") ? closePanel() : openPanel();
+  });
+  closeBtn.addEventListener("click", closePanel);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closePanel(); });
+
+  function sendToWA(text) {
+    text = (text || "").trim();
+    if (!text) { input.focus(); return; }
+    window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(text), "_blank", "noopener");
+  }
+  send.addEventListener("click", function () { sendToWA(input.value); input.value = ""; });
+  input.addEventListener("keydown", function (e) { if (e.key === "Enter") { sendToWA(input.value); input.value = ""; } });
+  document.querySelectorAll("[data-qw]").forEach(function (b) {
+    b.addEventListener("click", function () { sendToWA(b.getAttribute("data-qw")); });
+  });
+})();
+</script>
+<!--- /WHATSAPP CHAT WIDGET ================================================== -->
+
+<!-- ================= CHATBOT (static, no backend) ================= -->
+<button class="cb-fab" id="cbFab" aria-label="Chat with the QuranPro assistant" aria-expanded="false">💬<span class="cb-badge" id="cbBadge">1</span></button>
+<div class="cb-panel" id="cbPanel" role="dialog" aria-label="QuranPro assistant chat" aria-hidden="true">
+  <div class="cb-head">
+    <div class="cb-av">☪</div>
+    <div><b>QuranPro Assistant</b><small>● Online — instant answers</small></div>
+    <button class="cb-close" id="cbClose" aria-label="Close chat">✕</button>
+  </div>
+  <div class="cb-body" id="cbBody"></div>
+  <div class="cb-quick" id="cbQuick">
+    <button type="button" data-cb="What courses do you offer?">Courses</button>
+    <button type="button" data-cb="What are the fees?">Fees</button>
+    <button type="button" data-cb="I want a free trial">Free Trial</button>
+    <button type="button" data-cb="I want a female teacher">Female Teacher</button>
+    <button type="button" data-cb="How can I contact you?">Contact</button>
+  </div>
+  <div class="cb-foot">
+    <input class="cb-input" id="cbInput" type="text" placeholder="Ask about courses, fees, trial…" aria-label="Ask a question" maxlength="300" />
+    <button class="cb-send" id="cbSend" aria-label="Send">➤</button>
+  </div>
+</div>
+<script src="chatbot.js"></script>
+
+</body>
+</html>

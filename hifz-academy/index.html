@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="hifz">
+<head>
+<meta charset="UTF-8" />
+<meta name="google-site-verification" content="wxbirDIpa-5ET0mhhbWHSY5KLDdmvY13Ke0W0QDUeKc" />
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4K7GKMZLHG"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-4K7GKMZLHG');
+</script>
+<link rel="canonical" href="https://hifz-academy-9cq.pages.dev/" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Online Hifz Classes for Kids & Adults | HifzPro Tutors</title>
+<meta name="description" content="Online Hifz classes for kids — 1-on-1 Quran memorization with certified tutors. Sabaq·Sabqi·Manzil system, female Hifz teachers. 3-day free trial, $40–$70/mo." />
+<meta name="robots" content="index, follow" />
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://hifz-academy-9cq.pages.dev/" />
+<meta property="og:image" content="https://hifz-academy-9cq.pages.dev/images/hero-hifz.jpg" />
+<meta property="og:image:alt" content="Online Hifz Classes for Kids & Adults | HifzPro" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:title" content="Online Hifz Classes for Kids & Adults | HifzPro Tutors" />
+<meta property="og:description" content="Online Hifz classes for kids — live 1-on-1 Quran memorization. Sabaq·Sabqi·Manzil system, female Hifz teachers, weekly parent reports. Free trial." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Online Hifz Classes for Kids & Adults | HifzPro Tutors" />
+<meta name="twitter:description" content="Live 1-on-1 Hifz classes with certified tutors. Sabaq · Sabqi · Manzil system, weekly parent reports, 3-day free trial." />
+<meta name="twitter:image" content="https://hifz-academy-9cq.pages.dev/images/hero-hifz.jpg" />
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&family=Marcellus&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../shared/design-system.css" />
+<style>
+  /* ---- Hifz Academy page-specific styles (theme vars come from design-system.css) ---- */
+  .step-num{display:inline-grid;place-items:center;width:56px;height:56px;border-radius:50%;
+    background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;
+    font:700 24px/1 var(--font-head);margin-bottom:14px;box-shadow:var(--shadow-gold);}
+  .method-card .card-ic{font-size:44px;}
+  .honest-note{background:var(--primary-soft);border:1.5px dashed var(--primary);
+    border-radius:var(--r-md);padding:18px 20px;font-size:15px;line-height:1.7;color:var(--ink-soft);}
+  .honest-note b{color:var(--primary-dark);}
+  /* Quiz */
+  .quiz{background:#fff;border-radius:var(--r-lg);box-shadow:var(--shadow-lg);
+    max-width:640px;margin:0 auto;padding:32px 28px;border-top:5px solid var(--gold);}
+  .quiz-q{font:700 20px/1.5 var(--font-head);margin:0 0 20px;color:var(--ink);}
+  .quiz-opts{display:grid;gap:12px;}
+  .quiz-opt{min-height:56px;border:2px solid var(--line);border-radius:var(--r-md);
+    background:var(--bg);font:600 15.5px/1.4 var(--font-body);color:var(--ink);
+    padding:14px 18px;cursor:pointer;text-align:left;transition:all .25s var(--ease);}
+  .quiz-opt:hover{border-color:var(--primary);background:var(--primary-soft);transform:translateY(-2px);}
+  .quiz-step{display:none;}
+  .quiz-step.active{display:block;animation:qzin .4s var(--ease);}
+  @keyframes qzin{from{opacity:0;transform:translateY(12px);}to{opacity:1;transform:none;}}
+  .quiz-progress{display:flex;gap:8px;margin-bottom:22px;}
+  .quiz-progress span{flex:1;height:6px;border-radius:99px;background:var(--line);}
+  .quiz-progress span.done{background:var(--primary);}
+  .quiz-result{text-align:center;}
+  .quiz-result .quiz-plan{font:800 28px/1.3 var(--font-head);color:var(--primary-dark);margin:10px 0 6px;}
+  .quiz-result p{color:var(--ink-soft);line-height:1.7;font-size:15.5px;}
+  /* Free resource band */
+  .res-band{display:grid;gap:20px;background:linear-gradient(135deg,var(--primary-deep),var(--primary-dark));
+    border-radius:var(--r-lg);padding:36px 30px;color:#fff;position:relative;overflow:hidden;}
+  .res-band::after{content:"";position:absolute;top:-70px;right:-70px;width:230px;height:230px;border-radius:50%;
+    background:radial-gradient(circle,rgba(201,162,39,.35),transparent 70%);}
+  .res-band h3{color:#fff;font-size:22px;margin:0 0 10px;}
+  .res-band p{color:rgba(255,255,255,.85);line-height:1.7;margin:0 0 18px;font-size:15.5px;}
+  @media(min-width:720px){.res-band{grid-template-columns:1fr auto;align-items:center;}}
+  /* Timeline */
+  .timeline{position:relative;max-width:680px;margin:0 auto;padding-left:34px;}
+  .timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:3px;
+    background:linear-gradient(var(--gold),var(--primary));border-radius:3px;}
+  .tl-item{position:relative;padding:0 0 30px;}
+  .tl-item:last-child{padding-bottom:0;}
+  .tl-item::before{content:"";position:absolute;left:-30px;top:4px;width:16px;height:16px;border-radius:50%;
+    background:var(--gold);border:4px solid #fff;box-shadow:0 0 0 3px var(--gold);}
+  .tl-item h3{font-size:18px;margin:0 0 6px;color:var(--ink);}
+  .tl-item p{margin:0;color:var(--ink-soft);font-size:15px;line-height:1.7;}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "HifzPro — 1-on-1 Quran Memorization Program",
+  "description": "Live 1-on-1 online Hifz (Quran memorization) classes for kids and adults with certified male and female tutors, using the proven Sabaq, Sabqi and Manzil revision system, with weekly parent progress reports.",
+  "provider": {
+    "@type": "Organization",
+    "name": "HifzPro",
+    "description": "HifzPro is an online Hifz academy offering live 1-on-1 Quran memorization classes for kids and adults. Certified male and female tutors teach with a structured Sabaq, Sabqi and Manzil revision system, and parents receive weekly progress reports. Classes run worldwide across all timezones with a 3-day free trial and no card required.",
+    "sameAs": [],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+92-306-5015322",
+      "contactType": "customer service",
+      "availableLanguage": ["English", "Urdu", "Arabic"],
+      "url": "https://wa.me/923065015322"
+    }
+  },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "online",
+    "courseWorkload": "PT30M"
+  },
+  "offers": {
+    "@type": "AggregateOffer",
+    "priceCurrency": "USD",
+    "lowPrice": "40",
+    "highPrice": "70",
+    "offerCount": "3"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"What is the best age to start Hifz?","acceptedAnswer":{"@type":"Answer","text":"Children can begin memorizing short surahs from around age 5 to 7. The commonly recommended sweet spot for starting a full Hifz program is age 8 to 9, when reading fluency is strong and daily routine is manageable. Adults can start at any age."}},
+    {"@type":"Question","name":"How long does it take to memorize the whole Quran?","acceptedAnswer":{"@type":"Answer","text":"For most students memorizing steadily, full Hifz takes 2 to 5 years. The pace depends on the student's age, daily practice time, class frequency and consistency. Shorter goals like Juz Amma often take 3 to 6 months for kids."}},
+    {"@type":"Question","name":"How much do online Hifz classes cost per month?","acceptedAnswer":{"@type":"Answer","text":"Our 1-on-1 Hifz plans range from $40 to $70 per month: $40 for 2 classes per week, $55 for 3 classes per week, and $70 for 5 classes per week. All plans include weekly parent progress reports and the revision tracker."}},
+    {"@type":"Question","name":"Can adults memorize the Quran online?","acceptedAnswer":{"@type":"Answer","text":"Yes. Many adults memorize successfully online. Adults often progress well with shorter, focused sessions, for example after Fajr, and a realistic daily Sabaq target set with their tutor."}},
+    {"@type":"Question","name":"Are female Hifz teachers available?","acceptedAnswer":{"@type":"Answer","text":"Yes. Certified female tutors are available for daughters, sisters and ladies on request. Tell us your preference when booking the free trial and we will match you accordingly."}},
+    {"@type":"Question","name":"Does my child need to learn Tajweed before starting Hifz?","acceptedAnswer":{"@type":"Answer","text":"Your child should read the Quran fluently first. Tajweed is then corrected continuously during Hifz — every Sabaq is recited to the tutor, who fixes pronunciation on the spot. If your child cannot read yet, we start with our Qaida and Nazra course first."}},
+    {"@type":"Question","name":"Is online Hifz as effective as learning at a madrasa?","acceptedAnswer":{"@type":"Answer","text":"1-on-1 online Hifz is often more effective than group madrasa classes because the tutor listens to every single ayah, corrects mistakes instantly, and personalizes the revision plan to your child's retention — something a teacher with 30 students cannot do."}},
+    {"@type":"Question","name":"How does the Sabaq, Sabqi and Manzil revision system work?","acceptedAnswer":{"@type":"Answer","text":"Sabaq is the new portion memorized each class. Sabqi is revision of the last 7 days of Sabaq, which locks in short-term memory. Manzil is cycling through all previously memorized Juz so nothing is ever forgotten. This three-layer system is how Huffaz have retained the Quran for centuries."}},
+    {"@type":"Question","name":"How many Hifz classes per week are recommended?","acceptedAnswer":{"@type":"Answer","text":"A minimum of 3 classes per week is recommended for steady progress; 4 to 5 per week is ideal for students aiming to complete faster. We offer 2, 3 and 5-day weekly plans so families can match their schedule."}},
+    {"@type":"Question","name":"How do parents track their child's Hifz progress?","acceptedAnswer":{"@type":"Answer","text":"Parents receive a weekly WhatsApp progress report showing Sabaq completed, Sabqi revision scores and Manzil Juz covered, plus a monthly summary call. You also get our free Sabaq, Sabqi and Manzil revision tracker to follow along at home."}},
+    {"@type":"Question","name":"Can we switch tutors if we are not satisfied?","acceptedAnswer":{"@type":"Answer","text":"Yes. Tutor switching is free at any time. If the teaching style does not fit your child, message us on WhatsApp and we will rematch you, usually within 24 hours."}},
+    {"@type":"Question","name":"Do you offer online Hifz classes for sisters and ladies?","acceptedAnswer":{"@type":"Answer","text":"Yes. Many of our students are sisters and ladies learning with certified female Hifz teachers (Hafizas). Classes are 1-on-1 and private, scheduled at times that suit you — popular with students in the UK, USA and the Gulf."}},
+    {"@type":"Question","name":"Do you offer weekend Hifz classes online?","acceptedAnswer":{"@type":"Answer","text":"Yes. Weekend-only Hifz schedules are available on all plans — ideal for school-going children. Choose the Part-Time plan ($40/mo) for a relaxed 2-day weekend routine, or any plan with Saturday–Sunday slots."}},
+    {"@type":"Question","name":"I searched for Hifz classes near me — is learning Hifz online better?","acceptedAnswer":{"@type":"Answer","text":"For most families, yes. Local Hifz classes are usually group-based, while our online Hifz classes are 1-on-1 — your child's tutor listens to every ayah. You also save commute time and get weekly written progress reports."}},
+    {"@type":"Question","name":"Do you offer online Hifz classes in the UK?","acceptedAnswer":{"@type":"Answer","text":"Yes. We teach many students across the UK — London, Birmingham, Manchester and beyond. Timings are set to UK time (GMT/BST), including after-school and weekend slots. Female Hifz teachers are available on request."}},
+    {"@type":"Question","name":"Is the 3-day free trial really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. You get 3 full 1-on-1 classes with a certified Hifz tutor, no credit card required and no obligation. If you do not love it, you simply do not continue."}}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Online Hifz Classes for Kids & Adults | HifzPro",
+  "description": "Memorize the Quran online with HifzPro — certified male & female Hifz tutors, live 1-on-1 classes for kids & adults, proven Sabaq · Sabqi · Manzil revision system, weekly parent reports. 3-day free trial — plans $40–$70/mo.",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [".hero-title", ".hero-sub", ".faq-q"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "name": "About HifzPro",
+  "description": "HifzPro is an online Hifz academy offering live 1-on-1 Quran memorization classes for kids and adults. Certified male and female tutors teach with a structured Sabaq, Sabqi and Manzil revision system, and parents receive weekly progress reports. Classes run worldwide across all timezones with a 3-day free trial and no card required."
+}
+</script>
+
+<style>
+.legal-overlay{position:fixed;inset:0;z-index:9999;background:rgba(10,15,13,.72);display:flex;align-items:center;justify-content:center;padding:20px;}
+.legal-overlay[hidden]{display:none;}
+.legal-box{background:#fff;color:#1a1a1a;border-radius:18px;max-width:560px;width:100%;max-height:80vh;overflow-y:auto;padding:28px;position:relative;box-shadow:0 24px 70px rgba(0,0,0,.35);}
+.legal-box h3{margin:0 0 12px;font-size:20px;}
+.legal-box p{font-size:14.5px;line-height:1.7;margin:0 0 12px;color:#333;}
+.legal-close{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:12px;border:0;background:#f0f0f0;font-size:18px;cursor:pointer;}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"HifzPro — Online Hifz Classes","url":"https://hifz-academy-9cq.pages.dev/"}
+</script>
+</head>
+<body>
+
+<!-- ================= STICKY HEADER ================= -->
+<header class="site-header" id="siteHeader">
+  <div class="container nav">
+    <a class="brand" href="#top"><span class="brand-mark">☪</span><span>HifzPro<small>ONLINE HIFZ ACADEMY</small></span></a>
+    <ul class="nav-links">
+      <li><a href="#method">Method</a></li>
+      <li><a href="#quiz">Find My Plan</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="faqs.html">FAQs</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a class="btn btn--primary btn--sm nav-cta" href="#trial">🎁 Free Trial</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+  <nav class="nav-mobile" id="navMobile" aria-label="Mobile">
+    <a href="#method">Method</a><a href="#quiz">Find My Plan</a>
+    <a href="#pricing">Pricing</a><a href="about.html">About</a>
+    <a href="faqs.html">FAQs</a><a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="#trial" style="color:var(--primary);font-weight:700">🎁 Book Free Trial</a>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top" role="img" aria-label="Online Hifz classes for kids — child memorizing Quran online with a certified Hifz tutor">
+  <div class="container hero-inner">
+    <div class="hero-ar-frame reveal"><p class="hero-ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p></div>
+    <h1 class="hero-title reveal" data-delay="1">Online Hifz Classes for Kids &amp; Adults — <span class="gold">Memorize the Quran 1-on-1</span></h1>
+    <p class="hero-sub reveal" data-delay="2">Live online Hifz classes for kids and adults with certified male &amp; female Hifz tutors. Looking for an online Hifz teacher for your child? Our proven Sabaq · Sabqi · Manzil revision system, weekly parent reports, and 3-day free trial make memorization simple.</p>
+    <div class="hero-ctas reveal" data-delay="3">
+      <a href="#trial" class="btn btn--gold btn--lg">🎁 Book Free Trial</a>
+      <a href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20details%20about%20the%20Online%20Hifz%20program." target="_blank" rel="noopener" class="btn btn--whatsapp btn--lg"><span class="btn-icon">💬</span> WhatsApp Us</a>
+    </div>
+    <div class="hero-badges reveal" data-delay="4">
+      <span><span class="tick">✓</span> 3-Day Free Trial</span>
+      <span><span class="tick">✓</span> Male &amp; Female Tutors</span>
+      <span><span class="tick">✓</span> 1-on-1 Live Classes</span>
+      <span><span class="tick">✓</span> Weekly Parent Reports</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRUST ROW ================= -->
+<div class="section"><div class="container">
+  <div class="trust-row reveal">
+    <div class="trust-item"><span class="trust-ic">🧠</span><div><b>Proven Revision System</b><small>Sabaq · Sabqi · Manzil, so nothing is forgotten</small></div></div>
+    <div class="trust-item"><span class="trust-ic">👩‍🏫</span><div><b>Male / Female Tutors</b><small>Certified Huffaz, background-checked</small></div></div>
+    <div class="trust-item"><span class="trust-ic">📊</span><div><b>Parent Progress Reports</b><small>Weekly WhatsApp updates + monthly call</small></div></div>
+    <div class="trust-item"><span class="trust-ic">🎁</span><div><b>3-Day Free Trial</b><small>No card, no commitment</small></div></div>
+  </div>
+</div></div>
+
+<!-- ================= STATS ================= -->
+<div class="section" style="padding-top:0"><div class="container">
+  <div class="stats-band reveal">
+    <div class="stats-grid">
+      <div><div class="stat-num"><span data-count="100" data-suffix="%">0</span></div><div class="stat-label">1-on-1 live classes — never group sessions</div></div>
+      <div><div class="stat-num"><span data-count="3" data-suffix="">0</span></div><div class="stat-label">Free trial classes, no card required</div></div>
+      <div><div class="stat-num"><span data-count="30" data-suffix="">0</span></div><div class="stat-label">Minutes of focused memorization per class</div></div>
+      <div><div class="stat-num"><span data-count="5" data-suffix="">0</span></div><div class="stat-label">Classes per week on the intensive plan</div></div>
+    </div>
+  </div>
+</div></div>
+
+<!-- ================= HOW IT WORKS (3 STEPS) ================= -->
+<div class="section section--alt" id="how"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Simple Start</div>
+    <h2 class="section-title">Start Your Hifz Journey in <span class="hl">3 Steps</span></h2>
+    <p class="section-sub">From first trial class to a personalized memorization plan — usually within one week.</p>
+  </div>
+  <div class="grid grid--3">
+    <div class="card reveal text-center"><span class="step-num">1</span><h3>Free Trial &amp; Assessment</h3><p>Take 3 free classes. Your tutor assesses the student's reading level, memory pace and the right starting point — from Juz Amma or wherever they are.</p></div>
+    <div class="card reveal text-center" data-delay="1"><span class="step-num">2</span><h3>Personal Hifz Plan</h3><p>Get a written plan: daily Sabaq target, weekly Sabqi schedule and Manzil rotation — matched to your child's age, school routine and goals.</p></div>
+    <div class="card reveal text-center" data-delay="2"><span class="step-num">3</span><h3>Memorize &amp; Track</h3><p>Attend live classes, follow the revision tracker at home, and watch weekly parent reports show every ayah memorized and retained.</p></div>
+  </div>
+</div></div>
+
+<!-- ================= MEMORIZATION METHOD ================= -->
+<div class="section" id="method"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">The Method</div>
+    <h2 class="section-title">The <span class="hl">Sabaq · Sabqi · Manzil</span> System</h2>
+    <p class="section-sub">The classical 3-layer memorization method used by Huffaz for centuries — now structured for online learning. This is how we answer the #1 parent worry: <em>"Will my child forget what they memorized?"</em></p>
+  </div>
+  <div class="grid grid--3">
+    <div class="card method-card reveal">
+      <div class="card-ic">📖</div>
+      <h3>1 · Sabaq — New Lesson</h3>
+      <p>Each class, the student memorizes a <strong>new portion</strong> — typically 5 to 10 lines for kids, more for adults — and recites it to the tutor. Every ayah is checked with Tajweed correction on the spot, so mistakes never get memorized.</p>
+      <ul class="tick-list"><li><span class="t">✓</span>Target set to the child's memory pace</li><li><span class="t">✓</span>Recited back to the tutor, every class</li><li><span class="t">✓</span>Tajweed fixed before it becomes habit</li></ul>
+    </div>
+    <div class="card method-card reveal" data-delay="1">
+      <div class="card-ic">🔁</div>
+      <h3>2 · Sabqi — Recent Revision</h3>
+      <p>The <strong>last 7 days of Sabaq</strong> are recited back from memory. This short-term revision loop is what converts "I memorized it yesterday" into "I still know it next month." Tutors score every Sabqi so parents see retention, not just effort.</p>
+      <ul class="tick-list"><li><span class="t">✓</span>Rolling 7-day revision, every class</li><li><span class="t">✓</span>Retention scores in the parent report</li><li><span class="t">✓</span>Weak spots get extra repetition</li></ul>
+    </div>
+    <div class="card method-card reveal" data-delay="2">
+      <div class="card-ic">🗂️</div>
+      <h3>3 · Manzil — Full Revision</h3>
+      <p>A <strong>cycling rotation through all previously memorized Juz</strong> — for example one Juz per day. Manzil is the layer most programs skip, and the reason many students forget. We schedule it permanently into every student's plan.</p>
+      <ul class="tick-list"><li><span class="t">✓</span>Full-Quran rotation, never dropped</li><li><span class="t">✓</span>Manzil Juz tracked in parent reports</li><li><span class="t">✓</span>Monthly retention check-ins</li></ul>
+    </div>
+  </div>
+  <div class="honest-note reveal" style="margin-top:32px">
+    <b>An honest note about guarantees:</b> no academy can guarantee a completion date for Hifz — it depends on the student's age, daily practice and consistency. Any program that <em>promises</em> the whole Quran in one year is selling you something. What we can guarantee: a tutor who listens to every ayah, a revision system that protects what is memorized, and reports that show you the truth, week by week.
+  </div>
+</div></div>
+
+<!-- ================= WHY 1-ON-1 ================= -->
+<div class="section section--alt"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Why It Works</div>
+    <h2 class="section-title">Why <span class="hl">1-on-1</span> Beats Group Classes for Hifz</h2>
+    <p class="section-sub">Memorization is personal. A group teacher with 20 students cannot do what your child's dedicated tutor does.</p>
+  </div>
+  <div class="grid grid--2">
+    <div class="card reveal"><div class="card-ic">👂</div><h3>Every Ayah Is Heard</h3><p>In a group, students recite in chorus and mistakes hide. In 1-on-1, the tutor listens to <strong>every single ayah</strong> your child recites — mispronunciations are caught before they become permanent.</p></div>
+    <div class="card reveal" data-delay="1"><div class="card-ic">🎯</div><h3>Pace Fits Your Child</h3><p>Fast memorizers move ahead without waiting; children who need more repetition get it without shame. The Sabaq target is recalibrated constantly — never one-size-fits-all.</p></div>
+    <div class="card reveal" data-delay="2"><div class="card-ic">🧕</div><h3>Right Tutor, Right Fit</h3><p>Choose a male or female certified Hafiz/Hafiza. If the teaching style doesn't click, <strong>switch tutors free</strong> — usually within 24 hours. Your child's comfort predicts retention better than any credential.</p></div>
+    <div class="card reveal" data-delay="3"><div class="card-ic">⏰</div><h3>Fits Real Family Life</h3><p>Classes across all timezones — before school, after Maghrib, weekends. Missed a class? It is rescheduled, not lost. Hifz continues around school, work and travel.</p></div>
+  </div>
+</div></div>
+
+<!-- ================= COURSE-FINDER QUIZ ================= -->
+<div class="section" id="quiz"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">60-Second Quiz</div>
+    <h2 class="section-title">Which Hifz Plan <span class="hl">Fits You?</span></h2>
+    <p class="section-sub">Answer 3 quick questions and get a plan recommendation based on real Hifz pacing — no email required.</p>
+  </div>
+  <div class="quiz reveal" id="hifzQuiz">
+    <div class="quiz-progress" aria-hidden="true"><span id="qp1"></span><span id="qp2"></span><span id="qp3"></span></div>
+    <div class="quiz-step active" data-step="1">
+      <p class="quiz-q">1 · How many minutes per day can the student practice Hifz <em>outside</em> class?</p>
+      <div class="quiz-opts">
+        <button type="button" class="quiz-opt" data-val="low">Less than 30 minutes</button>
+        <button type="button" class="quiz-opt" data-val="mid">30 to 60 minutes</button>
+        <button type="button" class="quiz-opt" data-val="high">More than 60 minutes</button>
+      </div>
+    </div>
+    <div class="quiz-step" data-step="2">
+      <p class="quiz-q">2 · What is the student's current Quran level?</p>
+      <div class="quiz-opts">
+        <button type="button" class="quiz-opt" data-val="qaida">Cannot read yet — needs Qaida first</button>
+        <button type="button" class="quiz-opt" data-val="fluent">Reads the Quran fluently</button>
+        <button type="button" class="quiz-opt" data-val="some">Already memorized some Juz / Surahs</button>
+      </div>
+    </div>
+    <div class="quiz-step" data-step="3">
+      <p class="quiz-q">3 · How many days per week can the student attend live class?</p>
+      <div class="quiz-opts">
+        <button type="button" class="quiz-opt" data-val="2">2 days (weekend or relaxed pace)</button>
+        <button type="button" class="quiz-opt" data-val="3">3 days (steady, recommended)</button>
+        <button type="button" class="quiz-opt" data-val="5">5 days (fast track)</button>
+      </div>
+    </div>
+    <div class="quiz-step quiz-result" data-step="4">
+      <div style="font-size:44px">🎯</div>
+      <div class="quiz-plan" id="quizPlan">Regular Plan — $55/mo</div>
+      <p id="quizWhy">3 classes per week keeps memorization and revision in balance — the pace most families sustain long-term.</p>
+      <div class="hero-ctas" style="justify-content:center;margin-top:22px">
+        <a href="#trial" class="btn btn--primary btn--lg">🎁 Start Free Trial</a>
+        <a id="quizWa" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20took%20the%20Hifz%20plan%20quiz." target="_blank" rel="noopener" class="btn btn--whatsapp btn--lg">💬 Discuss on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div></div>
+<script>
+(function () {
+  var quiz = document.getElementById("hifzQuiz");
+  if (!quiz) return;
+  var answers = {};
+  var plans = {
+    "2": { name: "Part-Time Plan — $40/mo", why: "2 live classes per week is the perfect relaxed pace — ideal for young kids or busy school schedules, with daily Sabaq practice at home." },
+    "3": { name: "Regular Plan — $55/mo", why: "3 classes per week keeps memorization and revision in balance — the pace most families sustain long-term, and our most popular choice." },
+    "5": { name: "Intensive Plan — $70/mo", why: "5 classes per week is the fast track — daily Sabaq with the tutor plus full Sabqi and Manzil coverage. Best for motivated students aiming to complete sooner." }
+  };
+  var steps = quiz.querySelectorAll(".quiz-step");
+  function go(step) {
+    steps.forEach(function (s) { s.classList.toggle("active", s.getAttribute("data-step") === String(step)); });
+    ["qp1","qp2","qp3"].forEach(function (id, i) {
+      var el = document.getElementById(id);
+      if (el) el.classList.toggle("done", i < step - 1);
+    });
+  }
+  quiz.querySelectorAll(".quiz-opt").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var step = btn.closest(".quiz-step").getAttribute("data-step");
+      answers[step] = btn.getAttribute("data-val");
+      if (step === "3") {
+        var days = answers["3"];
+        var p = plans[days] || plans["3"];
+        document.getElementById("quizPlan").textContent = p.name;
+        var why = p.why;
+        if (answers["1"] === "low") why += " With under 30 minutes of daily practice, your tutor will keep Sabaq targets small and steady — consistency beats speed.";
+        if (answers["2"] === "qaida") why += " Since the student cannot read yet, we recommend starting with our Qaida & Nazra course first — message us and we will assess in the free trial.";
+        if (answers["2"] === "some") why += " Because some memorization already exists, your tutor will test retention in the trial and build the Manzil plan around it.";
+        document.getElementById("quizWhy").textContent = why;
+        document.getElementById("quizWa").href = "https://wa.me/923065015322?text=" +
+          encodeURIComponent("Assalam-o-Alaikum! I took the Hifz plan quiz. Recommended: " + p.name + " (practice: " + answers["1"] + ", level: " + answers["2"] + ", days: " + days + "/week). I want to book a free trial.");
+        go(4);
+      } else {
+        go(Number(step) + 1);
+      }
+    });
+  });
+})();
+</script>
+
+<!-- ================= COUNTDOWN ================= -->
+<div class="section section--dark"><div class="container text-center">
+  <div class="eyebrow reveal">Limited Seats</div>
+  <h2 class="section-title reveal" data-delay="1">Next Hifz Batch Starts In</h2>
+  <p class="section-sub reveal" data-delay="2" style="margin-bottom:32px">New student batches open every Monday — reserve your free trial seat today.</p>
+  <div class="countdown reveal" data-delay="3" data-countdown-batch data-batch-day="1" data-batch-hour="9">
+    <div class="cd-cell"><div class="cd-num" data-cd="d">00</div><div class="cd-lbl">Days</div></div>
+    <div class="cd-cell"><div class="cd-num" data-cd="h">00</div><div class="cd-lbl">Hours</div></div>
+    <div class="cd-cell"><div class="cd-num" data-cd="m">00</div><div class="cd-lbl">Minutes</div></div>
+    <div class="cd-cell"><div class="cd-num" data-cd="s">00</div><div class="cd-lbl">Seconds</div></div>
+  </div>
+</div></div>
+
+<!-- ================= PRICING ================= -->
+<div class="section" id="pricing"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Transparent Pricing</div>
+    <h2 class="section-title">Plans for <span class="hl">Every Family</span></h2>
+    <p class="section-sub">Published prices, no hidden fees, cancel anytime. Sibling discount 10% · Female tutors at no extra cost.</p>
+  </div>
+  <div class="pricing-grid">
+    <div class="pricing-card reveal">
+      <div class="pricing-name">Part-Time</div><p class="pricing-desc">2 classes per week · 30 min each</p>
+      <div class="pricing-price">$40<small>/mo</small></div><div class="pricing-per">Billed monthly · cancel anytime</div>
+      <ul class="pricing-feats">
+        <li><span class="t">✓</span>8 live 1-on-1 classes / month</li>
+        <li><span class="t">✓</span>Certified Hafiz/Hafiza tutor</li>
+        <li><span class="t">✓</span>Sabaq + Sabqi revision plan</li>
+        <li><span class="t">✓</span>Monthly parent report</li>
+        <li><span class="t">✓</span>Free revision tracker PDF</li>
+      </ul>
+      <a class="btn btn--secondary btn--block" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20the%20Hifz%20Part-Time%20plan%20($40/mo).">Choose Part-Time</a>
+    </div>
+    <div class="pricing-card featured reveal" data-delay="1">
+      <div class="pricing-flag">Most Popular</div>
+      <div class="pricing-name">Regular</div><p class="pricing-desc">3 classes per week · 30 min each</p>
+      <div class="pricing-price">$55<small>/mo</small></div><div class="pricing-per">Billed monthly · cancel anytime</div>
+      <ul class="pricing-feats">
+        <li><span class="t">✓</span>12 live 1-on-1 classes / month</li>
+        <li><span class="t">✓</span>Certified Hafiz/Hafiza tutor</li>
+        <li><span class="t">✓</span>Full Sabaq · Sabqi · Manzil system</li>
+        <li><span class="t">✓</span><strong>Weekly</strong> parent WhatsApp report</li>
+        <li><span class="t">✓</span>Monthly parent-tutor call</li>
+        <li><span class="t">✓</span>Free revision tracker PDF</li>
+      </ul>
+      <a class="btn btn--primary btn--block" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20the%20Hifz%20Regular%20plan%20($55/mo).">Choose Regular</a>
+    </div>
+    <div class="pricing-card reveal" data-delay="2">
+      <div class="pricing-name">Intensive</div><p class="pricing-desc">5 classes per week · 30 min each</p>
+      <div class="pricing-price">$70<small>/mo</small></div><div class="pricing-per">Billed monthly · cancel anytime</div>
+      <ul class="pricing-feats">
+        <li><span class="t">✓</span>20 live 1-on-1 classes / month</li>
+        <li><span class="t">✓</span>Priority tutor matching</li>
+        <li><span class="t">✓</span>Daily Sabaq + full Manzil rotation</li>
+        <li><span class="t">✓</span>Weekly parent report + monthly call</li>
+        <li><span class="t">✓</span>Retention check-ins every Juz</li>
+      </ul>
+      <a class="btn btn--secondary btn--block" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20the%20Hifz%20Intensive%20plan%20($70/mo).">Choose Intensive</a>
+    </div>
+  </div>
+  <p class="text-center reveal" style="margin-top:24px;color:var(--muted);font-size:14.5px">Weekend-only schedules available on all plans · 10% sibling discount · Pay by bank transfer, Payoneer or Wise.</p>
+</div></div>
+
+<!-- ================= PARENT TRACKING ================= -->
+<div class="section section--alt"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">For Parents</div>
+    <h2 class="section-title">Always Know <span class="hl">Exactly</span> How Your Child Is Doing</h2>
+    <p class="section-sub">No more "the teacher says he's doing fine." You get the numbers — every week.</p>
+  </div>
+  <div class="grid grid--4">
+    <div class="card reveal text-center"><div class="card-ic">📩</div><h3>Weekly Reports</h3><p>Sabaq completed, Sabqi scores and Manzil Juz covered — sent to your WhatsApp after every week.</p></div>
+    <div class="card reveal text-center" data-delay="1"><div class="card-ic">📞</div><h3>Monthly Calls</h3><p>A short call with the tutor each month to review retention, adjust targets and plan ahead.</p></div>
+    <div class="card reveal text-center" data-delay="2"><div class="card-ic">🧒</div><h3>Safe &amp; Supervised</h3><p>Certified, background-checked tutors. Parents may sit in on any class — lessons can be recorded on request.</p></div>
+    <div class="card reveal text-center" data-delay="3"><div class="card-ic">🔄</div><h3>Free Tutor Switch</h3><p>Not the right fit? Switch tutors free, anytime — usually rematched within 24 hours.</p></div>
+  </div>
+</div></div>
+
+<!-- ================= TIMELINE (HONEST EXPECTATIONS) ================= -->
+<div class="section"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Honest Expectations</div>
+    <h2 class="section-title">How Long Does <span class="hl">Hifz</span> Take?</h2>
+    <p class="section-sub">Real timelines from real Hifz programs — no inflated promises. Your child's pace depends on age, daily practice and consistency.</p>
+  </div>
+  <div class="timeline reveal">
+    <div class="tl-item"><h3>Juz Amma (30th Juz) — 3 to 6 months</h3><p>The most common starting goal for kids. Short surahs build confidence and prove the routine works before committing to full Hifz.</p></div>
+    <div class="tl-item"><h3>First 5 Juz — 6 to 12 months</h3><p>Steady Sabaq of 5–10 lines per class with daily Sabqi. This is where the Manzil habit is built — the foundation of long-term retention.</p></div>
+    <div class="tl-item"><h3>Half Quran (15 Juz) — 1.5 to 3 years</h3><p>Most students reach the halfway mark in this window on the Regular (3×/week) plan. Intensive students often move faster.</p></div>
+    <div class="tl-item"><h3>Complete Hifz (30 Juz) — 2 to 5 years</h3><p>The widely reported range across Hifz programs. Adults with focused daily sessions sometimes complete in 2–3 years; young children typically take 3–5 with strong retention.</p></div>
+  </div>
+</div></div>
+
+<!-- ================= FREE RESOURCE ================= -->
+<div class="section section--alt"><div class="container">
+  <div class="res-band reveal">
+    <div>
+      <h3>🎁 Free: Sabaq · Sabqi · Manzil Revision Tracker</h3>
+      <p>The exact printable tracker our tutors use — log daily Sabaq, weekly Sabqi scores and Manzil rotations at home. Free for every family, no purchase needed.</p>
+    </div>
+    <a class="btn btn--gold btn--lg" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20Please%20send%20me%20the%20FREE%20Hifz%20Revision%20Tracker%20PDF." target="_blank" rel="noopener">💬 Get It on WhatsApp</a>
+  </div>
+</div></div>
+
+
+<!-- ================= ABOUT & CONTACT ================= -->
+<div class="section section--alt" id="about"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">About Us</div>
+    <h2 class="section-title">The <span class="hl">HifzPro</span> Approach</h2>
+  </div>
+  <div class="grid grid--2">
+    <div class="card reveal"><div class="card-ic">🌙</div><h3>Who We Are</h3><p>HifzPro is a dedicated online Hifz academy — widely regarded by parents as one of the best online Quran memorization programs for kids. We teach Quran memorization the traditional way — new Sabaq each class, Sabqi revision of the recent week, and Manzil rotation of everything memorized so far — delivered live 1-on-1 by certified male and female tutors (Huffaz). Every family gets a personal memorization plan and weekly parent progress reports on WhatsApp.</p></div>
+    <div class="card reveal" data-delay="1"><div class="card-ic">💬</div><h3>Contact Us</h3><p>Message us on <b>WhatsApp +92 306 5015322</b> — we reply within minutes, 7 days a week. We teach across all timezones: USA, UK, Canada, Australia and the Gulf, so there is always a slot that fits your family.</p><p style="margin-top:12px"><a class="btn btn--whatsapp" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20have%20a%20question%20about%20HifzPro%20classes." target="_blank" rel="noopener">💬 Chat on WhatsApp</a></p></div>
+  </div>
+</div></div>
+
+<!-- ================= FEMALE HIFZ TEACHER ================= -->
+<div class="section"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">For Daughters &amp; Sisters</div>
+    <h2 class="section-title">Female Hifz Teacher <span class="hl">Online</span></h2>
+    <p class="section-sub">Looking for a female Hifz teacher for your daughter? Our certified Hafizas teach girls, sisters and ladies 1-on-1 — with the same Sabaq · Sabqi · Manzil system, at no extra cost.</p>
+  </div>
+  <div class="grid grid--3">
+    <div class="card reveal"><div class="card-ic">🧕</div><h3>Certified Hafizas</h3><p>All our female Hifz teachers are qualified Huffaz with Ijazah-track training and verified teaching experience with children.</p></div>
+    <div class="card reveal" data-delay="1"><div class="card-ic">🏠</div><h3>Learn From Home</h3><p>Your daughter memorizes in the comfort and privacy of home — ideal for sisters and ladies in the UK, USA, Gulf and Australia.</p></div>
+    <div class="card reveal" data-delay="2"><div class="card-ic">💬</div><h3>Easy to Request</h3><p>Just choose "Female tutor (Hafiza)" when booking your free trial. If the fit isn't right, switching is free — usually within 24 hours.</p></div>
+  </div>
+</div></div>
+
+<!-- ================= FAQ ================= -->
+<div class="section section--alt" id="faq"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Questions</div>
+    <h2 class="section-title">Hifz <span class="hl">FAQ</span></h2>
+    <p class="section-sub">The questions parents ask us most — answered honestly.</p>
+  </div>
+  <div class="faq-list reveal" data-faq>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">What is the best age to start Hifz?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Children can begin memorizing short surahs from around age 5 to 7. The commonly recommended sweet spot for a full Hifz program is age 8 to 9, when reading fluency is strong and a daily routine is manageable. Adults can start at any age — many of our students are in their 30s and 40s.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">How long does it take to memorize the whole Quran?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">For most students memorizing steadily, full Hifz takes 2 to 5 years. It depends on the student's age, daily practice time, class frequency and consistency. Shorter goals like Juz Amma often take 3 to 6 months for kids.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">How much do online Hifz classes cost per month?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Our 1-on-1 plans are $40/mo (2 classes/week), $55/mo (3 classes/week) and $70/mo (5 classes/week). All plans include a certified tutor, the revision tracker and parent reports. There is a 10% sibling discount and you can cancel anytime.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Can adults memorize the Quran online?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes — absolutely. Many adults memorize successfully online and often progress well with shorter, focused sessions (for example after Fajr) plus a realistic daily Sabaq target set with their tutor. We also run a Hifz restart program for those returning after a break.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Are female Hifz teachers available?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. Certified female tutors (Hafizas) are available for daughters, sisters and ladies on request, at no extra cost. Tell us your preference when booking the free trial and we will match you accordingly.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Does my child need Tajweed before starting Hifz?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Your child should read the Quran fluently first. Tajweed is then corrected continuously during Hifz — every Sabaq is recited to the tutor, who fixes pronunciation on the spot. If your child cannot read yet, we start with our Qaida and Nazra course first.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Is online Hifz as effective as a madrasa?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">1-on-1 online Hifz is often more effective than group madrasa classes: the tutor listens to every single ayah, corrects mistakes instantly, and personalizes the revision plan to your child's retention. A teacher with 25 students in a room cannot give that level of attention.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">How does the Sabaq, Sabqi and Manzil system work?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner"><strong>Sabaq</strong> is the new portion memorized each class. <strong>Sabqi</strong> is revision of the last 7 days of Sabaq, which locks in short-term memory. <strong>Manzil</strong> is a permanent rotation through all previously memorized Juz so nothing is ever forgotten. See the Method section above for the full breakdown.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">How many classes per week are recommended?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">A minimum of 3 classes per week is recommended for steady progress; 4 to 5 per week is ideal for faster completion. We offer 2, 3 and 5-day weekly plans — including weekend-only options for school-going children.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">How do parents track progress?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">You receive a weekly WhatsApp report (Sabaq completed, Sabqi scores, Manzil Juz covered) plus a monthly summary call with the tutor. You also get our free revision tracker to follow along at home, and you may sit in on any class.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Can we switch tutors if we are not satisfied?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes — tutor switching is free at any time. If the teaching style does not fit your child, message us on WhatsApp and we will rematch you, usually within 24 hours.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Do you offer online Hifz classes for sisters and ladies?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. Many of our students are sisters and ladies learning with certified female Hifz teachers (Hafizas). Classes are 1-on-1 and private, scheduled at times that suit you — popular with students in the UK, USA and the Gulf.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Do you offer weekend Hifz classes online?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. Weekend-only Hifz schedules are available on all plans — ideal for school-going children. Choose the Part-Time plan ($40/mo) for a relaxed 2-day weekend routine, or any plan with Saturday–Sunday slots.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">I searched for Hifz classes near me — is learning Hifz online better?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">For most families, yes. Local Hifz classes are usually group-based, while our online Hifz classes are 1-on-1 — your child's tutor listens to every ayah. You also save commute time and get weekly written progress reports, which most local madrasas don't provide.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Do you offer online Hifz classes in the UK?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. We teach many students across the UK — London, Birmingham, Manchester and beyond. Timings are set to UK time (GMT/BST), including after-school and weekend slots. Female Hifz teachers are available on request.</div></div></div>
+    <div class="faq-item"><button class="faq-q" aria-expanded="false">Is the 3-day free trial really free?<span class="fi">+</span></button><div class="faq-a"><div class="faq-a-inner">Yes. Three full 1-on-1 classes with a certified Hifz tutor, no credit card required and no obligation. If you do not love it, you simply do not continue.</div></div></div>
+  </div>
+</div></div>
+
+<!-- ================= PARENT REVIEWS (COMING SOON — HONEST PLACEHOLDER) ================= -->
+<div class="section"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Parent Reviews</div>
+    <h2 class="section-title">What Parents <span class="hl">Say</span></h2>
+    <p class="section-sub">Real reviews from real HifzPro families.</p>
+  </div>
+  <div class="honest-note reveal" style="max-width:680px;margin:0 auto;text-align:center">
+    <b>🌱 Our review wall is growing.</b><br />We are collecting verified reviews from enrolled families — only genuine feedback from real students' parents will appear here. No fake testimonials, ever. Check back soon, or <a href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20to%20hear%20from%20a%20HifzPro%20parent." target="_blank" rel="noopener">ask us on WhatsApp</a> and we will happily connect you with a reference family.
+  </div>
+</div></div>
+
+<!-- ================= CTA BAND ================= -->
+<div class="section" style="padding-top:0"><div class="container">
+  <div class="cta-band reveal">
+    <h2>Give Your Child the Gift of the Quran</h2>
+    <p>3-day free trial · certified tutors · weekly parent reports. Seats for this week's batch are limited.</p>
+    <div class="hero-ctas">
+      <a href="#trial" class="btn btn--gold btn--lg">🎁 Claim Free Trial</a>
+      <a href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20to%20book%20a%20FREE%20Hifz%20trial%20class." target="_blank" rel="noopener" class="btn btn--ghost btn--lg">💬 Chat on WhatsApp</a>
+    </div>
+  </div>
+</div></div>
+
+<!-- ================= FREE TRIAL FORM ================= -->
+<div class="section section--alt" id="trial"><div class="container">
+  <div class="section-head reveal">
+    <div class="eyebrow">Get Started</div>
+    <h2 class="section-title">Book Your <span class="hl">Free Hifz Trial</span></h2>
+    <p class="section-sub">Fill this in — it opens WhatsApp with your details pre-filled. We reply within minutes.</p>
+  </div>
+  <form class="lead-form reveal" data-lead-form novalidate>
+    <h3 class="form-title">🎁 Free Hifz Trial Request</h3>
+    <p class="form-sub">3 days · live 1-on-1 · zero commitment</p>
+    <div class="form-group">
+      <label for="lf-name">Your name</label>
+      <input class="form-control" id="lf-name" name="name" type="text" placeholder="e.g. Ahmed Khan" required autocomplete="name" />
+    </div>
+    <div class="form-group">
+      <label for="lf-phone">WhatsApp number</label>
+      <input class="form-control" id="lf-phone" name="phone" type="tel" placeholder="e.g. +1 555 123 4567" required autocomplete="tel" />
+    </div>
+    <div class="form-group">
+      <label for="lf-course">Select course</label>
+      <select class="form-control" id="lf-course" name="course" required>
+        <option value="" disabled selected>Choose a course…</option>
+        <option selected>Hifz (Quran Memorization)</option>
+        <option>Hifz Restart Program (returning students)</option>
+        <option>Weekend-Only Hifz</option>
+        <option>Juz Amma Memorization (kids starter)</option>
+        <option>Not sure — need guidance</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="lf-tutor">Tutor preference</label>
+      <select class="form-control" id="lf-tutor" name="tutor">
+        <option value="" disabled selected>Choose…</option>
+        <option>Male tutor (Hafiz)</option>
+        <option>Female tutor (Hafiza)</option>
+        <option>No preference</option>
+      </select>
+    </div>
+    <button type="submit" class="btn btn--whatsapp btn--lg btn--block"><span class="btn-icon">💬</span> Send via WhatsApp</button>
+    <p class="form-note">By submitting you agree to be contacted on WhatsApp at <b>+92 306 5015322</b>.</p>
+  </form>
+</div></div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top"><span class="brand-mark">☪</span><span>HifzPro<small>ONLINE HIFZ ACADEMY</small></span></a>
+        <p>Live 1-on-1 Quran memorization for kids and adults — certified male &amp; female Huffaz tutors, the Sabaq · Sabqi · Manzil revision system, and weekly parent reports.</p>
+        <a class="footer-wa" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!" target="_blank" rel="noopener">💬 +92 306 5015322</a>
+      </div>
+      <div><h4 class="footer-h">Program</h4><ul class="footer-links"><li><a href="#method">Sabaq · Sabqi · Manzil</a></li><li><a href="#quiz">Find My Plan</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#trial">Free Trial</a></li></ul></div>
+      <div><h4 class="footer-h">Quick Links</h4><ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="#top">Back to Top</a></li></ul></div>
+      <div><h4 class="footer-h">Contact</h4><ul class="footer-links"><li><a href="https://wa.me/923065015322">WhatsApp: +92 306 5015322</a></li><li><a href="#trial">Timings: 24/7 Worldwide</a></li><li><a href="https://quran-hub.pages.dev" target="_blank" rel="noopener">More courses: QuranHub</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 HifzPro — Hifz Academy. All rights reserved.</span>
+      <span>Made with 🤍 for the Ummah</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating UI -->
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+<div class="mobile-cta" id="mobileCta">
+  <a class="btn btn--gold" href="#trial">🎁 Free Trial</a>
+  <a class="btn btn--whatsapp" href="https://wa.me/923065015322?text=Assalam-o-Alaikum!%20I%20want%20a%20FREE%20Hifz%20trial." target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+
+<script src="../shared/features.js"></script>
+<script>QuranFeatures.init({ mobileCta: true, toTop: true });</script>
+<script src="chatbot.js"></script>
+<!--- ============================================================================
+  WHATSAPP CHAT WIDGET — self-contained, zero dependencies.
+  Drop this snippet just before 
+
+</body> on any page. Works standalone
+  (all CSS/JS inline). Touch targets >= 44px. Mobile-first.
+  Number: +92 306 5015322 → wa.me/923065015322
+============================================================================= -->
+<style>
+  .qw-root, .qw-root * { box-sizing: border-box; font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .qw-fab {
+    position: fixed; right: 20px; bottom: 20px; z-index: 9990;
+    width: 64px; height: 64px; border-radius: 50%; border: 0; cursor: pointer;
+    background: #25d366; color: #fff; font-size: 32px;
+    display: grid; place-items: center;
+    box-shadow: 0 10px 30px rgba(37, 211, 102, 0.5);
+    transition: transform 0.3s cubic-bezier(0.22,1,0.36,1);
+  }
+  .qw-fab:hover { transform: scale(1.1) rotate(6deg); }
+  .qw-fab:active { transform: scale(0.95); }
+  .qw-fab::before {
+    content: ""; position: absolute; inset: 0; border-radius: 50%;
+    border: 3px solid #25d366; animation: qw-pulse 2s ease-out infinite; pointer-events: none;
+  }
+  @keyframes qw-pulse { 0% { transform: scale(1); opacity: 0.8; } 100% { transform: scale(1.6); opacity: 0; } }
+  .qw-badge {
+    position: absolute; top: -2px; right: -2px; min-width: 24px; height: 24px;
+    border-radius: 999px; background: #e11d48; color: #fff;
+    font-size: 12px; font-weight: 700; display: grid; place-items: center;
+    padding: 0 6px; border: 2px solid #fff;
+  }
+  .qw-panel {
+    position: fixed; right: 20px; bottom: 96px; z-index: 9990;
+    width: min(360px, calc(100vw - 32px)); max-height: min(520px, calc(100dvh - 130px));
+    background: #fff; border-radius: 20px; overflow: hidden;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.28);
+    display: flex; flex-direction: column;
+    transform: translateY(24px) scale(0.96); opacity: 0; pointer-events: none;
+    transform-origin: bottom right;
+    transition: transform 0.35s cubic-bezier(0.22,1,0.36,1), opacity 0.3s;
+  }
+  .qw-panel.open { transform: none; opacity: 1; pointer-events: auto; }
+  .qw-head { background: #075e54; color: #fff; padding: 18px; display: flex; align-items: center; gap: 12px; }
+  .qw-av {
+    width: 48px; height: 48px; border-radius: 50%; flex: 0 0 auto;
+    background: linear-gradient(135deg, #128c7e, #075e54);
+    display: grid; place-items: center; font-size: 24px; position: relative;
+  }
+  .qw-av::after {
+    content: ""; position: absolute; bottom: 1px; right: 1px; width: 13px; height: 13px;
+    border-radius: 50%; background: #25d366; border: 2px solid #075e54;
+  }
+  .qw-head b { display: block; font-size: 16px; }
+  .qw-head small { color: #bfe9d2; font-size: 12.5px; }
+  .qw-close {
+    margin-left: auto; width: 44px; height: 44px; border-radius: 12px; border: 0; cursor: pointer;
+    background: rgba(255,255,255,0.14); color: #fff; font-size: 20px; display: grid; place-items: center;
+  }
+  .qw-body { background: #ece5dd; padding: 16px; overflow-y: auto; flex: 1; display: flex; flex-direction: column; gap: 10px; }
+  .qw-msg {
+    max-width: 85%; background: #fff; border-radius: 4px 14px 14px 14px;
+    padding: 12px 14px; font-size: 14.5px; line-height: 1.55; color: #1a1a1a;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.12); animation: qw-in 0.4s cubic-bezier(0.22,1,0.36,1);
+  }
+  @keyframes qw-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .qw-msg .qw-time { display: block; text-align: right; font-size: 11px; color: #8a8a8a; margin-top: 4px; }
+  .qw-quick { display: flex; flex-wrap: wrap; gap: 8px; }
+  .qw-quick button {
+    min-height: 44px; padding: 10px 18px; border-radius: 999px; cursor: pointer;
+    border: 1.5px solid #25d366; background: #fff; color: #128c7e;
+    font-size: 14px; font-weight: 600; transition: all 0.25s;
+  }
+  .qw-quick button:hover { background: #25d366; color: #fff; transform: translateY(-2px); }
+  .qw-foot { display: flex; gap: 8px; padding: 12px; background: #f0f0f0; align-items: center; }
+  .qw-input {
+    flex: 1; min-height: 48px; border: 0; border-radius: 999px; padding: 12px 18px;
+    font-size: 15px; background: #fff; color: #1a1a1a; outline: none;
+    box-shadow: inset 0 0 0 1px #ddd;
+  }
+  .qw-input:focus { box-shadow: inset 0 0 0 2px #25d366; }
+  .qw-send {
+    width: 52px; height: 52px; border-radius: 50%; border: 0; cursor: pointer; flex: 0 0 auto;
+    background: #25d366; color: #fff; font-size: 22px; display: grid; place-items: center;
+    box-shadow: 0 4px 14px rgba(37,211,102,0.45); transition: transform 0.25s;
+  }
+  .qw-send:hover { transform: scale(1.1); }
+  .qw-send:active { transform: scale(0.94); }
+  @media (prefers-reduced-motion: reduce) { .qw-fab::before, .qw-msg { animation: none; } }
+</style>
+
+<div class="qw-root" id="qwRoot">
+  <div class="qw-panel" id="qwPanel" role="dialog" aria-label="Chat with us on WhatsApp" aria-hidden="true">
+    <div class="qw-head">
+      <div class="qw-av">☪</div>
+      <div><b>HifzPro</b><small>● Online now — replies within minutes</small></div>
+      <button class="qw-close" id="qwClose" aria-label="Close chat">✕</button>
+    </div>
+    <div class="qw-body" id="qwBody">
+      <div class="qw-msg">Assalam-o-Alaikum! 🌙 Welcome to HifzPro.<span class="qw-time" id="qwTime1"></span></div>
+      <div class="qw-msg">How can we help you today? Tap a question below or type your own message.<span class="qw-time" id="qwTime2"></span></div>
+      <div class="qw-quick">
+        <button type="button" data-qw="Assalam-o-Alaikum! I want to know the course fees.">💰 Course fees?</button>
+        <button type="button" data-qw="Assalam-o-Alaikum! I want to book a FREE trial class.">🎁 Free trial?</button>
+        <button type="button" data-qw="Assalam-o-Alaikum! What are the class timings?">🕐 Timings?</button>
+      </div>
+    </div>
+    <div class="qw-foot">
+      <input class="qw-input" id="qwInput" type="text" placeholder="Type your message…" aria-label="Type your message" maxlength="500" />
+      <button class="qw-send" id="qwSend" aria-label="Send via WhatsApp">➤</button>
+    </div>
+  </div>
+  <button class="qw-fab" id="qwFab" aria-label="Chat with us on WhatsApp" aria-expanded="false">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.1 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 1 1 8.38 4.63M12.05 0A11.8 11.8 0 0 0 .25 11.8c0 2.08.55 4.11 1.59 5.9L.06 24l6.44-1.69a11.77 11.77 0 0 0 5.55 1.41h.01A11.8 11.8 0 0 0 12.05 0"/></svg>
+    <span class="qw-badge" id="qwBadge">1</span>
+  </button>
+</div>
+
+<script>
+(function () {
+  var WA = "923065015322";
+  var fab = document.getElementById("qwFab"),
+      panel = document.getElementById("qwPanel"),
+      closeBtn = document.getElementById("qwClose"),
+      badge = document.getElementById("qwBadge"),
+      input = document.getElementById("qwInput"),
+      send = document.getElementById("qwSend");
+
+  function stamp(id) {
+    var el = document.getElementById(id), d = new Date(), h = d.getHours(), m = d.getMinutes(),
+        ap = h >= 12 ? "PM" : "AM"; h = h % 12 || 12;
+    if (el) el.textContent = h + ":" + (m < 10 ? "0" + m : m) + " " + ap;
+  }
+  stamp("qwTime1"); stamp("qwTime2");
+
+  function openPanel() {
+    panel.classList.add("open"); panel.setAttribute("aria-hidden", "false");
+    fab.setAttribute("aria-expanded", "true"); badge.style.display = "none";
+    setTimeout(function () { input.focus(); }, 350);
+  }
+  function closePanel() {
+    panel.classList.remove("open"); panel.setAttribute("aria-hidden", "true");
+    fab.setAttribute("aria-expanded", "false");
+  }
+  fab.addEventListener("click", function () {
+    panel.classList.contains("open") ? closePanel() : openPanel();
+  });
+  closeBtn.addEventListener("click", closePanel);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closePanel(); });
+
+  function sendToWA(text) {
+    text = (text || "").trim();
+    if (!text) { input.focus(); return; }
+    window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(text), "_blank", "noopener");
+  }
+  send.addEventListener("click", function () { sendToWA(input.value); input.value = ""; });
+  input.addEventListener("keydown", function (e) { if (e.key === "Enter") { sendToWA(input.value); input.value = ""; } });
+  document.querySelectorAll("[data-qw]").forEach(function (b) {
+    b.addEventListener("click", function () { sendToWA(b.getAttribute("data-qw")); });
+  });
+})();
+</script>
+<!--- /WHATSAPP CHAT WIDGET ================================================== -->
+
+<!-- ================= LEGAL MODALS ================= -->
+<div class="legal-overlay" id="legalOverlay" hidden>
+  <div class="legal-box" role="dialog" aria-modal="true" aria-labelledby="legalTitle">
+    <button class="legal-close" id="legalClose" aria-label="Close">✕</button>
+    <h3 id="legalTitle"></h3>
+    <div id="legalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var overlay=document.getElementById('legalOverlay'),
+      title=document.getElementById('legalTitle'),
+      body=document.getElementById('legalBody');
+  var docs={
+    privacy:{t:'Privacy Policy',h:'<p><b>What we collect:</b> When you book a free trial, we ask for your name, WhatsApp number, course choice and tutor preference — only what is needed to arrange your classes.</p><p><b>How we use it:</b> Your details are used solely to contact you about classes, send progress reports and class reminders on WhatsApp. We never sell, rent or share your personal information with third parties for marketing.</p><p><b>Payments:</b> Monthly fees are confirmed over WhatsApp; we do not store card details on this website.</p><p><b>Your rights:</b> Message us on WhatsApp at any time to update or delete your information.</p>'},
+    terms:{t:'Terms of Service',h:'<p><b>Free trial:</b> The 3-day trial includes 3 full live 1-on-1 classes. No card is required and there is no obligation to continue.</p><p><b>Fees & cancellation:</b> Monthly fees are billed in advance and confirmed on WhatsApp. You may cancel anytime — classes already paid for are completed, no lock-in.</p><p><b>Conduct:</b> Classes are 1-on-1 live sessions. Students are expected to join on time; missed classes can be rescheduled with 12 hours notice.</p><p><b>Contact:</b> For any question about these terms, WhatsApp us at +92 306 5015322.</p>'}
+  };
+  function openDoc(k){var d=docs[k];if(!d)return;title.textContent=d.t;body.innerHTML=d.h;overlay.hidden=false;document.body.style.overflow='hidden';}
+  function closeDoc(){overlay.hidden=true;document.body.style.overflow='';}
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('[data-legal]');
+    if(t){e.preventDefault();openDoc(t.getAttribute('data-legal'));return;}
+    if(e.target===overlay||e.target.closest('#legalClose'))closeDoc();
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!overlay.hidden)closeDoc();});
+})();
+</script>
+</body>
+</html>
