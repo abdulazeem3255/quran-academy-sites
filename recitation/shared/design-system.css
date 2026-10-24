@@ -842,3 +842,11 @@ html.js .reveal[data-delay="5"] { transition-delay: 0.4s; }
   background: var(--primary); color: #fff;
   transform: translateY(-2px);
 }
+
+/* ---------- 20. MOBILE FLOAT OVERLAP FIX (2026-10-24) ---------- */
+/* The floating WhatsApp + chat buttons are position:fixed. On small screens they
+   can cover footer/body text at the bottom of the page. Reserve safe space so no
+   text is ever hidden behind them. */
+@media (max-width: 640px) {
+  body { padding-bottom: 176px; }
+}
