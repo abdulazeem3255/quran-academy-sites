@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdulazeem3255.github.io/quran-academy-sites/quran-online-mentor-guide/sitemap.xml
